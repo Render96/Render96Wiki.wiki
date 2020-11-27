@@ -1,0 +1,16 @@
+# Welcome to the RENDER96 Wiki!
+
+This wiki is made to present information on the texture libraries used by Nintendo to create Super Mario 64's textures and other trivia regarding them with other games. Secondarily this will be a general purpose resource for creating assets related to Super Mario 64 and Fast64 _(Tool used to create custom graphics and levels within the SM64 PC port)_
+
+## We've come across texture sources for not only SM64 but also other games such as Banjo Kazooie, Donkey Kong 64, Starfox Adventures, Pilotwings 64, etc. 
+These findings will be found in the Other Findings section under texture sources. **We would like to branch out these findings into a more suitable web format "Video Game Texture Wiki" that can catalog old texture CD's, their containments, and found usage in video game media. We do not have the resources or ability to maintain a website like that currently. If you have interest and experience in doing so feel free to reach out.**
+
+
+***
+
+### If you want to see an example on how these texture findings are being used check out the Render96 HD Texture Pack
+https://github.com/pokeheadroom/RENDER96-HD-TEXTURE-PACK
+
+##### **very WIP under construction, expect messy grammar**
+
+[[https://github.com/pokeheadroom/RENDER96-HD-TEXTURE-PACK/blob/09198d777049f934a89d44aa93bcf4ed131ee346/gfx/textures/segment2/segment2.05A00.rgba16.png]]

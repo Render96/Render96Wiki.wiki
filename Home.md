@@ -43,7 +43,7 @@ Company | Library
 
 90s Renders Resources
 ---
-[[How to Achieve 90s Render look in Blender 2.8+]]
+[[How to Achieve 90s Render look in Blender 2.8]]
 ---
 
 Fast64 Guides

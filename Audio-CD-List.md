@@ -1,30 +1,30 @@
 Audio CD List
 ---
-Company | Library
---- | ---
-AKAI | [[CD-ROM Sound Library Vol. 1 XL]]
-AKAI | [[CD-ROM Sound Library Vol. 2]]
-Best Service | [[Gigapack Disc 2]]
-Best Service | [[Voice Spectral]]
-Big Fish Audio | [[Megaton Bomb]]
-Big Fish Audio | [[Complete Orchestral Collection]]
-Big Fish Audio | [[Prosonus Orchestral Brass]]
-Big Fish Audio | [[Prosonus Vol. 1 Orchestral Strings]]
-Hollywood Edge | [[Premiere Edition Vol. 1]]
-ILIO | [[Synclavier Percussion World & Orchestra]]
-Korg | [[01R/W]]
-OMI | [[Universe of Sounds: Sonic Images]]
-Q Up Arts | [[The Denny Jaeger Private Collection Vol. 1]]
-Rarefaction | [[A Poke in the Ear with a Sharp Stick (SDII)]]
-Roland | [[L-CD702 Orchestral Family Vol. 1]]
-Sonic Images | [[Universe of Sounds]]
-Sonido | [[24MB GM Soundfont]]
-Sound Ideas | [Series 1000](../blob/main/pdfs/Sound%20Ideas%20Series%201000.pdf)
-Sound Ideas | [Series 6000](../blob/main/pdfs/Sound%20Ideas%20Series%206000.pdf)
-Sound Ideas | [Warner Bros. SFX Library](../blob/main/pdfs/Warner%20Bros.%20SFX%20Library.pdf)
-Sound Ideas | [[Universal Studios SFX Library]]
-Spectrasonic | [[Bass Legends Disc 1]]
-Spectrasonic | [[Bass Legends Disc 2]]
-Spectrasonics | [[Hans Zimmer Guitars Vol. 1]]
-Spectrasonics | [[Hans Zimmer Guitars Vol. 2]]
-Spectrasonic | [[Supreme Beats Africa/Contemporary]]
+Company | Library | Abandonware?
+--- | --- | ---
+AKAI | [[CD-ROM Sound Library Vol. 1 XL]] | No
+AKAI | [[CD-ROM Sound Library Vol. 2]] | No
+Best Service | [[Gigapack Disc 2]] | No
+Best Service | [[Voice Spectral]] | Yes
+Big Fish Audio | [[Megaton Bomb]] | Yes
+Big Fish Audio | [[Complete Orchestral Collection]] | No
+Big Fish Audio | [[Sonido 24MB GM Soundfont]] | No
+Big Fish Audio | [[Prosonus Orchestral Brass]] | No
+Big Fish Audio | [[Prosonus Vol. 1 Orchestral Strings]] | No
+Hollywood Edge | [[Premiere Edition Vol. 1]] | No
+ILIO | [[Synclavier Percussion World & Orchestra]] | Yes
+Korg | [[01R/W]] | No
+OMI | [[Universe of Sounds: Sonic Images]] | No
+Q Up Arts | [[The Denny Jaeger Private Collection Vol. 1]] | No
+Rarefaction | [[A Poke in the Ear with a Sharp Stick (SDII)]] | No
+Roland | [[L-CD702 Orchestral Family Vol. 1]] | No
+Sonic Images | [[Universe of Sounds]] | No
+Sound Ideas | [Series 1000](../blob/main/pdfs/Sound%20Ideas%20Series%201000.pdf) | No
+Sound Ideas | [Series 6000](../blob/main/pdfs/Sound%20Ideas%20Series%206000.pdf) | No
+Sound Ideas | [Warner Bros. SFX Library](../blob/main/pdfs/Warner%20Bros.%20SFX%20Library.pdf) | No
+Sound Ideas | [[Universal Studios SFX Library]] | No
+Spectrasonic | [[Bass Legends Disc 1]] | No
+Spectrasonic | [[Bass Legends Disc 2]] | No
+Spectrasonics | [[Hans Zimmer Guitars Vol. 1]] | No
+Spectrasonics | [[Hans Zimmer Guitars Vol. 2]] | No
+Spectrasonic | [[Supreme Beats Africa/Contemporary]] | No

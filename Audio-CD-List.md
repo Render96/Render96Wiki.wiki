@@ -2,13 +2,12 @@ Audio CD List
 ---
 Company | Library
 --- | ---
-AKAI | [[Prosonus Orchestral Collection]]
 AKAI | [[CD-ROM Sound Library Vol. 1 XL]]
 AKAI | [[CD-ROM Sound Library Vol. 2]]
 Best Service | [[Gigapack Disc 2]]
 Best Service | [[Voice Spectral]]
 Big Fish Audio | [[Megaton Bomb]]
-Big Fish Audio | [[Prosonus The Orchestral Collection]]
+Big Fish Audio | [[Complete Orchestral Collection]]
 Big Fish Audio | [[Prosonus Orchestral Brass]]
 Big Fish Audio | [[Prosonus Vol. 1 Orchestral Strings]]
 Hollywood Edge | [[Premiere Edition Vol. 1]]

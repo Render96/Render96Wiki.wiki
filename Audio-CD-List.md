@@ -30,6 +30,6 @@ Spectrasonics | [[Supreme Beats Africa/Contemporary]] | No
 ---
 Company | Hardware
 --- | ---
-Korg | 01R/W
-Roland |JD-900
-Roland | SC-88
+Korg | [01R/W](../blob/main/pdfs/01RW_OM_E3.pdf)
+Roland | [JD-900](../blob/main/pdfs/JD-990_OM.pdf)
+Roland | [SC-88](../blob/main/pdfs/SC-88_OM.pdf)

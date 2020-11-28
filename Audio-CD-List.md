@@ -14,7 +14,6 @@ E-MU | [[Sonido 24MB GM Soundfont]] | No
 Hollywood Edge | [[Premiere Edition Vol. 1]] | No
 ILIO | [[Synclavier Percussion World & Orchestra]] | Yes
 Korg | [[01R/W]] | No
-OMI | [[Universe of Sounds: Sonic Images]] | No
 Q Up Arts | [[The Denny Jaeger Private Collection Vol. 1]] | No
 Q Up Arts | [[Sonic Images Universe of Sounds Vol. 1]] | Yes
 Rarefaction | [[A Poke in the Ear with a Sharp Stick (SDII)]] | No

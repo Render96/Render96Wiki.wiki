@@ -33,9 +33,6 @@ VOLT-AGE | [[Bakku no Oni SABI]]
 Procedural Textures
 ---
 
-Procedural Textures
----
-
 Audio CD List
 ---
 Company | Library

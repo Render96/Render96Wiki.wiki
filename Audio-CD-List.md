@@ -2,7 +2,7 @@ Audio CD List
 ---
 Company | Library
 --- | ---
-AKAI | [[Sound Library Vol.2]]
+AKAI | [[Sound Library Vol. 2]]
 Big Fish Audio | [[Prosonus The Orchestral Collection]]
 Hollywood Edge | [[Premiere Edition Vol. 1]]
 ILIO | [[Synclavier Percussion World & Orchestra]]

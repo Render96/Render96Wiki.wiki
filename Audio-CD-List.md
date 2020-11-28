@@ -14,7 +14,7 @@ Rarefaction | [[A Poke in the Ear with a Sharp Stick (SDII)]]
 Roland | [[L-CD702 Orchestral Family Vol. 1]]
 Sound Ideas | [[Series 1000]]
 Sound Ideas | [[Series 6000]]
-Sound Ideas | [Warner Bros. SFX Library]((../blob/main/pdfs/Warner%20Bros.%20SFX%20Library.pdf))
+Sound Ideas | [Warner Bros. SFX Library](../blob/main/pdfs/Warner%20Bros.%20SFX%20Library.pdf)
 Sound Ideas | [[Universal Studios SFX Library]]
 Spectrasonic | [[Supreme Beats Africa/Contemporary]]
 Spectrasonic | [[Bass Legends Disc 1]]

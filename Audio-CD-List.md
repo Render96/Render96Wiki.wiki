@@ -26,7 +26,7 @@ Spectrasonics | [[Bass Legends Disc 1]] | No
 Spectrasonics | [[Bass Legends Disc 2]] | No
 Spectrasonics | [[Hans Zimmer Guitars Vol. 1]] | No
 Spectrasonics | [[Hans Zimmer Guitars Vol. 2]] | No
-Spectrasonics | [[Supreme Beats Africa/Contemporary]] | No
+Spectrasonics | [[Supreme Beats African/Contemporary]] | No
 ---
 Company | Hardware
 --- | ---

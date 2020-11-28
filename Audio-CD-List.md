@@ -14,7 +14,6 @@ Big Fish Audio | [[Prosonus Vol. 1 Orchestral Strings]] | No
 E-MU | [[Sonido 24MB GM Soundfont]] | No
 Hollywood Edge | [Premiere Edition Vol. 1](../blob/main/pdfs/Hollywood%20Edge%20-%20Premire%20Edition%20Vol.%201.pdf) | No
 ILIO | [[Synclavier Vol. 3 World & Orchestral Percussion]] | Yes
-Korg | [[01R/W]] | No
 OMI | [[Sonic Images Universe of Sounds Vol. 1]] | Yes
 Q Up Arts | [[The Denny Jaeger Private Collection Vol. 1]] | No
 Rarefaction | [[A Poke in the Ear with a Sharp Stick (SDII)]] | No
@@ -28,3 +27,9 @@ Spectrasonics | [[Bass Legends Disc 2]] | No
 Spectrasonics | [[Hans Zimmer Guitars Vol. 1]] | No
 Spectrasonics | [[Hans Zimmer Guitars Vol. 2]] | No
 Spectrasonics | [[Supreme Beats Africa/Contemporary]] | No
+---
+Company | Hardware
+--- | ---
+Korg | 01R/W
+Roland |JD-900
+Roland | SC-88

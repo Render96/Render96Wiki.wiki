@@ -21,7 +21,7 @@ Table of Contents
 [[Texture CD List]]
 ---
 
-Procedural Textures
+[[Procedural Textures]]
 ---
 
 [[Audio CD List]]

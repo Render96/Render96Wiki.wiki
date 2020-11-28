@@ -23,8 +23,8 @@ Sound Ideas | [Series 1000](../blob/main/pdfs/Sound%20Ideas%20Series%201000.pdf)
 Sound Ideas | [Series 6000](../blob/main/pdfs/Sound%20Ideas%20Series%206000.pdf) | No
 Sound Ideas | [Warner Bros. SFX Library](../blob/main/pdfs/Warner%20Bros.%20SFX%20Library.pdf) | No
 Sound Ideas | [Universal Studios SFX Library](../blob/main/pdfs/Universal%20Studios%20SFX%20Library.pdf) | No
-Spectrasonic | [[Bass Legends Disc 1]] | No
-Spectrasonic | [[Bass Legends Disc 2]] | No
+Spectrasonics | [[Bass Legends Disc 1]] | No
+Spectrasonics | [[Bass Legends Disc 2]] | No
 Spectrasonics | [[Hans Zimmer Guitars Vol. 1]] | No
 Spectrasonics | [[Hans Zimmer Guitars Vol. 2]] | No
-Spectrasonic | [[Supreme Beats Africa/Contemporary]] | No
+Spectrasonics | [[Supreme Beats Africa/Contemporary]] | No

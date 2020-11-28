@@ -13,8 +13,8 @@ Big Fish Audio | [[Prosonus Orchestral Brass]] | No
 Big Fish Audio | [[Prosonus Vol. 1 Orchestral Strings]] | No
 E-MU | [[Sonido 24MB GM Soundfont]] | No
 Hollywood Edge | [Premiere Edition Vol. 1](../blob/main/pdfs/Hollywood%20Edge%20-%20Premire%20Edition%20Vol.%201.pdf) | No
-ILIO | [[Synclavier Percussion Disc 2: World and Orchestral]] | Yes
-OMI | [[Sonic Images Universe of Sounds Vol. 1]] | Yes
+ILIO | [[Synclavier Percussion Disc 2: World and Orchestral]] | [Yes](https://archive.org/details/ilio-synclavier-percussion-disc-2-world-orchestral.-7z)
+OMI | [[Sonic Images Universe of Sounds Vol. 1]] | [Yes](https://archive.org/details/omi-sonic-images-universe-of-sounds-vol.-1.7z)
 Q Up Arts | [[The Denny Jaeger Private Collection Vol. 1]] | No
 Rarefaction | [[A Poke in the Ear with a Sharp Stick (SDII)]] | No
 Roland | [[L-CD702 Orchestral Family Vol. 1]] | No

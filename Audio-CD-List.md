@@ -12,7 +12,7 @@ Big Fish Audio | [[Prosonus Orchestral Brass]] | No
 Big Fish Audio | [[Prosonus Vol. 1 Orchestral Strings]] | No
 E-MU | [[Sonido 24MB GM Soundfont]] | No
 Hollywood Edge | [[Premiere Edition Vol. 1]] | No
-ILIO | [[Synclavier Percussion World & Orchestra]] | Yes
+ILIO | [[Synclavier Vol. 3 World & Orchestral Percussion]] | Yes
 Korg | [[01R/W]] | No
 Q Up Arts | [[The Denny Jaeger Private Collection Vol. 1]] | No
 Q Up Arts | [[Sonic Images Universe of Sounds Vol. 1]] | Yes

@@ -18,9 +18,6 @@ Table of Contents
 - [[Fast64 Guides]]
 - [[Credits]]
 
-### If you want to see an example on how these texture findings are being used check out the Render96 HD Texture Pack
-https://github.com/pokeheadroom/RENDER96-HD-TEXTURE-PACK
-
 ##### **very WIP under construction, expect messy grammar**
 
 [[https://github.com/pokeheadroom/RENDER96-HD-TEXTURE-PACK/blob/09198d777049f934a89d44aa93bcf4ed131ee346/gfx/textures/segment2/segment2.05A00.rgba16.png]]

@@ -1,5 +1,3 @@
-## Texture Sources
-
 ### Texture CD List here
 -
 -

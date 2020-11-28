@@ -24,10 +24,8 @@ Table of Contents
 Procedural Textures
 ---
 
-Audio CD List
+[[Audio CD List]]
 ---
-Company | Library
---- | ---
 
 90s Renders Resources
 ---

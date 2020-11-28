@@ -1,4 +1,5 @@
-Audio CD List
+### If you want to see an example on how these audio findings are being used check out the Render96 Audio Spreadsheet
+https://docs.google.com/spreadsheets/d/1HB6RZmMlAcXAmR2IsTtpD7jrIylTjoCoRf0qfAICYik/edit?usp=sharing
 ---
 Company | Library | Abandonware?
 --- | --- | ---

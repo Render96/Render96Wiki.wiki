@@ -8,8 +8,8 @@ AKAI | [[CD-ROM Sound Library Vol. 2]] | No
 Best Service | [[Gigapack Disc 2]] | No
 Best Service | [[Voice Spectral]] | Yes
 Big Fish Audio | [[Megaton Bomb]] | Yes
-Big Fish Audio | [[Complete Orchestral Collection]] | No
 Big Fish Audio | [[Prosonus Orchestral Brass]] | No
+Big Fish Audio | [[Prosonus The Orchestral Collection]] | No
 Big Fish Audio | [[Prosonus Vol. 1 Orchestral Strings]] | No
 E-MU | [[Sonido 24MB GM Soundfont]] | No
 Hollywood Edge | [Premiere Edition Vol. 1](../blob/main/pdfs/Hollywood%20Edge%20-%20Premire%20Edition%20Vol.%201.pdf) | No

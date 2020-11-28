@@ -21,7 +21,7 @@ Roland | [[L-CD702 Orchestral Family Vol. 1]] | No
 Sound Ideas | [Series 1000](../blob/main/pdfs/Sound%20Ideas%20Series%201000.pdf) | No
 Sound Ideas | [Series 6000](../blob/main/pdfs/Sound%20Ideas%20Series%206000.pdf) | No
 Sound Ideas | [Warner Bros. SFX Library](../blob/main/pdfs/Warner%20Bros.%20SFX%20Library.pdf) | No
-Sound Ideas | [[Universal Studios SFX Library]] | No
+Sound Ideas | [Universal Studios SFX Library](../blob/main/pdfs/Universal%20Studios%20SFX%20Library.pdf) | No
 Spectrasonic | [[Bass Legends Disc 1]] | No
 Spectrasonic | [[Bass Legends Disc 2]] | No
 Spectrasonics | [[Hans Zimmer Guitars Vol. 1]] | No

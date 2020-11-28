@@ -11,28 +11,12 @@ These findings will be found in the Other Findings section under texture sources
 Table of Contents
 ---
 
-- [Texture CD List](#Texture-CD-List)
-- [Procedural Textures](#Procedural-Textures)
-- [Audio CD List](#Audio-CD-List)
-- [90s Renders Resources](#90s-Renders-Resources)
-- [Fast64 Guides](#Fast64-Guides)
+- [[Texture CD List]]
+- [[Procedural Textures]]
+- [[Audio CD List]]
+- [[90s Renders Resources]]
+- [[Fast64 Guides]]
 - [[Credits]]
-
-[[Texture CD List]]
----
-
-[[Procedural Textures]]
----
-
-[[Audio CD List]]
----
-
-[[90s Renders Resources]]
----
-
-
-Fast64 Guides
----
 
 ### If you want to see an example on how these texture findings are being used check out the Render96 HD Texture Pack
 https://github.com/pokeheadroom/RENDER96-HD-TEXTURE-PACK

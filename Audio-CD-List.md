@@ -16,7 +16,7 @@ Hollywood Edge | [Premiere Edition Vol. 1](../blob/main/pdfs/Hollywood%20Edge%20
 ILIO | [[Synclavier Vol. 3 World & Orchestral Percussion]] | Yes
 Korg | [[01R/W]] | No
 Q Up Arts | [[The Denny Jaeger Private Collection Vol. 1]] | No
-Q Up Arts | [[Sonic Images Universe of Sounds Vol. 1]] | Yes
+OMI | [[Sonic Images Universe of Sounds Vol. 1]] | Yes
 Rarefaction | [[A Poke in the Ear with a Sharp Stick (SDII)]] | No
 Roland | [[L-CD702 Orchestral Family Vol. 1]] | No
 Sound Ideas | [Series 1000](../blob/main/pdfs/Sound%20Ideas%20Series%201000.pdf) | No

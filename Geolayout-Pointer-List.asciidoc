@@ -1,5 +1,8 @@
 SM64 Geometry Layout Pointer List Sorted By Banks, by VL-Tone (c) 2007. starxon (at) gmail (dot) com
 http://homepage.mac.com/qubedstudios/
+
+Original Site http://qubedstudios.rustedlogic.net/SM64GeoLayoutPtrs.txt
+
 ------------------------------------------------------------------------------------------------------------------------------------------
 
 Note: I don't mind

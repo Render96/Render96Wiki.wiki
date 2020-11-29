@@ -24,8 +24,8 @@ Sound Ideas | [Warner Bros. SFX Library](../blob/main/pdfs/Warner%20Bros.%20SFX%
 Sound Ideas | [Universal Studios SFX Library](../blob/main/pdfs/Universal%20Studios%20SFX%20Library.pdf) | No
 Spectrasonics | [[Bass Legends Disc 1]] | No
 Spectrasonics | [[Bass Legends Disc 2]] | No
-Unknown | [[Prosonus Orchestral Hans Zimmer Guitars]] | No
 Spectrasonics | [[Supreme Beats African/Contemporary]] | No
+Unknown | [[Prosonus Orchestral Hans Zimmer Guitars]] | No
 ---
 Company | Hardware
 --- | ---

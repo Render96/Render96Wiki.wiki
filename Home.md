@@ -8,6 +8,12 @@ These findings will be found in the Other Findings section under texture sources
 
 ***
 
+| About Render96             | Community Links                 | Credits
+|----------------------------|---------------------------------|-------------------------------
+| [[https://i.imgur.com/XMC5Ap0.png]] | [[https://i.imgur.com/LZ2NrBR.png]] | [[https://i.imgur.com/zVkKpzG.png]]
+| [[Click here to learn more]] | [Community Links](https://linktr.ee/Render96)  | [The people behind it all](https://docs.google.com/spreadsheets/d/1FAHdbwGgGGAH-BthzRfX0S6YZwqitiO4_52ORsmJJXY/edit)
+| What started the project and what we are doing | Check us out via the link above to stay up to date | A step-by-step guide to running Snowplow | Detailed technical documentation on Snowplow and its six sub-systems |
+
 Table of Contents
 ---
 
@@ -20,4 +26,4 @@ Table of Contents
 
 ##### **very WIP under construction, expect messy grammar**
 
-[[https://github.com/pokeheadroom/RENDER96-HD-TEXTURE-PACK/blob/09198d777049f934a89d44aa93bcf4ed131ee346/gfx/textures/segment2/segment2.05A00.rgba16.png]]
+

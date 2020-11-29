@@ -1,5 +1,6 @@
 # Level geolayout importer/exporter by AndresL64 (DECOMP ONLY)
-# Guide edited by DorfDork
+Guide edited by DorfDork
+---
 Tools Needed:
 
 * Super Mario 64 Rom (Expanded)

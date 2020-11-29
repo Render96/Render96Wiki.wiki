@@ -7,7 +7,7 @@ AKAI | [[CD-ROM Sound Library Vol. 1 XL]] | No
 AKAI | [[CD-ROM Sound Library Vol. 2]] | No
 Best Service | [[Gigapack Disc 2]] | No
 Best Service | [[Voice Spectral]] | Yes
-Big Fish Audio | [[Megaton Bomb]] | Yes
+Big Fish Audio | [[Megaton Bomb]] | [Yes](https://archive.org/details/big-fish-audio-megaton-bomb-2-cd.-7z)
 Big Fish Audio | [[Prosonus Orchestral Brass]] | No
 Big Fish Audio | [[Prosonus The Orchestral Collection]] | No
 Big Fish Audio | [[Prosonus Vol. 1 Orchestral Strings]] | No

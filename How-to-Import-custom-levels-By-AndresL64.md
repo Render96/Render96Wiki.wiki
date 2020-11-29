@@ -1,0 +1,11 @@
+# Level geolayout importer/exporter by AndresL64 (DECOMP ONLY)
+Tools Needed:
+
+* Super Mario 64 Rom (Expanded)
+* SM64 Decomp
+* Blender 2.8 or higher
+* [Fast64 Blender Plugin](https://bitbucket.org/kurethedead/fast64/src/master/)
+* [[Geolayout Pointer List]]
+# LEVEL GEOLAYOUT IMPORTER/EXPORTER
+Exporting a level geolayout will not change the collisions or an object's position around the level. This is useful for levels that are a reimagining or simple texture changes
+

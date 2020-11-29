@@ -1,3 +1,5 @@
+![](https://i.imgur.com/xmjElRy.png)
+
 # Welcome to the RENDER96 Wiki!
 
 This wiki is made to present information on the texture libraries used by Nintendo to create Super Mario 64's textures and other trivia regarding them with other games. Secondarily this will be a general purpose resource for creating assets related to Super Mario 64 and Fast64 _(Tool used to create custom graphics and levels within the SM64 PC port)_

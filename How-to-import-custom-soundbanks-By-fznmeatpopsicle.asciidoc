@@ -1,9 +1,4 @@
-How to add a custom soundbank into decomp
-
-What you need:
-
-* SM64 Decomp
----
+# How to add a custom soundbank into decomp
 
 * Step 1. Convert the sound to `.AIFF`. The sound in question must be single channel.
 

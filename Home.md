@@ -11,7 +11,7 @@ These findings will be found in the Other Findings section under texture sources
 ***
 
 
-![](https://i.imgur.com/n3igOiX.png)
+![](https://i.imgur.com/LrZ4mK5.png)
 
 | About Render96             | Community Links                 | Credits
 |:--------------------------:|:-------------------------------:|:------------------------------:

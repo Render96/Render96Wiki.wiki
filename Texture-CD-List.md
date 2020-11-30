@@ -10,3 +10,5 @@ Sozaijiten | [[Material Dictionary Volume 4: Flame, Spark & Water]] | No
 Sozaijiten | [[Material Dictionary Volume 5: Sky & Clouds]] | No
 VOLT-AGE | [[Bakku no Oni WABI (バックの鬼 侘)]] | [Yes](https://archive.org/details/bakku-no-oni-wabi.-7z)
 VOLT-AGE | [[Bakku No Oni SABI (バックの鬼寂)]] | [Yes](https://archive.org/details/bakku-no-oni-sabi.-7z)
+
+![](https://i.imgur.com/n3igOiX.png)

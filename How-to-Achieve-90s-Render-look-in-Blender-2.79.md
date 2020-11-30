@@ -8,3 +8,7 @@ In Blender Render
 
 >Do not use ambient occlusion
 >Don't use soft shadows
+
+<p align="center">
+<img src="https://i.imgur.com/6PSAZBn.png">
+</p>

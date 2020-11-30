@@ -1,4 +1,4 @@
-![](https://www.suruga-ya.jp/database/pics_light/game/145044026.jpg)
+![](https://www.suruga-ya.jp/database/pics_light/game/145044026.jpg)![](https://i.imgur.com/0ThIfPv.png)
 
 * https://www.sozaijiten.com/cdrom/sozaijiten.asp?vol=1
 * https://www.sozaijiten.com/files/pdf/listpdf/sj1list.pdf

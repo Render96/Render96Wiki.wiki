@@ -10,6 +10,9 @@ These findings will be found in the Other Findings section under texture sources
 
 ***
 
+
+![](https://i.imgur.com/TOe6Zbj.png)
+
 | About Render96             | Community Links                 | Credits
 |:--------------------------:|:-------------------------------:|:------------------------------:
 | [[https://i.imgur.com/XMC5Ap0.png]] | [[https://i.imgur.com/LZ2NrBR.png]] | [[https://i.imgur.com/zVkKpzG.png]]

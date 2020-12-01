@@ -10,5 +10,5 @@ In Blender Render
 >Don't use soft shadows
 
 <p align="center">
-<img src="https://i.imgur.com/6PSAZBn.png">
+<img src="https://i.imgur.com/CDxq1fT.png">
 </p>

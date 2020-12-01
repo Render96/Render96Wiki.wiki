@@ -1,6 +1,6 @@
 ### If you want to see an example on how these texture findings are being used check out the [Render96 HD Texture Pack](https://github.com/pokeheadroom/RENDER96-HD-TEXTURE-PACK)
 
-![](https://i.imgur.com/yL9g8zd.png)
+![](https://i.imgur.com/vvq3tP6.png)
 
 Company | Library | Abandonware?
 --- | --- | ---

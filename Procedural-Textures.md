@@ -7,3 +7,7 @@
 These textures are made from computer generated procedural textures that can be found inside 3D programs. The ones used with SM64 were made with what came inside PowerAnimator. These specific Procedurals can still be obtained inside **Autodesk Alias** to this day. They may be inside **Maya** and **3Ds Max** but we need someone to test it.
 
 >Blender and other 3D programs contain similar procedurals but have not yielded the same results so far but will produce something similar
+
+<p align="center">
+<img src="https://i.imgur.com/6PSAZBn.png">
+</p>

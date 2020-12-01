@@ -9,5 +9,5 @@ These textures are made from computer generated procedural textures that can be 
 >Blender and other 3D programs contain similar procedurals but have not yielded the same results so far but will produce something similar
 
 <p align="center">
-<img src="https://i.imgur.com/6PSAZBn.png">
+<img src="https://i.imgur.com/CDxq1fT.png">
 </p>

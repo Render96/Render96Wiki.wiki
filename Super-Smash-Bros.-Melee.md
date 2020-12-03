@@ -1,4 +1,4 @@
-# Material Dictionary Volume 5: Walls and Soils
+# Material Dictionary Volume 5: Walls & Soils
 
 ![](https://i.imgur.com/5qO1HIi.jpg)
 
@@ -9,6 +9,34 @@ These are used for the garden surrounding in the Peach's Castle stage. This sect
 
 ![](https://i.imgur.com/g83QPq7.png)
 
-# Material Dictionary Volume 12
+# Material Dictionary Volume 12: Vegetables & Fruits
 
 ![](https://i.imgur.com/zaEaOCZ.jpg)
+
+## There's too many!
+
+
+
+A lot of the images are used for the Food in the smash series.
+
+![](https://i.imgur.com/3nWI3GA.png)
+
+# Material Dictionary Volume 16: Barks & Annual rings
+
+![](https://i.imgur.com/p1NghsL.jpg)
+
+## SQ194
+
+![](http://i.sozaijiten.com/preview/990/99016194_PW.jpg)
+
+Used for Ice Climbers hammer
+
+![](https://i.imgur.com/b20qaof.png)
+
+# Material Dictionary Volume 22: Food & Dishes 
+
+![](https://i.imgur.com/EaasCCh.jpg)
+
+# Material Dictionary Volume 22: Cooking Japanese, Western & Chinese
+
+![](https://i.imgur.com/h1lec8Y.jpg)

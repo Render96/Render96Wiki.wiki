@@ -1,6 +1,6 @@
 # Material Dictionary Volume 5: Sky & Clouds
 
-![](https://www.suruga-ya.jp/database/pics_light/game/145033984.jpg)
+![](https://i.imgur.com/ZpMAVXi.jpg)
 
 * https://www.sozaijiten.com/cdrom/sozaijiten.asp?vol=5
 

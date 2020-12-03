@@ -19,6 +19,8 @@ These are used for the garden surrounding in the Peach's Castle stage. This sect
 
 ![](http://i.sozaijiten.com/preview/990/99014001_PW.jpg) ![](http://i.sozaijiten.com/preview/990/99014010_PW.jpg) ![](http://i.sozaijiten.com/preview/990/99014017_PW.jpg) ![](http://i.sozaijiten.com/preview/990/99014044_PW.jpg) ![](http://i.sozaijiten.com/preview/990/99014046_PW.jpg) ![](http://i.sozaijiten.com/preview/990/99014049_PW.jpg) ![](http://i.sozaijiten.com/preview/990/99014060_PW.jpg) ![](http://i.sozaijiten.com/preview/990/99014096_PW.jpg)
 
+<img src="http://i.sozaijiten.com/preview/990/99014001_PW.jpg" width="400" height="300"> <img src="http://i.sozaijiten.com/preview/990/99014010_PW.jpg" width="400" height="300"> <img src="http://i.sozaijiten.com/preview/990/99014017_PW.jpg" width="400" height="300"> <img src="http://i.sozaijiten.com/preview/990/99014044_PW.jpg" width="400" height="300">
+
 A lot of the images are used for the Food in the smash series.
 
 ![](https://i.imgur.com/3nWI3GA.png)
@@ -38,6 +40,11 @@ Used for Ice Climbers hammer
 # Material Dictionary Volume 22: Food & Dishes 
 
 ![](https://i.imgur.com/EaasCCh.jpg)
+
+## More food!
+
+<img src="http://i.sozaijiten.com/preview/990/99022003_PW.jpg" width="400" height="300"> <img src="http://i.sozaijiten.com/preview/990/99022013_PW.jpg" width="400" height="300"> 
+
 
 # Material Dictionary Volume 22: Cooking Japanese, Western & Chinese
 

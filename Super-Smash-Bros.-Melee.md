@@ -25,7 +25,9 @@ A lot of the images are used for the Food in the smash series.
 
 # Material Dictionary Volume 16: Barks & Annual rings
 
-![](https://i.imgur.com/p1NghsL.jpg)
+<img src="https://i.imgur.com/QKBMXvh.jpg" width="500" height="450">
+
+* https://www.sozaijiten.com/cdrom/sozaijiten.asp?vol=16
 
 ## SQ194
 
@@ -41,7 +43,7 @@ Used for Ice Climbers hammer
 
 ## More food!
 
-<img src="http://i.sozaijiten.com/preview/990/99022003_PW.jpg" width="400" height="300"> <img src="http://i.sozaijiten.com/preview/990/99022013_PW.jpg" width="400" height="300"> 
+<img src="http://i.sozaijiten.com/preview/990/99022003_PW.jpg" width="400" height="300"> <img src="http://i.sozaijiten.com/preview/990/99022013_PW.jpg" width="400" height="300"> <img src="http://i.sozaijiten.com/preview/990/99022056_PW.jpg" width="400" height="300">
 
 
 # Material Dictionary Volume 22: Cooking Japanese, Western & Chinese

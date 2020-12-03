@@ -5,7 +5,7 @@
 ## SH037 and SH038
 ![](http://i.sozaijiten.com/preview/990/99008037_PW.jpg) ![](http://i.sozaijiten.com/preview/990/99008038_PW.jpg)
 
-These are used for the garden surrounding in the Peach's Castle stage. This section is never actually capable of seeing in-game as it's always off-camera.
+These are used for the garden surrounding in the Peach's Castle stage. This section is never actually capable of being seen in-game as it's always off-camera.
 
 ![](https://i.imgur.com/g83QPq7.png)
 
@@ -13,9 +13,11 @@ These are used for the garden surrounding in the Peach's Castle stage. This sect
 
 ![](https://i.imgur.com/zaEaOCZ.jpg)
 
+* https://www.sozaijiten.com/cdrom/sozaijiten.asp?vol=14
+
 ## There's too many to name!
 
-![](http://i.sozaijiten.com/preview/990/99014001_PW.jpg) ![](http://i.sozaijiten.com/preview/990/99014010_PW.jpg) ![](http://i.sozaijiten.com/preview/990/99014017_PW.jpg) ![](http://i.sozaijiten.com/preview/990/99014044_PW.jpg) ![](http://i.sozaijiten.com/preview/990/99014049_PW.jpg) ![](http://i.sozaijiten.com/preview/990/99014060_PW.jpg) 
+![](http://i.sozaijiten.com/preview/990/99014001_PW.jpg) ![](http://i.sozaijiten.com/preview/990/99014010_PW.jpg) ![](http://i.sozaijiten.com/preview/990/99014017_PW.jpg) ![](http://i.sozaijiten.com/preview/990/99014044_PW.jpg) ![](http://i.sozaijiten.com/preview/990/99014046_PW.jpg) ![](http://i.sozaijiten.com/preview/990/99014049_PW.jpg) ![](http://i.sozaijiten.com/preview/990/99014060_PW.jpg) ![](http://i.sozaijiten.com/preview/990/99014096_PW.jpg)
 
 A lot of the images are used for the Food in the smash series.
 

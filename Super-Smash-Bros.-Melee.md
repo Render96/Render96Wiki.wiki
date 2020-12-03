@@ -35,7 +35,7 @@ A lot of the images are used for the Food in the smash series.
 
 Used for Ice Climbers hammer
 
-![](https://i.imgur.com/b20qaof.png)
+<img src="https://i.imgur.com/b20qaof.png" width="600" height="504">
 
 # Material Dictionary Volume 22: Food & Dishes 
 

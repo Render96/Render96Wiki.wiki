@@ -1,6 +1,8 @@
-# Material Dictionary Volume 5: Walls & Soils
+# Material Dictionary Volume 8: Walls & Soils
 
 ![](https://i.imgur.com/5qO1HIi.jpg)
+
+* https://www.sozaijiten.com/cdrom/sozaijiten.asp?vol=8
 
 ## SH037 and SH038
 
@@ -33,7 +35,7 @@ A lot of the images are used for the Food in the smash series.
 
 ## SQ194
 
-![](http://i.sozaijiten.com/preview/990/99016194_PW.jpg)
+<img src="http://i.sozaijiten.com/preview/990/99016194_PW.jpg" width="400" height="300">
 
 Used for Ice Climbers hammer
 

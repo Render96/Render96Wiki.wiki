@@ -21,11 +21,24 @@ Okay so this didn't actually make it into the game but it's worth noting. Now wi
 
 We'll start its journey with Rare here.
 
+![](https://i.imgur.com/rIkoReP.png)
+
+Shows up on the edges of the floor.
+
+![](https://i.imgur.com/cN1LNc4.png)
+
 # Killer Instinct Gold
 
 Appears on the ground here.
 
 ![](https://i.imgur.com/iBSFfiJ.jpg)
+
+# Mortal Kombat 3
+
+Speaking of fighting games, here it is in MK3
+
+![](https://i.imgur.com/4IqO4yc.png)
+
 
 # Donkey Kong Country 2 
 
@@ -57,4 +70,70 @@ This is one of the most subtle examples but look closely at the pattern here.
 ## Minecart Mayhem
 
 ![](https://i.imgur.com/ZLuWKem.png)
+
+# Conker's Bad Fur Day
+
+DK isn't the only Rare platformer to know these bricks.
+
+![](https://i.imgur.com/DMNtnjz.png)
+
+## Twelve Tales
+
+It also shows up in Twelve Tales, the more innocent unreleased previous version of CBFD.
+
+![](https://i.imgur.com/SzmuBFV.png)
+
+# Starfox Adventures
+
+This thing isn't just limited to N64. With all of these Rare games appearing you might know what game this is leading to...
+
+![](https://i.imgur.com/XARORUX.png)
+
+# Turok
+
+That's right, Turok. Wait, that's not what you expected?
+
+![](https://i.imgur.com/SSvZERh.png)
+
+# Banjo Kazooie
+
+This game uses these bricks even more than DK64 does. Seriously they're everywhere even greeting you at the start of the game inside Banjo's house.
+
+![](https://i.imgur.com/UaeDTRs.png)
+
+![](https://i.imgur.com/ZygCcfp.png)
+
+![](https://i.imgur.com/eMMvRWq.png)
+
+![](https://i.imgur.com/bNoFbz5.png)
+
+## Beta
+
+Spiral Hill even used to be made out of cobble_stone!
+
+![](https://i.imgur.com/wrlW0zH.png)
+
+# Banjo Tooie
+
+Naturally since Banjo Kazooie has it, Tooie does too. This is the end of its currently known journey with Rare but it's not the end in other games.
+
+![](https://i.imgur.com/KVwOArw.png)
+
+# Medievil
+
+PS1 games love it too! This appears in the opening cutscene and probably more
+
+![](https://i.imgur.com/rFIclr8.png)
+
+# Final Fantasy 7
+
+We need more investigating with this game but we're pretty certain it appears in a few backgrounds. This is the final game we know of it in currently.
+
+![](https://i.imgur.com/HIVbdHj.png)
+
+# HANS IM GLÜCK - ABOVE AND ABOVE - GAME OF THE YEAR 1991 - ISSUE 1994
+
+Wait this isn't a video game? This thing appears in board games too! It's _**everywhere**_.
+
+![](https://i.imgur.com/xaOSr6c.jpg)
 

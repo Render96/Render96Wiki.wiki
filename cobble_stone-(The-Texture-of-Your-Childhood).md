@@ -137,3 +137,18 @@ Wait this isn't a video game? This thing appears in board games too! It's _**eve
 
 ![](https://i.imgur.com/xaOSr6c.jpg)
 
+# _So now that you're just as big of a fan of cobble_stone as we are, what is cobble_stone?_
+
+We think it's a stock texture that came bundled with Softimage programs on SGi machines (PowerAnimator). It was first discovered on the Autodesk website on this page. 
+
+https://knowledge.autodesk.com/ja/support/alias-products/learn-explore/caas/CloudHelp/cloudhelp/2014/JPN/Alias/files/GUID-83AED18E-3B82-40E5-AB58-FF33DDF85A67-htm.html
+
+![](https://i.imgur.com/jlc69DX.png)
+
+Despite how popular this thing is in video games, we can't find it anywhere online! **_Trust us we tried_** and we still don't have the source to this image. If you're capable of hunting down the origins of it and providing the original image size let us know because we need it!
+
+
+
+Since we theorize this came with Softimage software, take a look at this list of games that used it and see if you can find it in your favorite games too!
+
+https://the-idea.fandom.com/wiki/Softimage_3D#Games

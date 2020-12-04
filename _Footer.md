@@ -1,3 +1,13 @@
+<p align="center">
+  
+  [[Home]] |
+  [[Texture Sources for Super Mario 64]] |
+  [[Texture Sources for Other Games]]
+  
+</p>
+
+***
+
 # Wiki Organizers
 
 <img src="https://pbs.twimg.com/profile_images/847737416366538752/wXDnyxcW_400x400.jpg" width="32" height="32">   [**@Fanamelt**](https://twitter.com/FanamelT) <img src="https://cdn.cms-twdigitalassets.com/content/dam/help-twitter/twitter-logo.png" width="16" height="16"> 

@@ -2,8 +2,8 @@
 
 <img src="https://pbs.twimg.com/profile_images/847737416366538752/wXDnyxcW_400x400.jpg" width="32" height="32">   [**@Fanamelt**](https://twitter.com/FanamelT) <img src="https://cdn.cms-twdigitalassets.com/content/dam/help-twitter/twitter-logo.png" width="16" height="16"> 
 
-* Created Wiki
-* Found texture matches (SM64, Other Games) / Writes texture pages / Created site artwork
+>* Created Wiki
+>* Found texture matches (SM64, Other Games) / Writes texture pages / Created site artwork
 
 <img src="https://pbs.twimg.com/profile_images/1294969011697057795/mXjl-me5_400x400.jpg" width="32" height="32">   [**@DorfDork**](https://twitter.com/FanamelT) <img src="https://cdn.cms-twdigitalassets.com/content/dam/help-twitter/twitter-logo.png" width="16" height="16"> 
 

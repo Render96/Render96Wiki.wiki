@@ -12,6 +12,11 @@ Tools Needed:
 # LEVEL GEOLAYOUT IMPORTER/EXPORTER
 Exporting a level geolayout will not change the collisions or an object's position around the level. This is useful for levels that are a reimagining or simple texture changes
 
+# Table of Contents:
+- [Section 1: SETTING UP FAST 64 AND IMPORT A LEVEL MESH](#Section-1:-SETTING-UP-FAST-64-AND-IMPORT-A-LEVEL-MESH)
+- [Section 2: EDITING MESH, TEXTURES AND EXPORT](#Section-2:-EDITING-MESH,-TEXTURES-AND-EXPORT)
+- [Section 3: PUTTING THE LEVEL INTO THE GAME](#Section-3:-PUTTING-THE-LEVEL-INTO-THE-GAME)
+
 # Section 1: SETTING UP FAST 64 AND IMPORT A LEVEL MESH
 ### 1.) Within the Fast64 addon, set up your file settings like so:
 ![](https://i.imgur.com/GoO9PUn.png)

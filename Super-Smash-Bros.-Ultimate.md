@@ -6,7 +6,7 @@ This is the most recent game known to use the Sozaijiten CD series (Super Mario 
 
 ![](https://i.imgur.com/5qO1HIi.jpg)
 
-* https://www.sozaijiten.com/cdrom/sozaijiten.asp?vol=8
+### https://www.sozaijiten.com/cdrom/sozaijiten.asp?vol=8
 
 ## SH037 and SH038
 
@@ -23,7 +23,7 @@ These were directly ported over from Super Smash Bros. Melee and are still used 
 
 ![](https://i.imgur.com/zaEaOCZ.jpg)
 
-* https://www.sozaijiten.com/cdrom/sozaijiten.asp?vol=14
+### https://www.sozaijiten.com/cdrom/sozaijiten.asp?vol=14
 
 ## SN001
 
@@ -36,7 +36,7 @@ The Apple returns from Melee.
 <img src="https://i.imgur.com/EaasCCh.jpg" width="450" height="400">
 
 
-* https://www.sozaijiten.com/cdrom/sozaijiten.asp?vol=22
+### https://www.sozaijiten.com/cdrom/sozaijiten.asp?vol=22
 
 ## More food!
 
@@ -46,7 +46,7 @@ The Apple returns from Melee.
 
 <img src="https://i.imgur.com/h1lec8Y.jpg" width="480" height="400">
 
-* https://www.sozaijiten.com/cdrom/sozaijiten.asp?vol=73
+### https://www.sozaijiten.com/cdrom/sozaijiten.asp?vol=73
 
 ## CZ147
 
@@ -58,7 +58,7 @@ Spaghetti returns from Melee!
 
 <img src="https://i.imgur.com/F4QBjdF.jpg" width="400" height="400">
 
-* http://www.sozaijiten.com/cdrom/sozaijiten.asp?vol=163
+### http://www.sozaijiten.com/cdrom/sozaijiten.asp?vol=163
 
 ## GT061
 

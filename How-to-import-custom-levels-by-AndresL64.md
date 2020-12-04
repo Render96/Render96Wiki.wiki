@@ -65,3 +65,26 @@ DONT ASSING THE MESH ON 2 OR MORE BONES, every bone must have his own mesh
 
 ### 5.) Go to SM64 GEOLAYOUT EXPORTER, and in “export” select “c”, in “export type” select level data:
 ![](https://i.imgur.com/7vUTQij.png)
+
+### 6.) Select the level to replace and choose a name for it (The name can be anything you want it to be. Be sure to remember the name as we will use it later)
+![](https://i.imgur.com/x2sh3he.png)
+
+### Now you can click on “Export Armature Geolayout”, wait until the success logo appears
+
+# Section 3: PUTTING THE LEVEL INTO THE GAME
+### 1.) Go to your decomp directory and you will find you folder with the level in it
+![](https://i.imgur.com/z41DRbl.png)
+### Open the folder and open the “geo.inc.c” file:
+![](https://i.imgur.com/cZi1NRf.png)
+### Copy these lines of code:
+![](https://i.imgur.com/65sN3OZ.png)
+
+### 2.) Now go to this directory and open up the “geo.inc.c”
+![](https://i.imgur.com/pmTz3wz.png)
+
+### 3.) Delete or comment this lines and paste the lines of the “geo.inc.c” of your level
+![](https://i.imgur.com/EQ1XeOV.png)
+![](https://i.imgur.com/j1tuCwS.png)
+
+### 4.) Save and compile 😊
+![](https://i.imgur.com/qOLq9xG.png)

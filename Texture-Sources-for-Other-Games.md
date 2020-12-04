@@ -2,18 +2,22 @@
 
 These pages are undergoing construction still, expect messy grammar or missing details.
 
+| **Frequently Used Textures Without a Home** |
+| ----------- | 
+| [[cobble_stone (The Texture of your Childhood)]]     |
+
 | **Nintendo 64**     |
 | ----------- | 
 | The Legend of Zelda: Ocarina of Time      |
 | The Legend of Zelda: Majora's Mask   |
 | Pilot Wings 64   |
-|                  |
-| **Frequently used N64 Texture:** [[cobble_stone (The Texture of your Childhood)]] |
+
 
 |**Gamecube**    |
 | ----------- | 
 | Sonic Adventure DX     |
 | [[Super Smash Bros. Melee]]     |
+| Kirby Air Ride     |
 
 |**Wii**    |
 | ----------- | 
@@ -28,5 +32,9 @@ These pages are undergoing construction still, expect messy grammar or missing d
 | ----------- | 
 | [[Super Smash Bros. Ultimate ]]     |
 
+|**Miscellaneous Other Findings**    |
+| ----------- | 
+| Box Art Textures     |
+| Instruction Manual Textures |
 
 

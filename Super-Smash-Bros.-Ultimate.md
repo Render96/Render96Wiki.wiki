@@ -1,6 +1,5 @@
 ![](https://i.imgur.com/bKvt0h2.jpg)
-
-🎼	
+	
 >Colors weave into a spire of flame♪
 
 >Distant sparks call to a past still unnamed♪

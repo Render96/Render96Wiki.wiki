@@ -1,6 +1,6 @@
 ![](https://i.imgur.com/bKvt0h2.jpg)
 
-This is the most recent game known to the use Sozaijiten CD series (Super Mario 64 is the oldest known). There's also some carry overs from Melee's Sozaijiten CD usage. **Potential to find more matches is high.**
+This is the most recent game known to use the Sozaijiten CD series (Super Mario 64 is the oldest known). There's also some carry overs from Melee's Sozaijiten CD usage. **Potential to find more matches is high.**
 
 # Material Dictionary Volume 8: Walls & Soils
 
@@ -19,9 +19,44 @@ These were directly ported over from Super Smash Bros. Melee and are still used 
 
 <img src="https://i.imgur.com/AwgWHMs.png" width="956" height="480">
 
+# Material Dictionary Volume 12: Vegetables & Fruits
+
+![](https://i.imgur.com/zaEaOCZ.jpg)
+
+* https://www.sozaijiten.com/cdrom/sozaijiten.asp?vol=14
+
+## SN001
+
+<img src="http://i.sozaijiten.com/preview/990/99014001_PW.jpg" width="400" height="300"> 
+
+The Apple returns from Melee.
+
+# Material Dictionary Volume 22: Food & Dishes 
+
+<img src="https://i.imgur.com/EaasCCh.jpg" width="450" height="400">
+
+
+* https://www.sozaijiten.com/cdrom/sozaijiten.asp?vol=22
+
+## More food!
+
+<img src="http://i.sozaijiten.com/preview/990/99022013_PW.jpg" width="400" height="300"> <img src="http://i.sozaijiten.com/preview/990/99022097_PW.jpg" width="400" height="300">
+
+# Material Dictionary Volume 22: Cooking Japanese, Western & Chinese
+
+<img src="https://i.imgur.com/h1lec8Y.jpg" width="480" height="400">
+
+* https://www.sozaijiten.com/cdrom/sozaijiten.asp?vol=73
+
+## CZ147
+
+<img src="http://i.sozaijiten.com/preview/990/99073147_PW.jpg" width="400" height="300">
+
+Spaghetti returns from Melee!
+
 # Material Dictionary Volume 163: Sweets & Confectioneries
 
-![](https://i.imgur.com/F4QBjdF.jpg)
+<img src="https://i.imgur.com/F4QBjdF.jpg" width="400" height="400">
 
 * http://www.sozaijiten.com/cdrom/sozaijiten.asp?vol=163
 

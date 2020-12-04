@@ -8,7 +8,7 @@ This is the most recent game known to use the Sozaijiten CD series (Super Mario 
 
 ### https://www.sozaijiten.com/cdrom/sozaijiten.asp?vol=8
 
-## SH037 and SH038
+## SH037, SH038
 
 <img src="http://i.sozaijiten.com/preview/990/99008037_PW.jpg" width="400" height="300"> <img src="http://i.sozaijiten.com/preview/990/99008038_PW.jpg" width="400" height="300">
 
@@ -38,9 +38,11 @@ The Apple returns from Melee.
 
 ### https://www.sozaijiten.com/cdrom/sozaijiten.asp?vol=22
 
-## More food!
+## SW013, SW097
 
 <img src="http://i.sozaijiten.com/preview/990/99022013_PW.jpg" width="400" height="300"> <img src="http://i.sozaijiten.com/preview/990/99022097_PW.jpg" width="400" height="300">
+
+Cheese and Chicken return from Melee
 
 # Material Dictionary Volume 22: Cooking Japanese, Western & Chinese
 

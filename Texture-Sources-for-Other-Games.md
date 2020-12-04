@@ -1,3 +1,5 @@
+#### Although these games aren't our priority we feel like it's important to document what we find so the information can be used to make more discoveries. We encourage anyone to use this information for their own projects or wiki's.
+
 These pages are undergoing construction still, expect messy grammar or missing details.
 
 | **Nintendo 64**     |

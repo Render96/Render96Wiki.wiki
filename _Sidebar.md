@@ -1,5 +1,5 @@
 - ## [[Home]]
-- ## [[Texture CD List]]
+- ## [[Texture Sources for Super Mario 64]]
 - ## [[Texture Sources for Other Games]]
 - ## [[Procedural Textures]]
 - ## [[Audio CD List]]

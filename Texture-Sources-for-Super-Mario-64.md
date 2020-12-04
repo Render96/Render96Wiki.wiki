@@ -1,4 +1,4 @@
-### If you want to see an example on how these texture findings are being used check out the [Render96 HD Texture Pack](https://github.com/pokeheadroom/RENDER96-HD-TEXTURE-PACK)
+#### If you wish to find new discoveries yourself the CD's listed here may still have matches we didn't notice. Any CD in the Sozaijiten series after Volume 9 is unlikely to have matches for SM64 but are likely to be used in other games made afterwards.
 
 ![](https://i.imgur.com/vvq3tP6.png)
 
@@ -13,3 +13,7 @@ VOLT-AGE | [[Bakku no Oni WABI (バックの鬼 侘)]] | [Yes](https://archive.o
 VOLT-AGE | [[Bakku No Oni SABI (バックの鬼寂)]] | [Yes](https://archive.org/details/bakku-no-oni-sabi.-7z)
 
 ![](https://i.imgur.com/dvntX30.png)
+
+
+***
+### If you want to see an example on how these texture findings are being used check out the [Render96 HD Texture Pack](https://github.com/pokeheadroom/RENDER96-HD-TEXTURE-PACK)

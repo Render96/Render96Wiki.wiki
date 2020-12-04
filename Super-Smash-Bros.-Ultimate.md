@@ -9,6 +9,8 @@
 
 >Search your soul and reawaken the undying light♪
 
+![](https://i.imgur.com/sM0dRu8.png)
+
 This is the most recent game known to use the Sozaijiten CD series (Super Mario 64 is the oldest known). There's also some carry overs from Melee's Sozaijiten CD usage. **Potential to find more matches is high.**
 
 # Material Dictionary Volume 8: Walls & Soils

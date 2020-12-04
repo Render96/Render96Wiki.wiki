@@ -5,6 +5,8 @@ These pages are undergoing construction still, expect messy grammar or missing d
 | The Legend of Zelda: Ocarina of Time      |
 | The Legend of Zelda: Majora's Mask   |
 | Pilot Wings 64   |
+|                  |
+| **Frequently used N64 Texture:** [[cobble_stone (The Texture of your Childhood)]] |
 
 |**Gamecube**    |
 | ----------- | 

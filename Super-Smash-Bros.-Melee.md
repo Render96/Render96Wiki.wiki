@@ -1,3 +1,7 @@
+![](https://m.media-amazon.com/images/I/51JVNG4P1DL.jpg)
+
+This game loves to use the Sozaijiten CD volumes. We've currently barely scratched the surface as there's still a lot here to be discovered. It's very likely you could come across a finding yourself by comparing in-game textures with the Sozai CD's.
+
 # Material Dictionary Volume 8: Walls & Soils
 
 ![](https://i.imgur.com/5qO1HIi.jpg)
@@ -61,7 +65,7 @@ https://www.sozaijiten.com/cdrom/sozaijiten.asp?vol=22
 
 ## Again even more food!
 
-<img src="http://i.sozaijiten.com/preview/990/99073007_PW.jpg" width="400" height="300"> <img src="http://i.sozaijiten.com/preview/990/99073014_PW.jpg" width="400" height="300"> <img src="http://i.sozaijiten.com/preview/990/99073021_PW.jpg" width="400" height="300"> <img src="http://i.sozaijiten.com/preview/990/99073045_PW.jpg" width="400" height="300"> <img src="http://i.sozaijiten.com/preview/990/99073058_PW.jpg" width="400" height="300"> <img src="http://i.sozaijiten.com/preview/990/99073066_PW.jpg" width="400" height="300"> <img src="http://i.sozaijiten.com/preview/990/99073140_PW.jpg" width="400" height="300"> <img src="http://i.sozaijiten.com/preview/990/99073147_PW.jpg" width="400" height="300">
+<img src="http://i.sozaijiten.com/preview/990/99073007_PW.jpg" width="400" height="300"> <img src="http://i.sozaijiten.com/preview/990/99073014_PW.jpg" width="400" height="300"> <img src="http://i.sozaijiten.com/preview/990/99073023_PW.jpg" width="400" height="300"> <img src="http://i.sozaijiten.com/preview/990/99073021_PW.jpg" width="400" height="300"> <img src="http://i.sozaijiten.com/preview/990/99073045_PW.jpg" width="400" height="300"> <img src="http://i.sozaijiten.com/preview/990/99073058_PW.jpg" width="400" height="300"> <img src="http://i.sozaijiten.com/preview/990/99073066_PW.jpg" width="400" height="300"> <img src="http://i.sozaijiten.com/preview/990/99073140_PW.jpg" width="400" height="300"> <img src="http://i.sozaijiten.com/preview/990/99073147_PW.jpg" width="400" height="300">
  
 
  

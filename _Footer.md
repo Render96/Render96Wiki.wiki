@@ -1,6 +1,39 @@
-# Our findings are still incomplete and a ongoing process.
-If you wish to find new discoveries yourself the CD's listed here may still have matches we didn't notice. Any CD in the Sozaijiten series after CD 10 is unlikely to have matches for SM64 but may be used in other Nintendo titles made afterwards as we know Nintendo still use these CD's to this day thanks to a match found in the 3D Challenge 3DS tech demo.
+# Wiki Organizers
 
-SM64 began development in 1994 and all of the CD's found to have matches date near that time and have origins from Japan so there's potential in anything close to that year and region.
+<img src="https://pbs.twimg.com/profile_images/847737416366538752/wXDnyxcW_400x400.jpg" width="32" height="32">   [**@Fanamelt**](https://twitter.com/FanamelT) <img src="https://cdn.cms-twdigitalassets.com/content/dam/help-twitter/twitter-logo.png" width="16" height="16"> 
 
->These findings are unrelated to the Gigaleaks and began on a mere google search of "Texture CD 1994" translated to Japanese and a lot of luck
+>* Created Wiki
+>* Found texture matches (SM64, Other Games) / Writes texture pages / Created site artwork
+
+<img src="https://pbs.twimg.com/profile_images/1294969011697057795/mXjl-me5_400x400.jpg" width="32" height="32">   [**@DorfDork**](https://twitter.com/FanamelT) <img src="https://cdn.cms-twdigitalassets.com/content/dam/help-twitter/twitter-logo.png" width="16" height="16"> 
+
+>* Leads Render96 Project
+>* Maintains Audio CD pages / Found Audio Samples used / Organized Fast64 Pages
+
+<img src="https://pbs.twimg.com/profile_images/1306689544847269910/XwRfoRFS_400x400.jpg
+" width="32" height="32">   [**@Hinzoto1**](https://twitter.com/Hinzoto1) <img src="https://cdn.cms-twdigitalassets.com/content/dam/help-twitter/twitter-logo.png" width="16" height="16"> 
+
+>* Found Audio Samples used
+
+<img src="https://pbs.twimg.com/profile_images/1282611425379319810/q4igKQ9x_400x400.jpg" width="32" height="32">   [**@Leonard85026417**](https://twitter.com/Leonard85026417) <img src="https://cdn.cms-twdigitalassets.com/content/dam/help-twitter/twitter-logo.png" width="16" height="16"> 
+
+>* Found texture matches (SM64, Other Games)
+
+<img src="https://pbs.twimg.com/profile_images/1139842950958071813/HBPl6Jep_400x400.jpg" width="32" height="32">   [**@PokeHeadroom**](https://twitter.com/PokeHeadroom) <img src="https://cdn.cms-twdigitalassets.com/content/dam/help-twitter/twitter-logo.png" width="16" height="16"> 
+
+>* Found texture matches (SM64) / Leads Render96 HD Texture Pack
+
+<img src="https://pbs.twimg.com/profile_images/1276214477478866949/gC6V3rDr_400x400.png" width="32" height="32">   [**@pm_pik**](https://twitter.com/pm_pik) <img src="https://cdn.cms-twdigitalassets.com/content/dam/help-twitter/twitter-logo.png" width="16" height="16"> 
+
+>* Provided and Archived Texture CD's
+
+<img src="https://pbs.twimg.com/profile_images/1330694777441021952/Lu6BdB5w_400x400.png" width="32" height="32">   [**@jycompany_**](https://twitter.com/jycompany_) <img src="https://cdn.cms-twdigitalassets.com/content/dam/help-twitter/twitter-logo.png" width="16" height="16"> 
+
+>* Found Matches (SM64)
+
+
+
+
+<img src="https://pbs.twimg.com/profile_images/1313207909908701184/zFXOxbm4_400x400.jpg" width="32" height="32">   [**@mrwater79321297**](https://twitter.com/mrwater79321297) <img src="https://cdn.cms-twdigitalassets.com/content/dam/help-twitter/twitter-logo.png" width="16" height="16"> 
+
+>* Maintains High Quality SM64 Render Collection / Bought Texture CD

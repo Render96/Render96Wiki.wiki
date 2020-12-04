@@ -1,5 +1,7 @@
 [Goddard Importer Plugin by Si Silicon](https://github.com/SIsilicon/Goddard-ImportExport-Project)
 ---
+[SM64 Decomp Tutorial Series by fznmeatpopsicle](https://www.youtube.com/playlist?list=PLIUt5Hi-8FNd_xR7C6qfknOXNWj04gBV3)
+---
 [[How to import vanilla custom levels by AndresL64]]
 ---
 [How to import fully custom levels by Mario9501](https://www.youtube.com/watch?v=UhDxnjgrsjE)

@@ -1,4 +1,6 @@
-![](https://i.imgur.com/k2xeby5.png)
+
+<img src="https://i.imgur.com/k2xeby5.png" width="768" height="600">
+
 ![](https://i.imgur.com/NvQxvYQ.png)
 
 * https://knowledge.autodesk.com/support/alias-products/learn-explore/caas/CloudHelp/cloudhelp/2019/ENU/Alias/files/GUID-F6A89577-02FC-4008-9C1E-A1B7F28BE287-htm.html

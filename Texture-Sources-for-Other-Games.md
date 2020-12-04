@@ -1,1 +1,28 @@
-Insert table links here ya dingus
+These pages are undergoing construction still, expect messy grammar or missing details.
+
+| **Nintendo 64**     |
+| ----------- | 
+| The Legend of Zelda: Ocarina of Time      |
+| The Legend of Zelda: Majora's Mask   |
+| Pilot Wings 64   |
+
+|**Gamecube**    |
+| ----------- | 
+| Sonic Adventure DX     |
+| [[Super Smash Bros. Melee]]     |
+
+|**Wii**    |
+| ----------- | 
+| [[Mario Party 8]]     |
+| Super Smash Bros. Brawl     |
+
+|**Wii U**    |
+| ----------- | 
+| Super Smash Bros. for Wii-U     |
+
+|**Switch**    |
+| ----------- | 
+| [[Super Smash Bros. Ultimate ]]     |
+
+
+

@@ -18,11 +18,16 @@ These pages are undergoing construction still, expect messy grammar or missing d
 | Sonic Adventure DX     |
 | [[Super Smash Bros. Melee]]     |
 | Kirby Air Ride     |
+| Peach's Castle (Unreleased Tech Demo) |
 
 |**Wii**    |
 | ----------- | 
 | [[Mario Party 8]]     |
 | Super Smash Bros. Brawl     |
+
+|**3DS** |
+| ------ |
+| 3D Challenge (Unreleased Tech Demo) |
 
 |**Wii U**    |
 | ----------- | 

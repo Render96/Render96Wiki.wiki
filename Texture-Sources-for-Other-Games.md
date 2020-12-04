@@ -1,6 +1,12 @@
 #### Although these games aren't our priority we feel like it's important to document what we find so the information can be used to make more discoveries. We encourage anyone to use this information for their own projects or wiki's.
 
-These pages are undergoing construction still, expect messy grammar or missing details.
+>These findings are unrelated to the Gigaleaks and began on a mere google search of "Texture CD 1994" translated to Japanese and a lot of luck
+
+##### **These pages are undergoing construction still, expect messy grammar or missing details.**
+
+
+***
+
 
 | **Frequently Used Textures Without a Home** |
 | ----------- | 

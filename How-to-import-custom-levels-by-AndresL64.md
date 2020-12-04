@@ -14,8 +14,8 @@ Exporting a level geolayout will not change the collisions or an object's positi
 
 # Table of Contents:
 - [Section 1: SETTING UP FAST 64 AND IMPORT A LEVEL MESH](#Section-1)
-- [Section 2: EDITING MESH, TEXTURES AND EXPORT](#Section-2:-EDITING-MESH,-TEXTURES-AND-EXPORT)
-- [Section 3: PUTTING THE LEVEL INTO THE GAME](#Section-3:-PUTTING-THE-LEVEL-INTO-THE-GAME)
+- [Section 2: EDITING MESH, TEXTURES AND EXPORT](#Section-2)
+- [Section 3: PUTTING THE LEVEL INTO THE GAME](#Section-3)
 
 Section 1
 ---
@@ -39,8 +39,10 @@ Section 1
 ### If you have done everything right then you'll get a result that looks like this! No textures or objects will be included with the import.
 ![](https://i.imgur.com/311giTP.png)
 
-Section 2: EDITING MESH, TEXTURES AND EXPORT
+Section 2
 ---
+# EDITING MESH, TEXTURES AND EXPORT
+
 ### 1.) Go ahead to do some edits
 ![](https://i.imgur.com/4nmpnft.png)
 
@@ -80,8 +82,10 @@ DONT ASSING THE MESH ON 2 OR MORE BONES, every bone must have his own mesh
 
 ### Now you can click on “Export Armature Geolayout”, wait until the success logo appears
 
-Section 3: PUTTING THE LEVEL INTO THE GAME
+Section 3
 ---
+# PUTTING THE LEVEL INTO THE GAME
+
 ### 1.) Go to your decomp directory and you will find you folder with the level in it
 ![](https://i.imgur.com/z41DRbl.png)
 ### Open the folder and open the “geo.inc.c” file:

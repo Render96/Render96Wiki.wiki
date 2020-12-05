@@ -10,6 +10,38 @@ These textures are made from computer generated procedural textures that can be 
 
 >Blender and other 3D programs contain similar procedurals but have not yielded the same results so far but will produce something similar
 
+
+## sMarble
+
+![](https://i.imgur.com/Fl4aJ1m.png)
+
+This is used to make the box texture in this render.
+
+<img src="https://i.imgur.com/Lk4Zw90.png" width="300" height="360">
+
+
+## Ramp texture
+
+![](https://i.imgur.com/dIQhplh.png)
+
+This is what our good buddy Scuttlebug is made out of!
+
+![](https://static.wikia.nocookie.net/super-mario-64-official/images/5/57/Scuttlebug.jpg/revision/latest/scale-to-width-down/340?cb=20171224195827)
+
+## Leather texture
+
+![](https://i.imgur.com/AVsevKk.png)
+
+We theorize this is how Bowser's skin was made but we need definitive proof.
+
+<img src="https://i.imgur.com/dapaP8g.png" width="600" height="516">
+
+<img src="https://i.imgur.com/ir4LnaX.png" width="500" height="554">
+
+
+
+
 <p align="center">
 <img src="https://i.imgur.com/CDxq1fT.png">
 </p>
+

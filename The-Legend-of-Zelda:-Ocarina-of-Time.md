@@ -12,7 +12,7 @@ This game shares texture sources with Super Mario 64. Not much texture research 
 
 <img src="http://i.sozaijiten.com/preview/990/99001197_PW.jpg" width="400" height="300">
 
-These rocks are used for a lot of Dodongo's Cavern and also appear in the Duku Tree. They also are used in Bob-omb Battlefield in Super Mario 64 and the Mystic Ruins area in [[Sonic Adventure DX]]
+These rocks are used for a lot of Dodongo's Cavern and also appear in the Duku Tree. (They also are used in Bob-omb Battlefield in Super Mario 64 and the Mystic Ruins area in [[Sonic Adventure DX]])
 
 ![](https://i.imgur.com/wOZEJ0w.png)
 

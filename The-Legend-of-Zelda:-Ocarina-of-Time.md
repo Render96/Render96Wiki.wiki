@@ -26,7 +26,9 @@ These rocks are used for a lot of Dodongo's Cavern and also appear in the Duku T
 
 <img src="http://i.sozaijiten.com/preview/990/99008038_PW.jpg" width="400" height="300">
 
-This is used in the Gerudo area's.
+This is used in the Gerudo Training Grounds. (Also appears in [[Super Smash Bros. Melee]])
+
+![](https://i.imgur.com/EjcFc2h.png)
 
 # Source Unknown - Needs to be found
 

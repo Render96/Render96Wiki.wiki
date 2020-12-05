@@ -1,12 +1,42 @@
 This page will be organized by region of CD origins as that helps narrow down how likely they appear in a game. The majority of Nintendo games for example are Japanese developed so they are very likely to use Texture CD's of Japanese origins.
 
-# Sozaijiten Material Series
+# Japan Textures
+
+## Sozaijiten Material Series
 
 ![](https://i.imgur.com/IrpE5ke.png)
 
 **We currently cannot provide free downloads to these images as the parent company still provides them for sale.**
-### https://www.sozaijiten.com/cdrom/lineup.asp?pt=0
+* https://www.sozaijiten.com/cdrom/lineup.asp?pt=0
 
 These images are the swiss army knife of the Japanese Video Game Industry. Compare these images with your favorite Japanese games and you are likely to find a match somewhere. Super Mario 64, [[The Legend of Zelda Ocarina of Time]], [[Sonic Adventure DX]], [[Super Smash Bros. Melee]], [[Super Smash Bros. Ultimate]] and countless other games use these.
 
 The earliest CD's in this series are known to be from at least 1994 so there's high chances for them to appear in early 3D video games.
+
+## Bakku no Oni WABI (バックの鬼 侘) by VOLT-AGE
+
+<img src="https://ia801404.us.archive.org/26/items/bakku-no-oni-wabi.-7z/WabiCover.png" alt="alt text" width="320" height="320">
+
+* https://archive.org/details/bakku-no-oni-wabi.-7z
+
+These images are only known to be used in Super Mario 64 currently. A lot of these images appear in Lethal Lava Land and the SM64 Beta.
+
+## Bakku No Oni SABI (バックの鬼寂) by VOLT-AGE
+
+<img src="https://ia601406.us.archive.org/22/items/bakku-no-oni-sabi.-7z/SabiCover.png" alt="alt text" width="320" height="320">
+
+* https://archive.org/details/bakku-no-oni-sabi.-7z
+
+These images are only known to be used in Super Mario 64 currently. There's some textures that went unused in SM64.
+
+# American Textures
+
+## Textures For Professionals CD ROM Edition (1994) By Visual Software
+
+<img src="https://ia801406.us.archive.org/7/items/textures-for-professionals-cd-rom-edition-1994-by-visual-software/front.png" alt="alt text" width="320" height="320">
+
+* https://archive.org/details/textures-for-professionals-cd-rom-edition-1994-by-visual-software
+
+**There's no current known games that use these textures** but it was available in 1994 meaning there's likely to be early 3D content that uses it.
+
+

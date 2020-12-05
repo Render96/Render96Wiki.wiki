@@ -27,7 +27,7 @@
 | [[Sonic Adventure DX]]     |
 | [[Super Smash Bros. Melee]]     |
 | Kirby Air Ride     |
-| Peach's Castle (Unreleased Tech Demo) |
+| [[Peach's Castle (Unreleased Tech Demo)]] |
 
 |**Wii**    |
 | ----------- | 

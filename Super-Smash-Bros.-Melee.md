@@ -4,6 +4,20 @@ This game loves to use the Sozaijiten CD volumes. We've currently barely scratch
 
 Some textures from this game are reused in [[Super Smash Bros. Ultimate]]
 
+# Material Dictionary Volume 6:
+
+<img src="https://i.imgur.com/YqfTM32.jpg" width="500" height="450">
+
+* http://www.sozaijiten.com/cdrom/sozaijiten.asp?vol=6
+
+## SF007
+
+<img src="http://i.sozaijiten.com/preview/990/99006007_PW.jpg" width="400" height="300"> 
+
+Tree used in the All-Stars Rest Area
+
+![](https://i.imgur.com/qL0Effv.png) ![](https://i.imgur.com/CgM4zhm.png)
+
 # Material Dictionary Volume 8: Walls & Soils
 
 ![](https://i.imgur.com/5qO1HIi.jpg)

@@ -7,7 +7,7 @@
 ***
 
 
-![](https://i.imgur.com/vvq3tP6.png)
+![](https://i.imgur.com/xTOcazg.png)
 
 Company | Library | Abandonware?
 --- | --- | ---

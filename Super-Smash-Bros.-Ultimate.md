@@ -10,7 +10,7 @@
 
 ![](https://i.imgur.com/aq7bQAW.png)
 
-This is the most recent game known to use the Sozaijiten CD series (Super Mario 64 is the oldest known). There's also some carry overs from Melee's Sozaijiten CD usage. **Potential to find more matches is high.**
+This is the most recent game known to use the Sozaijiten CD series (Super Mario 64 is the oldest known). **Potential to find more matches is high.**
 
 Some images used in this game also appear in [[Super Smash Bros. Melee]]
 

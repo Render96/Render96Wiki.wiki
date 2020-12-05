@@ -1,0 +1,37 @@
+![](https://upload.wikimedia.org/wikipedia/en/8/8e/The_Legend_of_Zelda_Ocarina_of_Time_box_art.png)
+
+This game shares texture sources with Super Mario 64. Not much texture research has been done on this game yet.
+
+# Material Dictionary Volume 1: Textures & Stones
+
+![](https://www.suruga-ya.jp/database/pics_light/game/145044026.jpg)
+
+* https://www.sozaijiten.com/cdrom/sozaijiten.asp?vol=1
+
+## SA197
+
+<img src="http://i.sozaijiten.com/preview/990/99001197_PW.jpg" width="400" height="300">
+
+These rocks are used for a lot of Dodongo's Cavern and also appear in the Duku Tree. They also are used in Bob-omb Battlefield in Super Mario 64 and the Mystic Ruins area in [[Sonic Adventure DX]]
+
+![](https://i.imgur.com/wOZEJ0w.png)
+
+# Material Dictionary Volume 8: Walls & Soils
+
+![](https://i.imgur.com/5qO1HIi.jpg)
+
+* https://www.sozaijiten.com/cdrom/sozaijiten.asp?vol=8
+
+## SH038
+
+<img src="http://i.sozaijiten.com/preview/990/99008038_PW.jpg" width="400" height="300">
+
+This is used in the Gerudo area's.
+
+# Source Unknown - Needs to be found
+
+![](https://i.imgur.com/6h4PMDG.jpg)
+
+We don't know the source of this image but it appears in the Ghost Shop. Reverse Google Searching brings results.
+
+![](https://i.imgur.com/qpQv0ch.png)

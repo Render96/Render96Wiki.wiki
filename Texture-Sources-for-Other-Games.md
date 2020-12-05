@@ -14,14 +14,14 @@
 
 | **Nintendo 64**     |
 | ----------- | 
-| The Legend of Zelda: Ocarina of Time      |
+| [[The Legend of Zelda: Ocarina of Time]]      |
 | The Legend of Zelda: Majora's Mask   |
 | Pilot Wings 64   |
 
 
 |**Gamecube**    |
 | ----------- | 
-| Sonic Adventure DX     |
+| [[Sonic Adventure DX]]     |
 | [[Super Smash Bros. Melee]]     |
 | Kirby Air Ride     |
 | Peach's Castle (Unreleased Tech Demo) |

@@ -33,6 +33,7 @@
 | ----------- | 
 | [[Mario Party 8]]     |
 | Super Smash Bros. Brawl     |
+| [[Super Mario Galaxy]]     |
 
 |**3DS** |
 | ------ |

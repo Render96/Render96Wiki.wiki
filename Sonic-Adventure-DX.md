@@ -17,6 +17,15 @@ This is used in Emerald Coast
 
 ![](https://i.imgur.com/pUiZqL3.png)
 
+## SA176
+
+<img src="http://i.sozaijiten.com/preview/990/99001181_PW.jpg" width="400" height="300">
+
+Used on Angel Island
+
+![](https://i.imgur.com/niKaDkm.png)
+
+
 ## SA197
 
 <img src="http://i.sozaijiten.com/preview/990/99001197_PW.jpg" width="400" height="300">

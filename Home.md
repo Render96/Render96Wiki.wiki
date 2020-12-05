@@ -9,7 +9,7 @@ These findings will be found in the Other Findings section under texture sources
 
 # Featured Page #1
 
-![](https://i.imgur.com/AOp31D6.png)
+![](https://i.imgur.com/2rrGikK.png)
 ### [[cobble_stone (The Texture of your Childhood)]]
 
 ![](https://i.imgur.com/dvntX30.png)

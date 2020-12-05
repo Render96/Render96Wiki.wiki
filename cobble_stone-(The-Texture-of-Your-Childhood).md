@@ -18,6 +18,8 @@ Being that this wiki is Mario focused lets start with those games.
 <img src="https://www.mariowiki.com/images/3/3f/Mario_Kart_64_logo.jpg" width="300" height="150">
 
 
+***
+
 
 
 This will be the most in your face example so it's good to start with.
@@ -28,6 +30,10 @@ This will be the most in your face example so it's good to start with.
 
 <img src="https://sites.google.com/site/sm64world/_/rsrc/1484060181118/beta-content/betabootup.png?height=238&width=320" width="300" height="220">
 
+
+***
+
+
 Okay so this didn't actually make it into the game but it's worth noting. Now with both Mario games out of the way lets go deeper.
 
 ![](https://i.imgur.com/ygodwMt.png)
@@ -35,6 +41,10 @@ Okay so this didn't actually make it into the game but it's worth noting. Now wi
 # Killer Instinct
 
 <img src="https://giantbomb1.cbsistatic.com/uploads/scale_tiny/8/87790/2575462-box_ki.png" width="250" height="250">
+
+
+***
+
 
 We'll start its journey with Rare here.
 
@@ -46,11 +56,22 @@ Shows up on the edges of the floor.
 
 # Killer Instinct Gold
 
+<img src="https://i.imgur.com/PMhS52F.png" width="300" height="175">
+
+
+***
+
+
 Appears on the ground here.
 
 ![](https://i.imgur.com/iBSFfiJ.jpg)
 
 # Mortal Kombat 3
+
+<img src="https://images.launchbox-app.com/826de580-f725-40af-954a-37ff95137159.png" width="400" height="138">
+
+***
+
 
 Speaking of fighting games, here it is in MK3
 

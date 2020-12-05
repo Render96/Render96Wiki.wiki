@@ -18,8 +18,6 @@ Being that this wiki is Mario focused lets start with those games.
 <img src="https://www.mariowiki.com/images/3/3f/Mario_Kart_64_logo.jpg" width="300" height="150">
 
 
-***
-
 
 
 This will be the most in your face example so it's good to start with.
@@ -31,8 +29,6 @@ This will be the most in your face example so it's good to start with.
 <img src="https://sites.google.com/site/sm64world/_/rsrc/1484060181118/beta-content/betabootup.png?height=238&width=320" width="300" height="220">
 
 
-***
-
 
 Okay so this didn't actually make it into the game but it's worth noting. Now with both Mario games out of the way lets go deeper.
 
@@ -42,8 +38,6 @@ Okay so this didn't actually make it into the game but it's worth noting. Now wi
 
 <img src="https://giantbomb1.cbsistatic.com/uploads/scale_tiny/8/87790/2575462-box_ki.png" width="250" height="250">
 
-
-***
 
 
 We'll start its journey with Rare here.
@@ -59,8 +53,6 @@ Shows up on the edges of the floor.
 <img src="https://i.imgur.com/PMhS52F.png" width="300" height="175">
 
 
-***
-
 
 Appears on the ground here.
 
@@ -70,7 +62,6 @@ Appears on the ground here.
 
 <img src="https://images.launchbox-app.com/826de580-f725-40af-954a-37ff95137159.png" width="400" height="138">
 
-***
 
 
 Speaking of fighting games, here it is in MK3
@@ -83,8 +74,6 @@ Speaking of fighting games, here it is in MK3
 <img src="https://i.pinimg.com/originals/d3/04/75/d3047516bef347a64690fa154e835c12.jpg" width="250" height="150">
 
 
-***
-
 Back to platforming games, Donkey Kong is very familiar with these bricks.
 
 ![](https://i.imgur.com/hVe6eGz.jpg)
@@ -95,8 +84,6 @@ Back to platforming games, Donkey Kong is very familiar with these bricks.
 
 <img src="https://static.wikia.nocookie.net/logopedia/images/6/6d/DKC3_%28GBA%29_Logo.jpg/revision/latest/scale-to-width-down/340?cb=20140214002112" width="250" height="150">
 
-
-***
 
 
 ![](https://i.imgur.com/89bthI9.png)
@@ -127,11 +114,16 @@ This is one of the most subtle examples but look closely at the pattern here.
 
 # Conker's Bad Fur Day
 
+<img src="https://vglegacy.com/wp-content/uploads/2019/11/Conkers-Bad-Fur-Day-Logo-with-Characters.jpg" width="280" height="240">
+
+
 DK isn't the only Rare platformer to know these bricks.
 
 ![](https://i.imgur.com/DMNtnjz.png)
 
 ## Twelve Tales
+
+<img src="https://vignette.wikia.nocookie.net/rare/images/d/df/Conker64.jpg/revision/latest/scale-to-width-down/340?cb=20121212143904" width="250" height="150">
 
 It also shows up in Twelve Tales, the more innocent unreleased previous version of CBFD.
 
@@ -139,17 +131,25 @@ It also shows up in Twelve Tales, the more innocent unreleased previous version 
 
 # Starfox Adventures
 
+<img src="https://i.imgur.com/eeHJYeo.jpg" width="300" height="150">
+
 This thing isn't just limited to N64. With all of these Rare games appearing you might know what game this is leading to...
 
 ![](https://i.imgur.com/XARORUX.png)
 
 # Turok
 
+<img src="https://steamcdn-a.akamaihd.net/steam/apps/405820/header.jpg?t=1591116079" width="320" height="150">
+
+
 That's right, Turok. Wait, that's not what you expected?
 
 ![](https://i.imgur.com/SSvZERh.png)
 
 # Banjo Kazooie
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/a/ab/Banjo_Kazooie_logo.png" width="300" height="123">
+
 
 This game uses these bricks even more than DK64 does. Seriously they're everywhere even greeting you at the start of the game inside Banjo's house.
 
@@ -163,11 +163,17 @@ This game uses these bricks even more than DK64 does. Seriously they're everywhe
 
 ## Beta
 
+<img src="https://lh3.googleusercontent.com/proxy/EnDAmpEE2MHlCnutiOL0_8gG57syEM9zk5rcHM0WUB2psrJUP-Zzd5aKG3ueahDGrDzHwz2lN8BYbEgBX5lqsurtgVs" width="250" height="240">
+
+
 Spiral Hill even used to be made out of cobble_stone!
 
 ![](https://i.imgur.com/wrlW0zH.png)
 
 # Banjo Tooie
+
+<img src="https://i.imgur.com/iq4VhMr.png" width="267" height="150">
+
 
 Naturally since Banjo Kazooie has it, Tooie does too. This is the end of its currently known journey with Rare but it's not the end in other games.
 
@@ -175,11 +181,16 @@ Naturally since Banjo Kazooie has it, Tooie does too. This is the end of its cur
 
 # Medievil
 
+<img src="https://www.mobygames.com/images/promo/original/1593692306-488471384.png" width="375" height="150">
+
 PS1 games love it too! This appears in the opening cutscene and probably more
 
 ![](https://i.imgur.com/rFIclr8.png)
 
 # Final Fantasy 7
+
+<img src="https://static.wikia.nocookie.net/finalfantasy/images/2/25/FFVII_logo.png/revision/latest?cb=20160920112537" width="320" height="150">
+
 
 We need more investigating with this game but we're pretty certain it appears in a few backgrounds. This is the final game we know of it in currently.
 

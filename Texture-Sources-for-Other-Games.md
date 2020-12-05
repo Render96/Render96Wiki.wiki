@@ -33,7 +33,7 @@
 
 |**3DS** |
 | ------ |
-| 3D Challenge (Unreleased Tech Demo) |
+| [[3D Challenge (Unreleased Tech Demo)]] |
 
 |**Wii U**    |
 | ----------- | 

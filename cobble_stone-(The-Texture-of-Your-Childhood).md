@@ -80,6 +80,11 @@ Speaking of fighting games, here it is in MK3
 
 # Donkey Kong Country 2 
 
+<img src="https://i.pinimg.com/originals/d3/04/75/d3047516bef347a64690fa154e835c12.jpg" width="250" height="150">
+
+
+***
+
 Back to platforming games, Donkey Kong is very familiar with these bricks.
 
 ![](https://i.imgur.com/hVe6eGz.jpg)
@@ -87,6 +92,12 @@ Back to platforming games, Donkey Kong is very familiar with these bricks.
 ![](https://i.imgur.com/4OSMCm9.png)
 
 # Donkey Kong Country 3
+
+<img src="https://static.wikia.nocookie.net/logopedia/images/6/6d/DKC3_%28GBA%29_Logo.jpg/revision/latest/scale-to-width-down/340?cb=20140214002112" width="250" height="150">
+
+
+***
+
 
 ![](https://i.imgur.com/89bthI9.png)
 

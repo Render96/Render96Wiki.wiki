@@ -15,17 +15,26 @@ This is cobble_stone. Doesn't seem that interesting does it? It's just a bunch o
 Being that this wiki is Mario focused lets start with those games.
 # Mario Kart 64
 
+<img src="https://www.mariowiki.com/images/3/3f/Mario_Kart_64_logo.jpg" width="300" height="150">
+
+
+
+
 This will be the most in your face example so it's good to start with.
 
 ![](https://i.imgur.com/gQ14BPQ.png)
 
 # Super Mario 64 Beta
 
+<img src="https://sites.google.com/site/sm64world/_/rsrc/1484060181118/beta-content/betabootup.png?height=238&width=320" width="300" height="220">
+
 Okay so this didn't actually make it into the game but it's worth noting. Now with both Mario games out of the way lets go deeper.
 
 ![](https://i.imgur.com/ygodwMt.png)
 
 # Killer Instinct
+
+<img src="https://giantbomb1.cbsistatic.com/uploads/scale_tiny/8/87790/2575462-box_ki.png" width="250" height="250">
 
 We'll start its journey with Rare here.
 
@@ -64,6 +73,9 @@ Back to platforming games, Donkey Kong is very familiar with these bricks.
 
 # Donkey Kong 64
 
+<img src="https://upload.wikimedia.org/wikipedia/commons/3/3a/Donkey_Kong_64_logo.png" width="250" height="150">
+
+
 This game is filled with it, if we showed you every spot this page would be too long.
 
 ## Training Area
@@ -78,6 +90,8 @@ This is one of the most subtle examples but look closely at the pattern here.
 ## Minecart Mayhem
 
 ![](https://i.imgur.com/ZLuWKem.png)
+
+![](https://i.imgur.com/IipwPsk.png)
 
 # Conker's Bad Fur Day
 

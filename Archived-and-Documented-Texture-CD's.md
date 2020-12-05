@@ -2,14 +2,14 @@ This page will be organized by region of CD origins as that helps narrow down ho
 
 # Japan Textures
 
-## Sozaijiten Material Series
+## Sozaijiten Series
 
 ![](https://i.imgur.com/IrpE5ke.png)
 
 **We currently cannot provide free downloads to these images as the parent company still provides them for sale.**
 * https://www.sozaijiten.com/cdrom/lineup.asp?pt=0
 
-These images are the swiss army knife of the Japanese Video Game Industry. Compare these images with your favorite Japanese games and you are likely to find a match somewhere. Super Mario 64, [[The Legend of Zelda Ocarina of Time]], [[Sonic Adventure DX]], [[Super Smash Bros. Melee]], [[Super Smash Bros. Ultimate]] and countless other games use these.
+These images are the swiss army knife of the Japanese Video Game Industry. Compare these images with your favorite Japanese games and you are likely to find a match somewhere. Super Mario 64, [[The Legend of Zelda Ocarina of Time]], [[Sonic Adventure DX]], [[Super Smash Bros. Melee]], [[Super Smash Bros. Ultimate]] and countless other games use these. "Sozaijiten" is Japanese for "Material Dictionary and 素材辞典 in Kanji.
 
 The earliest CD's in this series are known to be from at least 1994 so there's high chances for them to appear in early 3D video games.
 
@@ -23,7 +23,7 @@ These images are only known to be used in Super Mario 64 currently. A lot of the
 
 ## Bakku No Oni SABI (バックの鬼寂) by VOLT-AGE
 
-<img src="https://ia601406.us.archive.org/22/items/bakku-no-oni-sabi.-7z/SabiCover.png" alt="alt text" width="320" height="320">
+<img src="https://i.imgur.com/aRB7cVK.png" alt="alt text" width="320" height="320">
 
 * https://archive.org/details/bakku-no-oni-sabi.-7z
 

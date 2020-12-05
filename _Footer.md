@@ -40,7 +40,7 @@
 
 <img src="https://pbs.twimg.com/profile_images/1276214477478866949/gC6V3rDr_400x400.png" width="32" height="32">   [**@pm_pik**](https://twitter.com/pm_pik) <img src="https://cdn.cms-twdigitalassets.com/content/dam/help-twitter/twitter-logo.png" width="16" height="16"> 
 
->* Bought and Archived Texture CD's
+>* Found texture matches (SM64, Other Games) / Bought and Archived Texture CD's
 
 <img src="https://pbs.twimg.com/profile_images/1330694777441021952/Lu6BdB5w_400x400.png" width="32" height="32">   [**@jycompany_**](https://twitter.com/jycompany_) <img src="https://cdn.cms-twdigitalassets.com/content/dam/help-twitter/twitter-logo.png" width="16" height="16"> 
 

@@ -16,7 +16,7 @@
 | ----------- | 
 | [[The Legend of Zelda: Ocarina of Time]]      |
 | The Legend of Zelda: Majora's Mask   |
-| Pilotwings 64   |
+| [[Pilotwings 64]]   |
 
 |**Dreamcast**    |
 | ----------- | 

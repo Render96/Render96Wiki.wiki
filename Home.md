@@ -7,9 +7,10 @@ This wiki is made to present information on the texture and sound libraries used
 ## We've come across texture sources for not only SM64 but also other games such as Zelda Ocarina of Time, Sonic Adventure, Super Smash Bros Melee (and Brawl, 4, Ultimate), Banjo Kazooie, Donkey Kong Country 2/3, Starfox Adventures, Pilotwings 64, etc. 
 These findings will be found in the Other Findings section under texture sources. **We would like to branch out these findings into a more suitable web format "Video Game Texture Wiki" that can catalog old texture CD's, their containments, and found usage in video game media. We do not have the resources or ability to maintain a website like that currently. If you have interest and experience in doing so feel free to reach out.**
 
+# Featured Page #1
 
-***
-
+![](https://i.imgur.com/AOp31D6.png)
+### [[cobble_stone (The Texture of your Childhood)]]
 
 ![](https://i.imgur.com/dvntX30.png)
 

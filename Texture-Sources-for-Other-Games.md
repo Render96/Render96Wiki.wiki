@@ -22,6 +22,7 @@
 |**Gamecube**    |
 | ----------- | 
 | [[Sonic Adventure DX]]     |
+| [[Sonic Adventure 2 Battle]] |
 | [[Super Smash Bros. Melee]]     |
 | Kirby Air Ride     |
 | Peach's Castle (Unreleased Tech Demo) |

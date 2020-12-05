@@ -18,11 +18,13 @@
 | The Legend of Zelda: Majora's Mask   |
 | Pilot Wings 64   |
 
+|**Dreamcast**    |
+| ----------- | 
+| [[Sonic Adventure 2]] |
 
 |**Gamecube**    |
 | ----------- | 
 | [[Sonic Adventure DX]]     |
-| [[Sonic Adventure 2 Battle]] |
 | [[Super Smash Bros. Melee]]     |
 | Kirby Air Ride     |
 | Peach's Castle (Unreleased Tech Demo) |

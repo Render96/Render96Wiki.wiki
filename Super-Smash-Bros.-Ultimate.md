@@ -54,7 +54,18 @@ The Apple returns from Melee.
 
 Cheese and Chicken return from Melee
 
-# Material Dictionary Volume 22: Cooking Japanese, Western & Chinese
+# Material Dictionary Volume 61: Cooking scenes-Kitchens
+
+<img src="https://i.imgur.com/pdFJTa2.jpg" width="480" height="400">
+
+### http://www.sozaijiten.com/cdrom/sozaijiten.asp?vol=61&p=1
+
+## CM042, CM104, CM114
+
+<img src="http://i.sozaijiten.com/preview/990/99061042_PW.jpg" width="400" height="300"> <img src="http://i.sozaijiten.com/preview/990/99061104_PW.jpg" width="225" height="300"> <img src="http://i.sozaijiten.com/preview/990/99061114_PW.jpg" width="400" height="300">
+
+
+# Material Dictionary Volume 73: Cooking Japanese, Western & Chinese
 
 <img src="https://i.imgur.com/h1lec8Y.jpg" width="480" height="400">
 

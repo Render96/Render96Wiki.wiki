@@ -33,7 +33,7 @@ These are used for the garden surrounding in the Peach's Castle stage. This sect
 
 <img src="https://i.imgur.com/g83QPq7.png" width="700" height="620">
 
-# Material Dictionary Volume 12: Vegetables & Fruits
+# Material Dictionary Volume 14: Vegetables & Fruits
 
 ![](https://i.imgur.com/zaEaOCZ.jpg)
 

@@ -73,7 +73,7 @@ https://www.sozaijiten.com/cdrom/sozaijiten.asp?vol=22
 
 
 
-# Material Dictionary Volume 22: Cooking Japanese, Western & Chinese
+# Material Dictionary Volume 73: Cooking Japanese, Western & Chinese
 
 ![](https://i.imgur.com/h1lec8Y.jpg)
 

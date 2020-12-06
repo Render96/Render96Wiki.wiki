@@ -164,7 +164,7 @@ This game uses these bricks even more than DK64 does. Seriously they're everywhe
 
 ## Beta
 
-<img src="https://lh3.googleusercontent.com/proxy/EnDAmpEE2MHlCnutiOL0_8gG57syEM9zk5rcHM0WUB2psrJUP-Zzd5aKG3ueahDGrDzHwz2lN8BYbEgBX5lqsurtgVs" width="250" height="240">
+<img src="https://i.imgur.com/4sLqP1V.png" width="250" height="240">
 
 
 Spiral Hill even used to be made out of cobble_stone!

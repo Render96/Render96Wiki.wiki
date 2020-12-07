@@ -13,6 +13,25 @@ These images are the swiss army knife of the Japanese Video Game Industry. Compa
 
 The earliest CD's in this series are known to be from at least 1994 so there's high chances for them to appear in early 3D video games.
 
+## Mixa Collection
+
+![](https://i.imgur.com/v5DTOfF.png)
+
+**We currently cannot provide free downloads to these images as the parent company still provides them for sale.**
+* http://www.explode.jp/s/ctg-mixa.html#list
+
+Another long running image series. Only known to be used with Sonic Adventure currently but more than likely appears in more games.
+
+CD's 1-10 are known to be from 1994.
+
+## ION Images Collection
+
+![](https://i.imgur.com/jVvWW8P.png)
+
+* http://ion.co.jp/wordpress/rf
+
+**Not known to be used in any games currently.** Date of creation is unknown.
+
 ## Bakku no Oni WABI (バックの鬼 侘) by VOLT-AGE
 
 <img src="https://ia801404.us.archive.org/26/items/bakku-no-oni-wabi.-7z/WabiCover.png" alt="alt text" width="320" height="320">

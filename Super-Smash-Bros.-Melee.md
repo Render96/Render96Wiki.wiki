@@ -10,6 +10,15 @@ Some textures from this game are reused in [[Super Smash Bros. Ultimate]]
 
 * http://www.sozaijiten.com/cdrom/sozaijiten.asp?vol=6
 
+## SF006
+
+<img src="http://i.sozaijiten.com/preview/990/99006006_PW.jpg" width="400" height="300"> 
+
+Trees in All-Stars Rest Area
+
+![](https://i.imgur.com/kJCZq6q.png)
+![](https://i.imgur.com/z54uKlp.png)
+
 ## SF007
 
 <img src="http://i.sozaijiten.com/preview/990/99006007_PW.jpg" width="400" height="300"> 

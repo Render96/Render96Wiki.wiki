@@ -50,6 +50,14 @@ These images are only known to be used in Super Mario 64 currently. There's some
 
 # American Textures
 
+## Michal Franc Textures
+
+![](https://i.imgur.com/9VDg9UW.png)
+* https://archive.org/details/michal-franc-textures
+* http://textures.forrest.cz/
+
+Some matches were found with Sonic Adventure, we don't know the real origins of these images yet as they were only hosted here.
+
 ## Textures For Professionals CD ROM Edition (1994) By Visual Software
 
 <img src="https://ia801406.us.archive.org/7/items/textures-for-professionals-cd-rom-edition-1994-by-visual-software/front.png" alt="alt text" width="320" height="320">

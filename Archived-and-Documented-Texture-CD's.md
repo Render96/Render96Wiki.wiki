@@ -11,7 +11,7 @@ This page will be organized by region of CD origins as that helps narrow down ho
 
 These images are the swiss army knife of the Japanese Video Game Industry. Compare these images with your favorite Japanese games and you are likely to find a match somewhere. Super Mario 64, [[The Legend of Zelda: Ocarina of Time]], [[Sonic Adventure DX]], [[Super Smash Bros. Melee]], [[Super Smash Bros. Ultimate]] and countless other games use these. "Sozaijiten" is Japanese for "Material Dictionary and 素材辞典 in Kanji.
 
-The earliest CD's in this series are known to be from at least 1994 so there's high chances for them to appear in early 3D video games.
+The earliest CD's in this series are known to be from at least 1994 so there's high chances for them to appear in early 3D video games. Volume 30 is known to first appear around Oct 1997.
 
 ## Mixa Collection
 

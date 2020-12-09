@@ -13,6 +13,14 @@ These images are the swiss army knife of the Japanese Video Game Industry. Compa
 
 The earliest CD's in this series are known to be from at least 1994 so there's high chances for them to appear in early 3D video games. Volume 30 is known to first appear around Oct 1997.
 
+### Datacraft Staff
+
+![](https://i.imgur.com/Q6X8qcj.png)
+
+* https://web.archive.org/web/19971010070313/http://www.datacraft.co.jp/Home/Creators/creators.html
+
+These are the 8 people who worked on the Sozaijiten series as of 1997. We felt like it was worth noting their impact as their photos were used heavily in Japanese games.
+
 ## Mixa Collection
 
 ![](https://i.imgur.com/v5DTOfF.png)

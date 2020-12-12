@@ -21,6 +21,19 @@ The earliest CD's in this series are known to be from at least 1994 so there's h
 
 These are the 8 people who worked on the Sozaijiten series as of 1997. We felt like it was worth noting their impact as their photos were used heavily in Japanese games.
 
+## CINEMASUPPLY Series (**Currently doesn't have any high resolution sources available, only thumbnails have been found**)
+
+![](https://i.imgur.com/yy61EjO.png)
+
+* http://a-z.jp/RF/C/CINEMASUPPLY/BACK/01/BACK.html
+
+This series appears in a lot of games with matches found inside Sonic Adventure, Crazy Taxi, Ehrgeiz: God Bless The Ring.
+
+To view the other Volumes on this website change the /01/ in the address bar to other numbers. /01/ - /19/ seem to work.
+
+![](https://i.imgur.com/zgaKYp0.png)
+
+
 ## Mixa Collection
 
 ![](https://i.imgur.com/v5DTOfF.png)

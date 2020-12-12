@@ -19,10 +19,17 @@
 | [[Super Smash Bros.]]
 | [[Pilotwings 64]]   |
 
+|**Playstation 1**|
+| --------------- |
+| Tomb Raider |
+| Ehrgeiz: God Bless the Ring |
+
+
 |**Dreamcast**    |
 | ----------- | 
 | [Sonic Adventure](https://github.com/PrincessMtH/sonic-adventure-textures/wiki)  **(sonic-adventure-textures wiki by PrincessMtH)**   |
 | [[Sonic Adventure 2]] |
+| [[Crazy Taxi]] |
 
 |**Gamecube**    |
 | ----------- | 

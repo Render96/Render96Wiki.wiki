@@ -22,7 +22,7 @@
 |**Playstation 1**|
 | --------------- |
 | Tomb Raider |
-| Ehrgeiz: God Bless the Ring |
+| [[Ehrgeiz: God Bless the Ring]] |
 
 
 |**Dreamcast**    |

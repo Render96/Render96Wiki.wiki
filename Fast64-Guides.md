@@ -12,3 +12,5 @@
 ---
 [How to replace mario voices by ShineSpriteGamer](https://www.youtube.com/watch?v=fnUIJe6kguw)
 ---
+[How to Modify Paintings in decomp by Jeffastic](https://docs.google.com/document/d/101D6iKGvam606Jz7M4ezUgSabs9stI7ofU5HnJYavqc/edit?usp=sharing)
+---

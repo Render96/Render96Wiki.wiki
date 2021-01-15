@@ -2,6 +2,8 @@
 ---
 [SM64 Decomp Tutorial Series by fznmeatpopsicle](https://www.youtube.com/playlist?list=PLIUt5Hi-8FNd_xR7C6qfknOXNWj04gBV3)
 ---
+[SM64 Decomp Tutorial Series by Rovert](https://www.youtube.com/playlist?list=PLaUXZ0xl9h1X_DTIqODpOfBDykdpAGtTS)
+---
 [[How to import vanilla custom levels by AndresL64]]
 ---
 [How to import fully custom levels by Mario9501](https://www.youtube.com/watch?v=UhDxnjgrsjE)

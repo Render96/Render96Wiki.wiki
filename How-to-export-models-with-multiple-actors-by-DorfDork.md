@@ -6,6 +6,10 @@ Tools Needed:
 * [Fast64 Blender Plugin](https://bitbucket.org/kurethedead/fast64/src/master/)
 * [Notepad++](https://notepad-plus-plus.org/downloads/)
 
+### THIS TUTORIAL WORKS FOR BOTH DIFFERENT MODELS AND/OR DIFFERENT TEXTURES.
+
+### For this example we are doing a texture swap Super Show 64 Bob-ombs
+
 - [Section 1: SETTING UP YOUR MODEL TO BE EXPORTED](#Section-1)
 - [Section 2: EDITING THE MODEL.INC.C FILE](#Section-2)
 - [Section 3: EDITING THE GEO_HEADER.H FILE](#Section-3)
@@ -14,8 +18,6 @@ Tools Needed:
 Section 1
 ---
 # SETTING UP YOUR MODEL TO BE EXPORTED
-
-### For this example we are doing a texture swap Super Show 64 Bob-ombs
 
 # Have a model already textured and ready to be ported to the game
 

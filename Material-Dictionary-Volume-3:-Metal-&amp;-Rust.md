@@ -1,7 +1,7 @@
 ![](https://i.imgur.com/8RaxDo7.png)![](https://i.imgur.com/0ThIfPv.png)
 
 * http://www.sozaijiten.com/cdrom/sozaijiten.asp?vol=3
-* https://www.sozaijiten.com/files/pdf/listpdf/sj4list.pdf
+* https://www.sozaijiten.com/files/pdf/listpdf/sj3list.pdf
 
 >We do have these images in the full original resolution of 2950 x 2094 but currently cannot provide a download to them outside of the parent companies website listed above.
 

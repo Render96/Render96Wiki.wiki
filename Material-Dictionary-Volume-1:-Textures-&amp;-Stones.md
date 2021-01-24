@@ -20,9 +20,9 @@ This volume mostly consists of rock textures with a few used throughout Bob-omb 
     <th align="center">Render96</th>
   </tr>
   <tr>
-    <td align="center"> <img src="http://i.sozaijiten.com/preview/990/99001077_PW.jpg" alt="alt text" height="256"> </td>
-    <td align="center"> <img src="https://i.imgur.com/ubBTujb.png" alt="alt text" width="64"> </td>
-    <td align="center"> <img src="https://github.com/pokeheadroom/RENDER96-HD-TEXTURE-PACK/blob/master/gfx/textures/generic/bob_textures.01800.rgba16.png" alt="alt text" height="256" > </td>
+    <td align="center"> <img src="http://i.sozaijiten.com/preview/990/99001077_PW.jpg" alt="alt text" width="320" height="256"> </td>
+    <td align="center"> <img src="https://i.imgur.com/ubBTujb.png" alt="alt text" width="64" height="64"> </td>
+    <td align="center"> <img src="https://github.com/pokeheadroom/RENDER96-HD-TEXTURE-PACK/blob/master/gfx/textures/generic/bob_textures.01800.rgba16.png" alt="alt text" width="256" height="256" > </td>
   </tr>
   <tr>
     <td align="center"></td>
@@ -43,11 +43,11 @@ This volume mostly consists of rock textures with a few used throughout Bob-omb 
     <th align="center">Render96</th>
   </tr>
   <tr>
-    <td align="center"> <img src="http://i.sozaijiten.com/preview/990/99001196_PW.jpg" alt="alt text" height="200"> </td>
-    <td align="center"> <img src="https://i.imgur.com/hl6g2YJ.png" alt="alt text" height="64"> </td>
-    <td align="center"> <img src="https://github.com/pokeheadroom/RENDER96-HD-TEXTURE-PACK/blob/master/gfx/textures/grass/wf_textures.03000.rgba16.png" alt="alt text" height="200"> </td>
-    <td align="center"> <img src="https://i.imgur.com/b8SoEfw.png" alt="alt text" height="64"> </td>
-    <td align="center"> <img src="https://github.com/pokeheadroom/RENDER96-HD-TEXTURE-PACK/blob/master/gfx/levels/thi/1.rgba16.png" alt="alt text" height="200"> </td>
+    <td align="center"> <img src="http://i.sozaijiten.com/preview/990/99001196_PW.jpg" alt="alt text" width="266" height="200"> </td>
+    <td align="center"> <img src="https://i.imgur.com/hl6g2YJ.png" alt="alt text" width="64" height="64"> </td>
+    <td align="center"> <img src="https://github.com/pokeheadroom/RENDER96-HD-TEXTURE-PACK/blob/master/gfx/textures/grass/wf_textures.03000.rgba16.png" alt="alt text" width="200" height="200"> </td>
+    <td align="center"> <img src="https://i.imgur.com/b8SoEfw.png" alt="alt text" width="64" height="64"> </td>
+    <td align="center"> <img src="https://github.com/pokeheadroom/RENDER96-HD-TEXTURE-PACK/blob/master/gfx/levels/thi/1.rgba16.png" alt="alt text" width="200" height="200"> </td>
   </tr>
   <tr>
     <td align="center"></td>
@@ -71,11 +71,11 @@ This volume mostly consists of rock textures with a few used throughout Bob-omb 
     <th align="center">Render96</th>
   </tr>
   <tr>
-    <td align="center"> <img src="http://i.sozaijiten.com/preview/990/99001197_PW.jpg" alt="alt text" height="200"> </td>
-    <td align="center"> <img src="https://i.imgur.com/vFMq8z4.png" alt="alt text" height="64"> </td>
-    <td align="center"> <img src="https://github.com/pokeheadroom/RENDER96-HD-TEXTURE-PACK/blob/master/gfx/textures/generic/bob_textures.03000.rgba16.png" alt="alt text" height="200"> </td>
-    <td align="center"> <img src="https://i.imgur.com/oYRlPZl.png" alt="alt text" height="64"> </td>
-    <td align="center"> <img src="https://github.com/pokeheadroom/RENDER96-HD-TEXTURE-PACK/blob/master/gfx/textures/generic/bob_textures.09800.rgba16.png" alt="alt text" height="200"> </td>
+    <td align="center"> <img src="http://i.sozaijiten.com/preview/990/99001197_PW.jpg" alt="alt text" width="266" height="200"> </td>
+    <td align="center"> <img src="https://i.imgur.com/vFMq8z4.png" alt="alt text" width="64" height="64"> </td>
+    <td align="center"> <img src="https://github.com/pokeheadroom/RENDER96-HD-TEXTURE-PACK/blob/master/gfx/textures/generic/bob_textures.03000.rgba16.png" alt="alt text" width="200" height="200"> </td>
+    <td align="center"> <img src="https://i.imgur.com/oYRlPZl.png" alt="alt text" width="64" height="64"> </td>
+    <td align="center"> <img src="https://github.com/pokeheadroom/RENDER96-HD-TEXTURE-PACK/blob/master/gfx/textures/generic/bob_textures.09800.rgba16.png" alt="alt text" width="200" height="200"> </td>
   </tr>
   <tr>
     <td align="center"></td>

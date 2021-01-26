@@ -42,21 +42,15 @@
 
 >* Found texture matches (SM64, Other Games) / Bought and Archived Texture CD's
 
-<img src="https://pbs.twimg.com/profile_images/1290453311066259456/XVrZ-pQL_400x400.jpg" width="32" height="32">   [**@TPlanet66**](https://twitter.com/TPlanet66) <img src="https://cdn.cms-twdigitalassets.com/content/dam/help-twitter/twitter-logo.png" width="16" height="16"> 
-
->* Found texture matches (SM64, Other Games)
-
-
-
-
-
-
 
 <img src="https://pbs.twimg.com/profile_images/1330694777441021952/Lu6BdB5w_400x400.png" width="32" height="32">   [**@jycompany_**](https://twitter.com/jycompany_) <img src="https://cdn.cms-twdigitalassets.com/content/dam/help-twitter/twitter-logo.png" width="16" height="16"> 
 
->* Found Matches (SM64)
+>* Found Matches (SM64) / Writes texture pages 
 
 
+<img src="https://pbs.twimg.com/profile_images/1290453311066259456/XVrZ-pQL_400x400.jpg" width="32" height="32">   [**@TPlanet66**](https://twitter.com/TPlanet66) <img src="https://cdn.cms-twdigitalassets.com/content/dam/help-twitter/twitter-logo.png" width="16" height="16"> 
+
+>* Found texture matches (SM64, Other Games)
 
 
 <img src="https://pbs.twimg.com/profile_images/1313207909908701184/zFXOxbm4_400x400.jpg" width="32" height="32">   [**@mrwater79321297**](https://twitter.com/mrwater79321297) <img src="https://cdn.cms-twdigitalassets.com/content/dam/help-twitter/twitter-logo.png" width="16" height="16"> 

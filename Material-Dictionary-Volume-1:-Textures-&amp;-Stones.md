@@ -87,3 +87,20 @@ This volume mostly consists of rock textures with a few used throughout Bob-omb 
 > The dirt paths and a gray rock formation housing one of the cannons in Bob-omb Battlefield both use bits and pieces of the rocks rearranged.
 
 > <img src="https://i.imgur.com/rugyyjU.png" width="256" height="180">
+
+### Known appearances in other games
+| **Nintendo 64**     |
+| ----------- | 
+| [[The Legend of Zelda: Ocarina of Time]]      |
+
+| **Dreamcast**     |
+| ----------- | 
+| [Sonic Adventure](https://github.com/PrincessMtH/sonic-adventure-textures/wiki/Sozaijiten-Vol.1)   |
+
+| **GameCube**     |
+| ----------- | 
+| [[Sonic Adventure DX]]      |
+
+| **Nintendo 3DS**     |
+| ----------- | 
+| [[3D Challenge (Unreleased Tech Demo)]]      |

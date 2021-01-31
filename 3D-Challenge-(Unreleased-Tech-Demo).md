@@ -25,4 +25,4 @@ The same texture used in Bob-omb Battlefield of Super Mario 64 appears as the wa
 <img src="https://i.imgur.com/7oXWR19.jpg" alt="alt text" height="250">
 
 # See also
-[Material Dictionary Volume 1: Textures & Stones](https://github.com/Render96/Render96Wiki/wiki/Material-Dictionary-Volume-1%3A-Textures-%26amp%3B-Stones)
+* [Material Dictionary Volume 1: Textures & Stones](https://github.com/Render96/Render96Wiki/wiki/Material-Dictionary-Volume-1%3A-Textures-%26amp%3B-Stones)

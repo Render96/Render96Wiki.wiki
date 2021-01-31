@@ -1,4 +1,4 @@
-![](https://i.imgur.com/o0ldROt.png)![](https://i.imgur.com/0ThIfPv.png)
+![](https://i.imgur.com/ZpMAVXi.jpg)![](https://i.imgur.com/0ThIfPv.png)
 
 * http://www.sozaijiten.com/cdrom/sozaijiten.asp?vol=5
 * https://www.sozaijiten.com/files/pdf/listpdf/sj5list.pdf
@@ -123,3 +123,17 @@ Volume 5 played a prominent role in the creation of Super Mario 64's skyboxes; s
     <td align="center" colspan="2">textures/skyboxes/bitfs.rgba16</td>
   </tr>
 </table>
+
+### Known appearances in other games
+| **Nintendo 64**     |
+| ----------- | 
+| [[Super Smash Bros.]]      |
+
+| **Dreamcast**     |
+| ----------- | 
+| [[Sonic Adventure 2]]   |
+
+| **Wii**     |
+| ----------- | 
+| [[Mario Kart Wii]]      |
+| [[Mario Party 8]]      |

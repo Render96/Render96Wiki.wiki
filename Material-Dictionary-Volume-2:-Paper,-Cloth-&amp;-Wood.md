@@ -20,9 +20,9 @@ Super Mario 64 mainly draws from this volume for a few of its wood textures, alt
     <th align="center">Render96</th>
   </tr>
   <tr>
-    <td align="center"> <img src="http://i.sozaijiten.com/preview/990/99002050_PW.jpg" alt="alt text" height="256"> </td>
-    <td align="center"> <img src="https://i.imgur.com/jUw98Fc.png" alt="alt text" width="64" height="64"> </td>
-    <td align="center"> <img src="https://raw.githubusercontent.com/pokeheadroom/RENDER96-HD-TEXTURE-PACK/master/gfx/textures/sky/rr_textures.07000.rgba16.png" alt="alt text" width="256" height="256"> </td>
+    <td align="center"> <img src="http://i.sozaijiten.com/preview/990/99002050_PW.jpg" width="342" height="256"> </td>
+    <td align="center"> <img src="https://i.imgur.com/jUw98Fc.png" width="64" height="64"> </td>
+    <td align="center"> <img src="https://raw.githubusercontent.com/pokeheadroom/RENDER96-HD-TEXTURE-PACK/master/gfx/textures/sky/rr_textures.07000.rgba16.png" width="256" height="256"> </td>
   </tr>
   <tr>
     <td align="center"></td>
@@ -30,7 +30,9 @@ Super Mario 64 mainly draws from this volume for a few of its wood textures, alt
   </tr>
 </table>
 
-> <img src="https://i.imgur.com/50KPTyI.jpg" alt="alt text" width="256"> The stone-like surfaces and platforms seen throughout Rainbow Ride and all three Bowser stages are cropped from a grayscale version of this texture.
+> The stone-like surfaces and platforms seen throughout Rainbow Ride and all three Bowser stages are cropped from a grayscale version of this texture.
+
+> <img src="https://i.imgur.com/50KPTyI.jpg" alt="alt text" width="256">
 
 ***
 ### SB142
@@ -43,9 +45,9 @@ Super Mario 64 mainly draws from this volume for a few of its wood textures, alt
     <th align="center">Render96</th>
   </tr>
   <tr>
-    <td align="center"> <img src="http://i.sozaijiten.com/preview/990/99002142_PW.jpg" alt="alt text" height="256"> </td>
-    <td align="center"> <img src="https://i.imgur.com/9R2uHdi.png" alt="alt text" width="64" height="64"> </td>
-    <td align="center"> <img src="https://raw.githubusercontent.com/pokeheadroom/RENDER96-HD-TEXTURE-PACK/master/gfx/textures/mountain/ttm_textures.03800.rgba16.png" alt="alt text" width="256" height="256"> </td>
+    <td align="center"> <img src="http://i.sozaijiten.com/preview/990/99002142_PW.jpg" width="342" height="256"> </td>
+    <td align="center"> <img src="https://i.imgur.com/9R2uHdi.png" width="64" height="64"> </td>
+    <td align="center"> <img src="https://raw.githubusercontent.com/pokeheadroom/RENDER96-HD-TEXTURE-PACK/master/gfx/textures/mountain/ttm_textures.03800.rgba16.png" width="256" height="256"> </td>
   </tr>
   <tr>
     <td align="center"></td>
@@ -64,9 +66,9 @@ Super Mario 64 mainly draws from this volume for a few of its wood textures, alt
     <th align="center">Render96</th>
   </tr>
   <tr>
-    <td align="center"> <img src="http://i.sozaijiten.com/preview/990/99002180_PW.jpg" alt="alt text" height="256"> </td>
-    <td align="center"> <img src="https://i.imgur.com/gFDvIUY.png" alt="alt text" width="64" height="64"> </td>
-    <td align="center"> <img src="https://raw.githubusercontent.com/pokeheadroom/RENDER96-HD-TEXTURE-PACK/master/gfx/textures/sky/rr_textures.00800.rgba16.png" alt="alt text" width="256" height="256"> </td>
+    <td align="center"> <img src="http://i.sozaijiten.com/preview/990/99002180_PW.jpg" width="342" height="256"> </td>
+    <td align="center"> <img src="https://i.imgur.com/gFDvIUY.png" width="64" height="64"> </td>
+    <td align="center"> <img src="https://raw.githubusercontent.com/pokeheadroom/RENDER96-HD-TEXTURE-PACK/master/gfx/textures/sky/rr_textures.00800.rgba16.png" width="256" height="256"> </td>
   </tr>
   <tr>
     <td align="center"></td>
@@ -74,7 +76,9 @@ Super Mario 64 mainly draws from this volume for a few of its wood textures, alt
   </tr>
 </table>
 
-> <img src="https://i.imgur.com/et73Kd4.png" alt="alt text" width="256" height="182"> In Super Mario 64, this texture is rotated 90° counter degrees and is made greyscale with increased brightness/contrast.
+> In Super Mario 64, this texture is rotated 90° counter degrees and is made greyscale with increased brightness/contrast.
+
+> <img src="https://i.imgur.com/et73Kd4.png" alt="alt text" width="256" height="182">
 
 ***
 ### SB184
@@ -89,11 +93,11 @@ Super Mario 64 mainly draws from this volume for a few of its wood textures, alt
     <th align="center">Render96</th>
   </tr>
   <tr>
-    <td align="center"> <img src="http://i.sozaijiten.com/preview/990/99002184_PW.jpg" alt="alt text" height="200"> </td>
-    <td align="center"> <img src="https://i.imgur.com/nCDwhjh.png" alt="alt text" width="64" height="64"> </td>
-    <td align="center"> <img src="https://raw.githubusercontent.com/pokeheadroom/RENDER96-HD-TEXTURE-PACK/master/gfx/levels/intro/0.rgba16.png" alt="alt text" height="200"> </td>
-    <td align="center"> <img src="https://i.imgur.com/1ot49Ne.png" alt="alt text" width="64" height="64"> </td>
-    <td align="center"> <img src="https://raw.githubusercontent.com/pokeheadroom/RENDER96-HD-TEXTURE-PACK/master/gfx/textures/outside/castle_grounds_textures.0B400.rgba16.png" alt="alt text" height="200"> </td>
+    <td align="center"> <img src="http://i.sozaijiten.com/preview/990/99002184_PW.jpg" width="266" height="200"> </td>
+    <td align="center"> <img src="https://i.imgur.com/nCDwhjh.png" width="64" height="64"> </td>
+    <td align="center"> <img src="https://raw.githubusercontent.com/pokeheadroom/RENDER96-HD-TEXTURE-PACK/master/gfx/levels/intro/0.rgba16.png" width="200" height="200"> </td>
+    <td align="center"> <img src="https://i.imgur.com/1ot49Ne.png" width="64" height="64"> </td>
+    <td align="center"> <img src="https://raw.githubusercontent.com/pokeheadroom/RENDER96-HD-TEXTURE-PACK/master/gfx/textures/outside/castle_grounds_textures.0B400.rgba16.png" width="200" height="200"> </td>
   </tr>
   <tr>
     <td align="center"></td>
@@ -113,9 +117,9 @@ Super Mario 64 mainly draws from this volume for a few of its wood textures, alt
     <th align="center">Render96</th>
   </tr>
   <tr>
-    <td align="center"> <img src="http://i.sozaijiten.com/preview/990/99002191_PW.jpg" alt="alt text" height="200"> </td>
-    <td align="center"> <img src="https://i.imgur.com/g4xsEG1.png" alt="alt text" width="64" height="64"> </td>
-    <td align="center"> <img src="https://raw.githubusercontent.com/pokeheadroom/RENDER96-HD-TEXTURE-PACK/master/gfx/levels/ttm/3.rgba16.png" alt="alt text" height="200"> </td>
+    <td align="center"> <img src="http://i.sozaijiten.com/preview/990/99002191_PW.jpg" width="342" height="200"> </td>
+    <td align="center"> <img src="https://i.imgur.com/g4xsEG1.png" width="64" height="64"> </td>
+    <td align="center"> <img src="https://raw.githubusercontent.com/pokeheadroom/RENDER96-HD-TEXTURE-PACK/master/gfx/levels/ttm/3.rgba16.png" width="200" height="200"> </td>
   </tr>
   <tr>
     <td align="center"></td>
@@ -135,9 +139,9 @@ Super Mario 64 mainly draws from this volume for a few of its wood textures, alt
     <th align="center">Render96</th>
   </tr>
   <tr>
-    <td align="center"> <img src="http://i.sozaijiten.com/preview/990/99002195_PW.jpg" alt="alt text" height="256"> </td>
-    <td align="center"> <img src="https://i.imgur.com/FRERUxU.png" alt="alt text" width="64" height="64"> </td>
-    <td align="center"> <img src="https://raw.githubusercontent.com/pokeheadroom/RENDER96-HD-TEXTURE-PACK/master/gfx/textures/mountain/ttm_textures.04000.rgba16.png" alt="alt text" width="256" height="256"> </td>
+    <td align="center"> <img src="http://i.sozaijiten.com/preview/990/99002195_PW.jpg" width="342" height="256"> </td>
+    <td align="center"> <img src="https://i.imgur.com/FRERUxU.png" width="64" height="64"> </td>
+    <td align="center"> <img src="https://raw.githubusercontent.com/pokeheadroom/RENDER96-HD-TEXTURE-PACK/master/gfx/textures/mountain/ttm_textures.04000.rgba16.png" width="256" height="256"> </td>
   </tr>
   <tr>
     <td align="center"></td>
@@ -156,9 +160,9 @@ Super Mario 64 mainly draws from this volume for a few of its wood textures, alt
     <th align="center">Render96</th>
   </tr>
   <tr>
-    <td align="center"> <img src="http://i.sozaijiten.com/preview/990/99002198_PW.jpg" alt="alt text" height="256"> </td>
-    <td align="center"> <img src="https://i.imgur.com/dcbgeuh.png" alt="alt text" width="64" height="64"> </td>
-    <td align="center"> <img src="https://raw.githubusercontent.com/pokeheadroom/RENDER96-HD-TEXTURE-PACK/master/gfx/levels/ttm/4.rgba16.png" alt="alt text" width="256" height="256"> </td>
+    <td align="center"> <img src="http://i.sozaijiten.com/preview/990/99002198_PW.jpg" width="342" height="256"> </td>
+    <td align="center"> <img src="https://i.imgur.com/dcbgeuh.png" width="64" height="64"> </td>
+    <td align="center"> <img src="https://raw.githubusercontent.com/pokeheadroom/RENDER96-HD-TEXTURE-PACK/master/gfx/levels/ttm/4.rgba16.png" width="256" height="256"> </td>
   </tr>
   <tr>
     <td align="center"></td>

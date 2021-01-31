@@ -14,45 +14,46 @@
 
 | **Nintendo 64**     |
 | ----------- | 
-| [[The Legend of Zelda: Ocarina of Time]]      |
-| The Legend of Zelda: Majora's Mask   |
-| [[Super Smash Bros.]]
 | [[Pilotwings 64]]   |
+| [[Super Smash Bros.]]   |
+| The Legend of Zelda: Majora's Mask   |
+| [[The Legend of Zelda: Ocarina of Time]]      |
 
-|**Playstation 1**|
+|**PlayStation**|
 | --------------- |
-| Tomb Raider |
 | [[Ehrgeiz: God Bless the Ring]] |
-
+| Tomb Raider |
 
 |**Dreamcast**    |
 | ----------- | 
+| [[Crazy Taxi]] |
 | [Sonic Adventure](https://github.com/PrincessMtH/sonic-adventure-textures/wiki)  **(sonic-adventure-textures wiki by PrincessMtH)**   |
 | [[Sonic Adventure 2]] |
-| [[Crazy Taxi]] |
 
-|**Gamecube**    |
+|**GameCube**    |
 | ----------- | 
-| [[Sonic Adventure DX]]     |
-| [[Super Smash Bros. Melee]]     |
 | Kirby Air Ride     |
 | [[Peach's Castle (Unreleased Tech Demo)]] |
+| [[Sonic Adventure DX]]     |
+| [[Super Smash Bros. Melee]]     |
 
 |**Wii**    |
 | ----------- | 
+| [[Mario Kart Wii]]     |
 | [[Mario Party 8]]     |
-| Super Smash Bros. Brawl     |
 | [[Super Mario Galaxy]]     |
+| Super Smash Bros. Brawl     |
 
-|**3DS** |
+
+|**Nintendo 3DS** |
 | ------ |
 | [[3D Challenge (Unreleased Tech Demo)]] |
 
 |**Wii U**    |
 | ----------- | 
-| Super Smash Bros. for Wii-U     |
+| Super Smash Bros. for Wii U     |
 
-|**Switch**    |
+|**Nintendo Switch**    |
 | ----------- | 
 | [[Super Smash Bros. Ultimate ]]     |
 

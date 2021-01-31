@@ -169,3 +169,8 @@ Super Mario 64 mainly draws from this volume for a few of its wood textures, alt
     <td align="center" colspan="2">levels/ttm/4.rgba16.png</td>
   </tr>
 </table>
+
+### Known appearances in other games
+| **Nintendo 64**     |
+| ----------- | 
+| [[The Legend of Zelda: Ocarina of Time]]      |

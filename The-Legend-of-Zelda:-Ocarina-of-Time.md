@@ -7,6 +7,7 @@ This game shares texture sources with Super Mario 64. Not much texture research 
 ![](https://www.suruga-ya.jp/database/pics_light/game/145044026.jpg)
 
 * https://www.sozaijiten.com/cdrom/sozaijiten.asp?vol=1
+* https://www.sozaijiten.com/files/pdf/listpdf/sj1list.pdf
 
 ## SA197
 
@@ -21,6 +22,7 @@ These rocks are used for a lot of Dodongo's Cavern and also appear in the Duku T
 <img src="https://i.imgur.com/uIX33H4.jpg" width="450" height="432">
 
 * https://www.sozaijiten.com/cdrom/sozaijiten.asp?vol=2
+* https://www.sozaijiten.com/files/pdf/listpdf/sj2list.pdf
 
 ## SB144
 
@@ -35,6 +37,7 @@ Used for the hay
 ![](https://i.imgur.com/5qO1HIi.jpg)
 
 * https://www.sozaijiten.com/cdrom/sozaijiten.asp?vol=8
+* https://www.sozaijiten.com/files/pdf/listpdf/sj8list.pdf
 
 ## SH038
 
@@ -51,3 +54,8 @@ This is used in the Gerudo Training Grounds. (Also appears in [[Super Smash Bros
 We don't know the source of this image but it appears in the Ghost Shop. Reverse Google Searching brings results.
 
 ![](https://i.imgur.com/qpQv0ch.png)
+
+# See also
+* [Material Dictionary Volume 1: Textures & Stones](https://github.com/Render96/Render96Wiki/wiki/Material-Dictionary-Volume-1%3A-Textures-%26amp%3B-Stones)
+
+* [Material Dictionary Volume 2: Paper, Cloth & Wood](https://github.com/Render96/Render96Wiki/wiki/Material-Dictionary-Volume-2%3A-Paper%2C-Cloth-%26amp%3B-Wood)

@@ -11,7 +11,7 @@ Although this volume is themed around metallic and rusted surfaces, Super Mario 
 
 ***
 ### SC003
-![](http://i.sozaijiten.com/preview/990/99003003_PW.jpg)
+<img src="http://i.sozaijiten.com/preview/990/99003003_PW.jpg" height="300">
 
 <table>
   <tr>
@@ -20,9 +20,9 @@ Although this volume is themed around metallic and rusted surfaces, Super Mario 
     <th align="center">Render96</th>
   </tr>
   <tr>
-    <td align="center"> <img src="http://i.sozaijiten.com/preview/990/99003003_PW.jpg" width="342" height="256"> </td>
+    <td align="center"> <img src="http://i.sozaijiten.com/preview/990/99003003_PW.jpg" width="266" height="200"> </td>
     <td align="center"> <img src="https://i.imgur.com/VSmBvVn.png" alt="alt text" width="64" > </td>
-    <td align="center"> <img src="https://raw.githubusercontent.com/pokeheadroom/RENDER96-HD-TEXTURE-PACK/master/gfx/textures/outside/castle_grounds_textures.08800.rgba16.png" alt="alt text" width="256"> </td>
+    <td align="center"> <img src="https://raw.githubusercontent.com/pokeheadroom/RENDER96-HD-TEXTURE-PACK/master/gfx/textures/outside/castle_grounds_textures.08800.rgba16.png" alt="alt text" width="200" height="200"> </td>
   </tr>
   <tr>
     <td align="center"></td>
@@ -34,7 +34,8 @@ Although this volume is themed around metallic and rusted surfaces, Super Mario 
 
 ***
 ### SC075
-![](http://i.sozaijiten.com/preview/990/99003075_PW.jpg)
+<img src="http://i.sozaijiten.com/preview/990/99003075_PW.jpg" height="300">
+
 
 <table>
   <tr>
@@ -43,9 +44,9 @@ Although this volume is themed around metallic and rusted surfaces, Super Mario 
     <th align="center">Render96</th>
   </tr>
   <tr>
-    <td align="center"> <img src="http://i.sozaijiten.com/preview/990/99003075_PW.jpg" width="342" height="256"> </td>
+    <td align="center"> <img src="http://i.sozaijiten.com/preview/990/99003075_PW.jpg" width="266" height="200"> </td>
     <td align="center"> <img src="https://i.imgur.com/py8oVR4.png" alt="alt text" width="64"> </td>
-    <td align="center"> <img src="https://raw.githubusercontent.com/pokeheadroom/RENDER96-HD-TEXTURE-PACK/master/gfx/textures/outside/castle_grounds_textures.04800.rgba16.png" alt="alt text" height="256" > </td>
+    <td align="center"> <img src="https://raw.githubusercontent.com/pokeheadroom/RENDER96-HD-TEXTURE-PACK/master/gfx/textures/outside/castle_grounds_textures.04800.rgba16.png" alt="alt text" width="200" height="200" > </td>
   </tr>
   <tr>
     <td align="center"></td>
@@ -57,7 +58,7 @@ Although this volume is themed around metallic and rusted surfaces, Super Mario 
 
 ***
 ### SC082
-![](http://i.sozaijiten.com/preview/990/99003082_PW.jpg)
+<img src="http://i.sozaijiten.com/preview/990/99003082_PW.jpg" height="300">
 
 <table>
   <tr>
@@ -66,9 +67,9 @@ Although this volume is themed around metallic and rusted surfaces, Super Mario 
     <th align="center">Render96</th>
   </tr>
   <tr>
-    <td align="center"> <img src="http://i.sozaijiten.com/preview/990/99003082_PW.jpg" width="342" height="256"> </td>
+    <td align="center"> <img src="http://i.sozaijiten.com/preview/990/99003082_PW.jpg" width="266" height="200"> </td>
     <td align="center"> <img src="https://i.imgur.com/YGYeuJT.png" alt="alt text" width="64" height="64"> </td>
-    <td align="center"> <img src="https://raw.githubusercontent.com/pokeheadroom/RENDER96-HD-TEXTURE-PACK/master/gfx/levels/bowser_3/0.rgba16.png" alt="alt text" width="256" height="256"> </td>
+    <td align="center"> <img src="https://raw.githubusercontent.com/pokeheadroom/RENDER96-HD-TEXTURE-PACK/master/gfx/levels/bowser_3/0.rgba16.png" alt="alt text" width="200" height="200"> </td>
   </tr>
   <tr>
     <td align="center"></td>
@@ -78,29 +79,32 @@ Although this volume is themed around metallic and rusted surfaces, Super Mario 
 
 ***
 ### SC111
-![](http://i.sozaijiten.com/preview/990/99003111_PW.jpg)
+<img src="http://i.sozaijiten.com/preview/990/99003111_PW.jpg" height="300">
 
-<table>
-  <tr>
-    <th align="center">Source Texture</th>
-    <th align="center">Super Mario 64</th>
-    <th align="center">Render96</th>
-    <th align="center">Super Mario 64</th>
-    <th align="center">Render96</th>
-  </tr>
-  <tr>
-    <td align="center"> <img src="http://i.sozaijiten.com/preview/990/99003111_PW.jpg" width="266" height="200"> </td>
-    <td align="center"> <img src="https://i.imgur.com/IR1EdPt.png" alt="alt text" width="64" height="64"> </td>
-    <td align="center"> <img src="https://raw.githubusercontent.com/pokeheadroom/RENDER96-HD-TEXTURE-PACK/master/gfx/textures/grass/wf_textures.01800.rgba16.png" alt="alt text" width="200"> </td>
-    <td align="center"> <img src="https://i.imgur.com/e7EuRxP.png" alt="alt text" width="64" height="64"> </td>
-    <td align="center"> <img src="https://raw.githubusercontent.com/pokeheadroom/RENDER96-HD-TEXTURE-PACK/master/gfx/levels/thi/0.rgba16.png" width="200" height="200"> </td>
-  </tr>
-  <tr>
-    <td align="center"></td>
-    <td align="center" colspan="2">textures/grass/wf_textures.01800.rgba16</td>
-    <td align="center" colspan="2">gfx/levels/thi/0.rgba16</td>
-  </tr>
-</table>
+<table class="source-tableeditor">
+<tbody>
+<tr>
+<td align="center">Source Texture</td>
+<td align="center">Super Mario 64</td>
+<td align="center">Render96</td>
+</tr>
+<tr>
+<td align="center" rowspan="3"> <img src="http://i.sozaijiten.com/preview/990/99003111_PW.jpg" width="266" height="200"> </td>
+<td align="center"> <img src="https://i.imgur.com/IR1EdPt.png" width="64" height="64"> </td>
+<td align="center"> <img src="https://raw.githubusercontent.com/pokeheadroom/RENDER96-HD-TEXTURE-PACK/master/gfx/textures/grass/wf_textures.01800.rgba16.png" width="200" height="200"</td>
+</tr>
+<tr>
+<td align="center" colspan="2">textures/grass/wf_textures.01800.rgba16</td>
+</tr>
+<tr>
+<td align="center"> <img src="https://i.imgur.com/e7EuRxP.png" height="64" width="64"> </td>
+<td align="center"> <img src="https://raw.githubusercontent.com/pokeheadroom/RENDER96-HD-TEXTURE-PACK/master/gfx/levels/thi/0.rgba16.png" width="200" height="200"> </td>
+</tr>
+<tr>
+<td align="center"> </td>
+<td align="center" colspan="2">gfx/levels/thi/0.rgba16</td>
+</tr>
+</tbody>
 </table>
 
 > The textures that decorate the walls of Wiggler's cave in Tiny Huge Island are cropped from the upper left portion of this texture.

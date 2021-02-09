@@ -8,58 +8,75 @@
 ***
 
 
-| **Frequently Used Textures Without a Home** |
-| ----------- | 
-| [[cobble_stone (The Texture of your Childhood)]]     |
+**Frequently Used Textures Without a Home**
 
-| **Nintendo 64**     |
-| ----------- | 
-| [[Pilotwings 64]]   |
-| [[Super Smash Bros.]]   |
-| The Legend of Zelda: Majora's Mask   |
-| [[The Legend of Zelda: Ocarina of Time]]      |
+* [[cobble_stone (The Texture of your Childhood)]]
 
-|**PlayStation**|
-| --------------- |
-| [[Ehrgeiz: God Bless the Ring]] |
-| Tomb Raider |
+---
 
-|**Dreamcast**    |
-| ----------- | 
-| [[Crazy Taxi]] |
-| [Sonic Adventure](https://github.com/PrincessMtH/sonic-adventure-textures/wiki)  **(sonic-adventure-textures wiki by PrincessMtH)**   |
-| [[Sonic Adventure 2]] |
+**Nintendo 64**
+ 
+* [[Pilotwings 64]]
+* [[Super Smash Bros.]]
+* The Legend of Zelda: Majora's Mask
+* [[The Legend of Zelda: Ocarina of Time]]
 
-|**GameCube**    |
-| ----------- | 
-| Kirby Air Ride     |
-| [[Peach's Castle (Unreleased Tech Demo)]] |
-| [[Sonic Adventure DX]]     |
-| [[Super Smash Bros. Melee]]     |
+---
 
-|**Wii**    |
-| ----------- | 
-| [[Mario Kart Wii]]     |
-| [[Mario Party 8]]     |
-| [[Super Mario Galaxy]]     |
-| Super Smash Bros. Brawl     |
+**PlayStation**
 
+* [[Ehrgeiz: God Bless the Ring]]
+* Tomb Raider
 
-|**Nintendo 3DS** |
-| ------ |
-| [[3D Challenge (Unreleased Tech Demo)]] |
+---
 
-|**Wii U**    |
-| ----------- | 
-| Super Smash Bros. for Wii U     |
+**Dreamcast**
 
-|**Nintendo Switch**    |
-| ----------- | 
-| [[Super Smash Bros. Ultimate ]]     |
+* [[Crazy Taxi]]
+* [Sonic Adventure](https://github.com/PrincessMtH/sonic-adventure-textures/wiki)  **(sonic-adventure-textures wiki by PrincessMtH)**
+* [[Sonic Adventure 2]]
 
-|**Miscellaneous Other Findings**    |
-| ----------- | 
-| Box Art Textures     |
-| Instruction Manual Textures |
+---
+
+**GameCube**
+
+* Kirby Air Ride
+* [[Peach's Castle (Unreleased Tech Demo)]]
+* [[Sonic Adventure DX]]
+* [[Super Smash Bros. Melee]]
+
+---
+
+**Wii**
+
+* [[Mario Kart Wii]]
+* [[Mario Party 8]]
+* [[Super Mario Galaxy]]
+* Super Smash Bros. Brawl
+
+---
+
+**Nintendo 3DS**
+
+* [[3D Challenge (Unreleased Tech Demo)]]
+
+---
+
+**Wii U**
+
+* Super Smash Bros. for Wii U
+
+---
+
+**Nintendo Switch**
+
+* [[Super Smash Bros. Ultimate ]]
+
+---
+
+**Miscellaneous Other Findings**
+
+* Box Art Textures
+* Instruction Manual Textures
 
 

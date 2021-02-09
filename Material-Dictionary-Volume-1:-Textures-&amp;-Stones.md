@@ -98,19 +98,18 @@ This volume mostly consists of rock textures with a few used throughout Bob-omb 
 
 > <img src="https://i.imgur.com/rugyyjU.png" height="180">
 
+---
+
 ### Known appearances in other games
-| **Nintendo 64**     |
-| ----------- | 
-| [[The Legend of Zelda: Ocarina of Time]]      |
+**Nintendo 64**
 
-| **Dreamcast**     |
-| ----------- | 
-| [Sonic Adventure](https://github.com/PrincessMtH/sonic-adventure-textures/wiki/Sozaijiten-Vol.1)   |
+* [[The Legend of Zelda: Ocarina of Time]]
 
-| **GameCube**     |
-| ----------- | 
-| [[Sonic Adventure DX]]      |
+**Dreamcast**
+* [Sonic Adventure](https://github.com/PrincessMtH/sonic-adventure-textures/wiki/Sozaijiten-Vol.1)
 
-| **Nintendo 3DS**     |
-| ----------- | 
-| [[3D Challenge (Unreleased Tech Demo)]]      |
+**GameCube**
+* [[Sonic Adventure DX]]
+
+**Nintendo 3DS**
+* [[3D Challenge (Unreleased Tech Demo)]]

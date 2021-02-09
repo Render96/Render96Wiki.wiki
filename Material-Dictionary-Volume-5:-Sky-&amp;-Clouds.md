@@ -128,8 +128,8 @@ Volume 5 played a prominent role in the creation of Super Mario 64's skyboxes; s
 <td align="center"> <img src="https://i.imgur.com/tXtlBNF.png" width="200" height="200"</td>
 </tr>
 <tr>
-<td align="center">original texture description</td>
-<td align="center" colspan="2">mario texture desc 1</td>
+<td align="center"> </td>
+<td align="center" colspan="2">textures/skyboxes/bitfs.rgba16</td>
 </tr>
 </tbody>
 </table>

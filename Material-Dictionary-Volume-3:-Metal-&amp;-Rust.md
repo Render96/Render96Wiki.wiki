@@ -5,9 +5,9 @@
 
 >We do have these images in the full original resolution of 2950 x 2094 but currently cannot provide a download to them outside of the parent company's website listed above.
 
-Third of the Sozaijiten Material series. This series is used for a lot of the textures in SM64 with Volumes 1-7 having matches found. (Volume 10 contains source images for unused textures.)
+Third of the **Sozaijiten Material Dictionary** series, this series is used for many of the textures in Super Mario 64 with Volumes 1-7 having matches found. (Volume 10 contains source images for unused textures.)
 
-Although this volume is themed around metallic and rusted surfaces, Super Mario 64 mostly sees it used for non-metallic surfaces in-game more than anything.
+Although this volume is themed around metallic and rusted surfaces, Super Mario 64 sees it used for anything but... _with the exception of one infamous texture._
 
 ***
 ### SC003

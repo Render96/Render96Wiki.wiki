@@ -60,7 +60,7 @@ While we're on the subject of fighting games, here it is in Mortal Kombat 3's Gr
 
 Okay, now back to Rareware games. Looks like our good friend Donkey Kong happens to be *very* familiar with these bricks.
 
-> <img src="https://i.imgur.com/hVe6eGz.jpg" width="165" height="290"> <img src="https://i.imgur.com/4OSMCm9.png" width="490" height="290">
+> <img src="https://i.imgur.com/A5fX4IG.png" width="165" height="290"> <img src="https://i.imgur.com/4OSMCm9.png" width="490" height="290">
 
 ---
 

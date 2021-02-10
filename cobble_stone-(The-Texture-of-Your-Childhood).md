@@ -1,220 +1,184 @@
-
-![](https://i.imgur.com/2rrGikK.png)
-***
-
+<p align="center">
+<img src="https://i.imgur.com/2rrGikK.png" height="450">
+</p>
 
 <p align="center">
 <img src="https://i.imgur.com/1kElJil.png">
 </p>
 
+This is **cobble_stone.** Doesn't seem that interesting, does it? It is just a bunch of bricks after all. Well, what if you were told these bricks have been lurking in the shadows of your life and you never knew it. This page is here to expose to you just how often this seemingly innocuous set of bricks appears throughout many of your favorite games.
 
-***
+---
 
-
-This is cobble_stone. Doesn't seem that interesting does it? It's just a bunch of bricks after all. Well what if you were told these bricks have been lurking in the shadows of your life and you never knew it. This page is here to show you just how often it appears.
-
-Being that this wiki is Mario focused lets start with those games.
 # Mario Kart 64
 
-<img src="https://www.mariowiki.com/images/3/3f/Mario_Kart_64_logo.jpg" width="300" height="150">
+Being that this wiki is Mario-focused, let's start with some Mario games. This promotional render will be the most in-your-face example on this page, so it's a good one to start with.
 
+> <img src="https://i.imgur.com/gQ14BPQ.png" width="400">
 
+---
 
+# Super Mario 64
 
-This will be the most in your face example so it's good to start with.
+Okay, so this didn't actually make it into the final game; it's only present in builds from Super Mario 64's unveiling at Shoshinkai 1995. The level it appears in wasn't even playable at Shoshinkai, but can be seen in B-roll footage used for coverage of the event. Regardless of its accessibility though, it being a cobble_stone sighting is enough to make it worth noting.
 
-![](https://i.imgur.com/gQ14BPQ.png)
+Now with both Mario games out of the way, it's time to go deeper.
 
-# Super Mario 64 Beta
+> <img src="https://i.imgur.com/ygodwMt.png" width="400">
 
-<img src="https://sites.google.com/site/sm64world/_/rsrc/1484060181118/beta-content/betabootup.png?height=238&width=320" width="300" height="220">
-
-
-
-Okay so this didn't actually make it into the game but it's worth noting. Now with both Mario games out of the way lets go deeper.
-
-![](https://i.imgur.com/ygodwMt.png)
+---
 
 # Killer Instinct
 
-<img src="https://giantbomb1.cbsistatic.com/uploads/scale_tiny/8/87790/2575462-box_ki.png" width="250" height="250">
+We'll start its journey with Rareware here. You're going to be seeing their games on this page a lot.
 
+> <img src="https://i.imgur.com/rIkoReP.png" width="300">
 
+Shows up on the edges of the floor here...
 
-We'll start its journey with Rare here.
+> <img src="https://i.imgur.com/cN1LNc4.png" width="400">
 
-![](https://i.imgur.com/rIkoReP.png)
-
-Shows up on the edges of the floor.
-
-![](https://i.imgur.com/cN1LNc4.png)
+---
 
 # Killer Instinct Gold
 
-<img src="https://i.imgur.com/PMhS52F.png" width="300" height="175">
+...and appears on the ground there.
 
+> <img src="https://i.imgur.com/iBSFfiJ.jpg" width="400">
 
-
-Appears on the ground here.
-
-![](https://i.imgur.com/iBSFfiJ.jpg)
+---
 
 # Mortal Kombat 3
 
-<img src="https://images.launchbox-app.com/826de580-f725-40af-954a-37ff95137159.png" width="400" height="138">
+While we're on the subject of fighting games, here it is in Mortal Kombat 3's Graveyard stage.
 
+> <img src="https://i.imgur.com/4IqO4yc.png" width="400">
 
+---
 
-Speaking of fighting games, here it is in MK3
+# Donkey Kong Country 2: Diddy's Kong Quest
 
-![](https://i.imgur.com/4IqO4yc.png)
+Okay, now back to Rareware games. Looks like our good friend Donkey Kong happens to be *very* familiar with these bricks.
 
+> <img src="https://i.imgur.com/hVe6eGz.jpg" width="165" height="290"> <img src="https://i.imgur.com/4OSMCm9.png" width="490" height="290">
 
-# Donkey Kong Country 2 
+---
 
-<img src="https://i.pinimg.com/originals/d3/04/75/d3047516bef347a64690fa154e835c12.jpg" width="250" height="150">
+# Donkey Kong Country 3: Dixie Kong's Double Trouble
 
+> <img src="https://i.imgur.com/89bthI9.png" width="410" height="206"> <img src="https://i.imgur.com/kXLlcv9.png" width="245" height="206">
 
-Back to platforming games, Donkey Kong is very familiar with these bricks.
-
-![](https://i.imgur.com/hVe6eGz.jpg)
-
-![](https://i.imgur.com/4OSMCm9.png)
-
-# Donkey Kong Country 3
-
-<img src="https://static.wikia.nocookie.net/logopedia/images/6/6d/DKC3_%28GBA%29_Logo.jpg/revision/latest/scale-to-width-down/340?cb=20140214002112" width="250" height="150">
-
-
-
-![](https://i.imgur.com/89bthI9.png)
-
-![](https://i.imgur.com/kXLlcv9.png)
+---
 
 # Donkey Kong 64
 
-<img src="https://upload.wikimedia.org/wikipedia/commons/3/3a/Donkey_Kong_64_logo.png" width="250" height="150">
-
-
-This game is filled with it, if we showed you every spot this page would be too long.
+This game is filled with cobble_stone, so much so that if we showed you every appearance of it, this page would be dragged out way too long. (_...and it's already a very long page!_)
 
 ## Training Area
-![](https://i.imgur.com/kPyPUEJ.png)
+> <img src="https://i.imgur.com/kPyPUEJ.png" width="250">
 
 ## Aztec Temple
 
-This is one of the most subtle examples but look closely at the pattern here.
+This is actually one of the more subtle examples in this game, perhaps on this entire page, but look closely at the pattern here and you will see it.
 
-![](https://i.imgur.com/rwfKtvF.png)
+> <img src="https://i.imgur.com/rwfKtvF.png" height="250">
 
 ## Minecart Mayhem
 
-![](https://i.imgur.com/ZLuWKem.png)
+> <img src="https://i.imgur.com/ZLuWKem.png" width="435" height="250"> <img src="https://i.imgur.com/IipwPsk.png" width="320" height="250">
 
-![](https://i.imgur.com/IipwPsk.png)
+---
 
 # Conker's Bad Fur Day
 
-<img src="https://vglegacy.com/wp-content/uploads/2019/11/Conkers-Bad-Fur-Day-Logo-with-Characters.jpg" width="280" height="240">
+Looks like DK isn't Rareware's only platformer mascot to recognize these bricks.
 
+> <img src="https://i.imgur.com/DMNtnjz.png" width="400">
 
-DK isn't the only Rare platformer to know these bricks.
+---
 
-![](https://i.imgur.com/DMNtnjz.png)
+## Twelve Tales: Conker 64
 
-## Twelve Tales
+It also shows up in Twelve Tales, the scrapped family-friendly version of what would become Bad Fur Day.
 
-<img src="https://vignette.wikia.nocookie.net/rare/images/d/df/Conker64.jpg/revision/latest/scale-to-width-down/340?cb=20121212143904" width="250" height="150">
+> <img src="https://i.imgur.com/SzmuBFV.png" width="400">
 
-It also shows up in Twelve Tales, the more innocent unreleased previous version of CBFD.
+---
 
-![](https://i.imgur.com/SzmuBFV.png)
+# StarFox Adventures
 
-# Starfox Adventures
+This phenomenon isn't just restricted to the Nintendo 64, you know! Here you can see cobble_stone sneak its way into the sixth generation of consoles.
 
-<img src="https://i.imgur.com/eeHJYeo.jpg" width="300" height="150">
+> <img src="https://i.imgur.com/XARORUX.png" width="400">
 
-This thing isn't just limited to N64. With all of these Rare games appearing you might know what game this is leading to...
+(_You know, with all of these Rareware games appearing, you might be able to guess which series this is leading up to..._)
 
-![](https://i.imgur.com/XARORUX.png)
+---
 
 # Turok
 
-<img src="https://steamcdn-a.akamaihd.net/steam/apps/405820/header.jpg?t=1591116079" width="320" height="150">
+That's right, Turok! ...wait, was that not what you were expecting?
 
+> <img src="https://i.imgur.com/SSvZERh.png" width="400">
 
-That's right, Turok. Wait, that's not what you expected?
+---
 
-![](https://i.imgur.com/SSvZERh.png)
+# Banjo-Kazooie
 
-# Banjo Kazooie
+This game uses these bricks even more than Donkey Kong 64 does. Seriously, they're everywhere here, even greeting you at the start of the game inside Banjo's house!
 
-<img src="https://upload.wikimedia.org/wikipedia/commons/a/ab/Banjo_Kazooie_logo.png" width="300" height="123">
+> <img src="https://i.imgur.com/UaeDTRs.png" height="250"> <img src="https://i.imgur.com/ZygCcfp.png" height="250">
 
-
-This game uses these bricks even more than DK64 does. Seriously they're everywhere even greeting you at the start of the game inside Banjo's house.
-
-![](https://i.imgur.com/UaeDTRs.png)
-
-![](https://i.imgur.com/ZygCcfp.png)
-
-![](https://i.imgur.com/eMMvRWq.png)
-
-![](https://i.imgur.com/bNoFbz5.png)
+> <img src="https://i.imgur.com/eMMvRWq.png" width="224" height="200"> <img src="https://i.imgur.com/bNoFbz5.png" height="200">
 
 ## Beta
 
-<img src="https://i.imgur.com/4sLqP1V.png" width="250" height="240">
+In beta builds of Banjo-Kazooie, we can see that even Spiral Mountain was going to be made of cobble_stone!
 
+> <img src="https://i.imgur.com/wrlW0zH.png" height="300">
 
-Spiral Mountain even used to be made out of cobble_stone!
-
-![](https://i.imgur.com/wrlW0zH.png)
+---
 
 # Banjo Tooie
 
-<img src="https://i.imgur.com/iq4VhMr.png" width="267" height="150">
+Naturally, since Banjo-Kazooie uses cobble_stone, so too does its sequel, Banjo-Tooie. Perhaps unsurprisingly, it appears in the same locations of Banjo's house as in the first Banjo game.
 
+> <img src="https://i.imgur.com/KVwOArw.png" width="470">
 
-Naturally since Banjo Kazooie has it, Tooie does too. This is the end of its currently known journey with Rare but it's not the end in other games.
+This is the end of its currently-known journey with Rareware, _though it's not the end of its journey in other games._
 
-![](https://i.imgur.com/KVwOArw.png)
+---
 
 # Medievil
 
-<img src="https://www.mobygames.com/images/promo/original/1593692306-488471384.png" width="375" height="150">
+Yep, PlayStation games love it too! cobble_stone appears in the opening cutscene, and possibly even elsewhere in the game too.
 
-PS1 games love it too! This appears in the opening cutscene and probably more
+> <img src="https://i.imgur.com/rFIclr8.png" width="400">
 
-![](https://i.imgur.com/rFIclr8.png)
+---
 
-# Final Fantasy 7
+# Final Fantasy VII
 
-<img src="https://static.wikia.nocookie.net/finalfantasy/images/2/25/FFVII_logo.png/revision/latest?cb=20160920112537" width="320" height="150">
+We need to investigate more with this game, but we're pretty certain it appears in a few backgrounds. This is the final game we know to feature cobble_stone in it currently.
 
+> <img src="https://i.imgur.com/HIVbdHj.png" width="400">
 
-We need more investigating with this game but we're pretty certain it appears in a few backgrounds. This is the final game we know of it in currently.
-
-![](https://i.imgur.com/HIVbdHj.png)
+---
 
 # HANS IM GLÜCK - ABOVE AND ABOVE - GAME OF THE YEAR 1991 - ISSUE 1994
 
-Wait this isn't a video game? This thing appears in board games too! It's _**everywhere**_.
+Wait, didn't we say Final Fantasy VII was the final game to feature cobble_stone? Looks like we forgot that board games qualify as games too. It's _**everywhere**_.
 
-![](https://i.imgur.com/xaOSr6c.jpg)
+> <img src="https://i.imgur.com/xaOSr6c.jpg" height="400">
 
-# _So now that you're just as big of a fan of cobble_stone as we are, what is cobble_stone?_
+---
 
-We think it's a stock texture that came bundled with Softimage programs on SGi machines (PowerAnimator). It was first discovered on the Autodesk website on this page. 
+# So now that you're just as big a fan of cobble_stone as we are, what exactly _is_ cobble_stone?
 
-https://knowledge.autodesk.com/ja/support/alias-products/learn-explore/caas/CloudHelp/cloudhelp/2014/JPN/Alias/files/GUID-83AED18E-3B82-40E5-AB58-FF33DDF85A67-htm.html
+We believe it's a stock texture that came bundled with Softimage programs on Silicon Graphics machines (PowerAnimator). It was first discovered on [this page](https://knowledge.autodesk.com/ja/support/alias-products/learn-explore/caas/CloudHelp/cloudhelp/2014/JPN/Alias/files/GUID-83AED18E-3B82-40E5-AB58-FF33DDF85A67-htm.html) of the Autodesk website.
 
-![](https://i.imgur.com/jlc69DX.png)
+> <img src="https://i.imgur.com/jlc69DX.png" height="400">
 
-Despite how popular this thing is in video games, we can't find it anywhere online! **_Trust us we tried_** and we still don't have the source to this image. If you're capable of hunting down the origins of it and providing the original image size let us know because we need it!
+Despite how popular this texture is in video games (and apparently board games too), we can't seem to find it anywhere online! **_Trust us, we've tried_** and yet we still don't know the source to this image. If you're capable of hunting down the origins of it and providing the image in its original quality, please let us know because we need it!
 
-
-
-Since we theorize this came with Softimage software, take a look at this list of games that used it and see if you can find it in your favorite games too!
-
-https://the-idea.fandom.com/wiki/Softimage_3D#Games
+Since we theorize this came with Softimage software, why not take a look at [this list](https://the-idea.fandom.com/wiki/Softimage_3D#Games) of games that used it? Try and see if you can find it in your favorite games too!

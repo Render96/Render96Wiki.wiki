@@ -1,14 +1,14 @@
-#### Although these games aren't our priority we feel like it's important to document what we find so the information can be used to make more discoveries. We encourage anyone to use this information for their own projects or wiki's.
+#### Although these games aren't our main priority, we feel it's important to document what we find regardless so that the information can be used to make more discoveries later down the road. We encourage anyone to use this information for their own projects or wiki's.
 
->These findings are unrelated to the Gigaleaks and began on a mere google search of "Texture CD 1994" translated to Japanese and a lot of luck
+>These findings are unrelated to the gigaleaks and began on a mere Google search of "Texture CD 1994" translated to Japanese and a lot of luck.
 
-##### **These pages are undergoing construction still, expect messy grammar or missing details.**
+>The pages listed below are undergoing construction still, expect messy grammar or missing details.
 
 
 ***
 
 
-**Frequently Used Textures Without a Home**
+**Frequently used textures without a home**
 
 * [[cobble_stone (The Texture of your Childhood)]]
 

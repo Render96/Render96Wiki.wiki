@@ -12,6 +12,8 @@
 
 * [[cobble_stone (The Texture of your Childhood)]]
 
+(_Mario Kart 64, Mortal Kombat 3, Donkey Kong Country series, Banjo-Kazooie and more_)
+
 ---
 
 **Nintendo 64**
@@ -33,7 +35,7 @@
 **Dreamcast**
 
 * [[Crazy Taxi]]
-* [Sonic Adventure](https://github.com/PrincessMtH/sonic-adventure-textures/wiki)  **(sonic-adventure-textures wiki by PrincessMtH)**
+* [Sonic Adventure](https://github.com/PrincessMtH/sonic-adventure-textures/wiki)  (*sonic-adventure-textures wiki by PrincessMtH*)
 * [[Sonic Adventure 2]]
 
 ---
@@ -74,9 +76,9 @@
 
 ---
 
-**Miscellaneous Other Findings**
+**Miscellaneous other findings**
 
-* Box Art Textures
-* Instruction Manual Textures
+* Box art textures
+* Instruction manual textures
 
 

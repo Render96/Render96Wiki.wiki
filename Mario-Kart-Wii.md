@@ -32,7 +32,7 @@
 </tbody>
 </table>
 
-> Much of the Bowser's Castle skybox is the result of taking SE003 and swapping both halves of the image. Further edits were made afterwards, giving the clouds a clean appearance and to allow the texture to loop seamlessly.
+> Much of the Bowser's Castle skybox is the result of taking Sozaijiten's SE003 and swapping both halves of the image. Further edits were made afterwards, giving the clouds a clean appearance and to allow the texture to loop seamlessly.
 
 > <img src="https://i.imgur.com/TzspaHX.png" height="180">
 ---
@@ -58,9 +58,9 @@
 </tbody>
 </table>
 
-> The Funky Stadium battle course in Mario Kart Wii features a skybox that can't be seen during regular gameplay, but can be seen through the use of hacking tools. The skybox in question depicts a blue sky with a few clouds, a considerable portion of which was found to actually originate from Sosaijiten's SE048.
+> The Funky Stadium battle course in Mario Kart Wii features a skybox that can't be seen during regular gameplay, but can be seen through the use of hacking tools. The skybox in question depicts a blue sky with a few clouds, a considerable portion of which was found to originate from Sozaijiten's SE048.
 
-> <img src="https://i.imgur.com/5sUDCXb.png" width="256" height="256">
+> <img src="https://i.imgur.com/5sUDCXb.png" height="220">
 
 # See also
 * [Material Dictionary Volume 5: Sky & Clouds](https://github.com/Render96/Render96Wiki/wiki/Material-Dictionary-Volume-5%3A-Sky-%26amp%3B-Clouds)

@@ -32,7 +32,7 @@
 </tbody>
 </table>
 
-> Much of the Bowser's Castle skybox is the result of taking SE003 and swapping both halves of the image for each other. Further edits were made afterwards to give the clouds a clean appearance and to allow the texture to loop seamlessly.
+> Much of the Bowser's Castle skybox is the result of taking SE003 and swapping both halves of the image. Further edits were made afterwards, giving the clouds a clean appearance and to allow the texture to loop seamlessly.
 
 > <img src="https://i.imgur.com/TzspaHX.png" height="180">
 ---

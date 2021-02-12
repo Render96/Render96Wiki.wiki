@@ -175,13 +175,13 @@ Wait, this isn't a game? cobble_stone has gone beyond the medium of video games,
 
 # So now that you're just as big a fan of cobble_stone as we are, what exactly _is_ cobble_stone?
 
-We believe it's a stock texture that came bundled with Softimage programs on Silicon Graphics machines (PowerAnimator). It was first discovered on [this page](https://knowledge.autodesk.com/ja/support/alias-products/learn-explore/caas/CloudHelp/cloudhelp/2014/JPN/Alias/files/GUID-83AED18E-3B82-40E5-AB58-FF33DDF85A67-htm.html) of the Autodesk website. Despite how popular this texture is in video games (and apparently board games too), we can't seem to find it anywhere online! **_Trust us, we've tried_** and yet we still don't know the source to this image... **_or so we thought._**
+We believe it's a stock texture that came bundled with Softimage programs on Silicon Graphics machines (PowerAnimator). It was first discovered on [this page](https://knowledge.autodesk.com/ja/support/alias-products/learn-explore/caas/CloudHelp/cloudhelp/2014/JPN/Alias/files/GUID-83AED18E-3B82-40E5-AB58-FF33DDF85A67-htm.html) of the Autodesk website. Despite how popular this texture is in video games (and apparently board games too), we can't seem to find it anywhere online! _**Trust us, we've tried**_ and yet we still don't know the source to this image... **_or so we thought._**
 
 > <img src="https://i.imgur.com/jlc69DX.png" height="400" width="528">
 
 ## UPDATE: The search for cobble_stone concludes.
 
-On February 11, 2021 it was brought to the attention of the Render96 team that Fluvian of 64History had found the origin of cobble_stone. It originated as a texture included in the **Autodesk Alias/3** software from 1993, found inside a folder titled "construction_materials." Alias/3 was a high-end software suite designed for producing 3D graphics on Silicon Graphics workstations. This would explain cobble_stone's appearances in games known to use such hardware, from Super Mario 64's non-playable "B-roll build" at Shoshinkai 1995 to the many titles developed by Rareware throughout the 1990s following Donkey Kong Country.
+_**On February 11, 2021 it was brought to the attention of the Render96 team that Fluvian of 64History had found the origin of cobble_stone.**_ It originated as a texture included in the **Autodesk Alias/3** software from 1993, found inside a folder titled "construction_materials." Alias/3 was a high-end software suite designed for producing 3D graphics on Silicon Graphics workstations. This would explain cobble_stone's appearances in games known to use such hardware, from Super Mario 64's non-playable "B-roll build" at Shoshinkai 1995 to the many titles developed by Rareware throughout the 1990s following Donkey Kong Country.
 
 > <img src="https://i.imgur.com/IytUKTl.png" height="400">
 

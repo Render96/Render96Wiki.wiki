@@ -187,4 +187,4 @@ Alias/3 was a high-end software suite developed by Alias Research, later rebrand
 
 > <img src="https://i.imgur.com/IytUKTl.png" height="400">
 
-The Alias/3 software also included textures identified in other media, from Super Mario 64 promotional renders to Windows 95's iconic 3D Maze screensaver and potentially many more to come. _**The search for cobble_stone may have finally concluded, but in its place, many new searches have only just begun.**_
+The Alias/3 software also included textures besides cobble_stone to be identified in other media, from Super Mario 64 promotional renders to Windows 95's iconic 3D Maze screensaver and potentially many more to come. _**The search for cobble_stone may have finally concluded, but in its place, many new searches have only just begun.**_

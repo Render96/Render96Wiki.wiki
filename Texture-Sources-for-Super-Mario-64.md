@@ -10,13 +10,15 @@ If you wish to find new discoveries yourself, the CD's listed here may still hav
 
 Company | Library | Abandonware?
 --- | --- | ---
+A&P CO-ORDINATOR | [[Bakku no Oni WABI (バックの鬼 侘)]] | [Yes](https://archive.org/details/bakku-no-oni-wabi.-7z)
+A&P CO-ORDINATOR | [[Bakku no Oni SABI (バックの鬼寂)]] | [Yes](https://archive.org/details/bakku-no-oni-sabi.-7z)
+Alias Research | [[Alias/3]] | Yes
 Datacraft | [[Material Dictionary Volume 1: Textures & Stones]] | No
 Datacraft | [[Material Dictionary Volume 2: Paper, Cloth & Wood]] | No
 Datacraft | [[Material Dictionary Volume 3: Metal & Rust]] | No
 Datacraft | [[Material Dictionary Volume 4: Flame, Spark & Water]] | No
 Datacraft | [[Material Dictionary Volume 5: Sky & Clouds]] | No
-A&P CO-ORDINATOR | [[Bakku no Oni WABI (バックの鬼 侘)]] | [Yes](https://archive.org/details/bakku-no-oni-wabi.-7z)
-A&P CO-ORDINATOR | [[Bakku no Oni SABI (バックの鬼寂)]] | [Yes](https://archive.org/details/bakku-no-oni-sabi.-7z)
+Nintendo | [[Nintendo Asset Libraries]] | N/A
 
 <img src="https://i.imgur.com/dvntX30.png" width="700">
 

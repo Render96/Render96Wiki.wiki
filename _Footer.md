@@ -65,6 +65,10 @@
 >* Maintains High Quality SM64 Render Collection
 >* Bought texture CD
 
-<img src="https://discord.com/assets/dd4dbc0016779df1378e7812eabaa04d.png" width="32" height="32">   **@B_squo** <img src="https://i.imgur.com/LjOzO5B.png" width="16" height="16"> 
+<img src="https://discord.com/assets/dd4dbc0016779df1378e7812eabaa04d.png" width="32" height="32">   **B_squo** <img src="https://i.imgur.com/LjOzO5B.png" width="16" height="16"> 
 
 >* Found texture matches (Mario Kart Wii) 
+
+<img src="https://i.imgur.com/EQUVset.png" width="32" height="32">   **Fluvian** from [64History](https://www.64history.net/) <img src="https://i.imgur.com/Uf6RhSs.png" width="16" height="16"> 
+
+>* Found texture sources (cobble_stone)

@@ -10,7 +10,7 @@
 
 **Frequently used textures without a home**
 
-* [[cobble_stone (The Texture of your Childhood)]]
+* [[cobble_stone (The Texture of your Childhood)]] **(Found)**
 
 (_Mario Kart 64, Mortal Kombat 3, Donkey Kong Country series, Banjo-Kazooie and more_)
 

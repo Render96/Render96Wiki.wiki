@@ -20,7 +20,7 @@ Being that this wiki is Mario-focused, let's start with some Mario games. This p
 
 # Super Mario 64 (Beta)
 
-Okay, so this didn't actually make it into the final game; it's only present in builds from Super Mario 64's unveiling at Shoshinkai 1995. The level it appears in wasn't even playable at Shoshinkai, but can be seen in B-roll footage used for coverage of the event. Regardless of its accessibility though, it being a cobble_stone sighting is enough to make it worth noting.
+Okay, so this didn't actually make it into the final game; it's only present in builds from Super Mario 64's unveiling at Shoshinkai 1995. The level it appears in wasn't even playable at Shoshinkai, but can be seen in [B-roll footage used for coverage of the event.](https://www.youtube.com/watch?v=9QardSeTOUo&ab_channel=64History) Regardless of its accessibility though, it being a cobble_stone sighting is enough to make it worth noting.
 
 Now with both Mario games out of the way, it's time to go deeper.
 
@@ -175,10 +175,14 @@ Wait, this isn't a game? cobble_stone has gone beyond the medium of video games,
 
 # So now that you're just as big a fan of cobble_stone as we are, what exactly _is_ cobble_stone?
 
-We believe it's a stock texture that came bundled with Softimage programs on Silicon Graphics machines (PowerAnimator). It was first discovered on [this page](https://knowledge.autodesk.com/ja/support/alias-products/learn-explore/caas/CloudHelp/cloudhelp/2014/JPN/Alias/files/GUID-83AED18E-3B82-40E5-AB58-FF33DDF85A67-htm.html) of the Autodesk website.
+We believe it's a stock texture that came bundled with Softimage programs on Silicon Graphics machines (PowerAnimator). It was first discovered on [this page](https://knowledge.autodesk.com/ja/support/alias-products/learn-explore/caas/CloudHelp/cloudhelp/2014/JPN/Alias/files/GUID-83AED18E-3B82-40E5-AB58-FF33DDF85A67-htm.html) of the Autodesk website. Despite how popular this texture is in video games (and apparently board games too), we can't seem to find it anywhere online! **_Trust us, we've tried_** and yet we still don't know the source to this image... **_or so we thought._**
 
 > <img src="https://i.imgur.com/jlc69DX.png" height="400" width="528">
 
-Despite how popular this texture is in video games (and apparently board games too), we can't seem to find it anywhere online! **_Trust us, we've tried_** and yet we still don't know the source to this image. If you're capable of hunting down the origins of it and providing the image in its original quality, please let us know because we need it!
+## UPDATE: The search for cobble_stone concludes.
 
-Since we theorize this came with Softimage software, why not take a look at [this list](https://the-idea.fandom.com/wiki/Softimage_3D#Games) of games that used it? Try and see if you can find it in your favorite games too!
+On February 11, 2021 it was brought to the attention of the Render96 team that Fluvian of 64History had found the origin of cobble_stone. It originated as a texture included in the **Autodesk Alias/3** software from 1993, found inside a folder titled "construction_materials." Alias/3 was a high-end software suite designed for producing 3D graphics on Silicon Graphics workstations. This would explain cobble_stone's appearances in games known to use such hardware, from Super Mario 64's non-playable "B-roll build" at Shoshinkai 1995 to the many titles developed by Rareware throughout the 1990s following Donkey Kong Country.
+
+> <img src="https://i.imgur.com/IytUKTl.png" height="400">
+
+The Alias/3 software also included textures identified in other media, from Super Mario 64 promotional renders to Windows 95's iconic 3D Maze screensaver and potentially many more to come. _**The search for cobble_stone may have finally concluded, but in its place, many new searches have only just begun.**_

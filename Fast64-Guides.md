@@ -18,3 +18,5 @@
 ---
 [[How to export models with multiple actors by DorfDork]]
 ---
+[Animation Addresses/IDs Table by DorfDork](https://docs.google.com/spreadsheets/d/1onsBjE_O6xx3zhYYC58s9EiiA9sn74vg5qnEx7SKezM/edit?usp=sharing)
+---

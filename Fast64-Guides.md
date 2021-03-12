@@ -8,6 +8,8 @@
 ---
 [How to import fully custom levels by Mario9501](https://www.youtube.com/watch?v=UhDxnjgrsjE)
 ---
+[How to import fully custom levels Version 2 by Mario9501](https://www.youtube.com/watch?v=NVc_MI-C6RA)
+---
 [[How to add custom soundbanks by fznmeatpopsicle]]
 ---
 [How to debug your sm64pc code with Visual Studio by PeachyPeach](https://sm64pc.info/forum/viewtopic.php?f=7&t=109&i=1)

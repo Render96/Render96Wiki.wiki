@@ -10,3 +10,8 @@
 * [Bakku no Oni SABI OTHER](Bakku_no_Oni_SABI_OTHER)
 * [Bakku no Oni SABI WALL](Bakku_no_Oni_SABI_WALL)
 * [Bakku no Oni SABI WOOD](Bakku_no_Oni_SABI_WOOD)
+-----
+* [Bakku no Oni SABI 2 IRON](Bakku_no_Oni_SABI_2_IRON)
+* [Bakku no Oni SABI 2 OTHER](Bakku_no_Oni_SABI_2_OTHER)
+* [Bakku no Oni SABI 2 RUST](Bakku_no_Oni_SABI_2_RUST)
+* [Bakku no Oni SABI 2 WATER](Bakku_no_Oni_SABI_2_WATER)

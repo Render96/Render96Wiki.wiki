@@ -1,0 +1,1 @@
+[[Bakku_no_Oni_BLUE]]

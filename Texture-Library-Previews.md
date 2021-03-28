@@ -1,1 +1,1 @@
-[[Bakku_no_Oni_BLUE]]
+[[Bakku_no_Oni_BLUE_COOLBLUE]]

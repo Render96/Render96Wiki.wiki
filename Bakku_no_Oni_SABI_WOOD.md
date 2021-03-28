@@ -15,5 +15,5 @@ WOOD-11.jpg | WOOD-12.jpg
 ![](../blob/main/libraries/Bakku_no_Oni_SABI/WOOD/11.jpg?raw=true) | ![](../blob/main/libraries/Bakku_no_Oni_SABI/WOOD/12.jpg?raw=true)
 WOOD-13.jpg | WOOD-14.jpg
 ![](../blob/main/libraries/Bakku_no_Oni_SABI/WOOD/13.jpg?raw=true) | ![](../blob/main/libraries/Bakku_no_Oni_SABI/WOOD/14.jpg?raw=true)
-WOOD-15.jpg | WOOD-16.jpg
-![](../blob/main/libraries/Bakku_no_Oni_SABI/WOOD/15.jpg?raw=true) | ![](../blob/main/libraries/Bakku_no_Oni_SABI/WOOD/16.jpg?raw=true)
+WOOD-15.jpg
+![](../blob/main/libraries/Bakku_no_Oni_SABI/WOOD/15.jpg?raw=true)

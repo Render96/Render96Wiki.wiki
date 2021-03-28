@@ -1,3 +1,5 @@
+https://archive.org/details/bakku-no-oni-koh
+
 1.jpg | 2.jpg
 :-------------------------:|:-------------------------:
 ![](../blob/main/libraries/Bakku_no_Oni_KOH/WALL/01.jpg?raw=true) | ![](../blob/main/libraries/Bakku_no_Oni_KOH/WALL/02.jpg?raw=true)

@@ -81,8 +81,17 @@ https://www.sozaijiten.com/cdrom/sozaijiten.asp?vol=22
 <img src="http://i.sozaijiten.com/preview/990/99022003_PW.jpg" width="400" height="300"> <img src="http://i.sozaijiten.com/preview/990/99022013_PW.jpg" width="400" height="300"> <img src="http://i.sozaijiten.com/preview/990/99022056_PW.jpg" width="400" height="300"> <img src="http://i.sozaijiten.com/preview/990/99022073_PW.jpg" width="400" height="300"> <img src="http://i.sozaijiten.com/preview/990/99022097_PW.jpg" width="400" height="300"> <img src="http://i.sozaijiten.com/preview/990/99022154_PW.jpg" width="400" height="300">
 
 
+# Material Dictionary Volume 68: Japanese Seasonal Events
 
-# Material Dictionary Volume 73: Cooking Japanese, Western & Chinese
+![](https://i.imgur.com/cH3pQ9Q.jpg)
+
+http://www.sozaijiten.com/cdrom/sozaijiten.asp?vol=68
+
+<img src="http://i.sozaijiten.com/preview/990/99068010_PW.jpg" width="200" height="300">
+
+
+
+# Material Dictionary Volume 73: Japanese, Western & Chinese
 
 ![](https://i.imgur.com/h1lec8Y.jpg)
 
@@ -96,8 +105,6 @@ https://www.sozaijiten.com/cdrom/sozaijiten.asp?vol=22
 
 ## Food Items
 >Milk Carton
-
->Japanese Dango Stick
 
 >Burger
 

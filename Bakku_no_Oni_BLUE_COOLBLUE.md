@@ -2,15 +2,15 @@ https://archive.org/details/bakku-no-oni-blue
 
 COOLBLUE-01.jpg | COOLBLUE-02.jpg
 :-------------------------:|:-------------------------:
-![](../blob/main/libraries/Bakku_no_Oni_BLUE/COOLBLUE/1.jpg?raw=true) | ![](../blob/main/libraries/Bakku_no_Oni_BLUE/COOLBLUE/2.jpg?raw=true)
+![](../blob/main/libraries/Bakku_no_Oni_BLUE/COOLBLUE/01.jpg?raw=true) | ![](../blob/main/libraries/Bakku_no_Oni_BLUE/COOLBLUE/02.jpg?raw=true)
 COOLBLUE-03.jpg | COOLBLUE-04.jpg
-![](../blob/main/libraries/Bakku_no_Oni_BLUE/COOLBLUE/3.jpg?raw=true) | ![](../blob/main/libraries/Bakku_no_Oni_BLUE/COOLBLUE/4.jpg?raw=true)
+![](../blob/main/libraries/Bakku_no_Oni_BLUE/COOLBLUE/03.jpg?raw=true) | ![](../blob/main/libraries/Bakku_no_Oni_BLUE/COOLBLUE/04.jpg?raw=true)
 COOLBLUE-05.jpg | COOLBLUE-06.jpg
-![](../blob/main/libraries/Bakku_no_Oni_BLUE/COOLBLUE/5.jpg?raw=true) | ![](../blob/main/libraries/Bakku_no_Oni_BLUE/COOLBLUE/6.jpg?raw=true)
+![](../blob/main/libraries/Bakku_no_Oni_BLUE/COOLBLUE/05.jpg?raw=true) | ![](../blob/main/libraries/Bakku_no_Oni_BLUE/COOLBLUE/06.jpg?raw=true)
 COOLBLUE-07.jpg | COOLBLUE-08.jpg
-![](../blob/main/libraries/Bakku_no_Oni_BLUE/COOLBLUE/7.jpg?raw=true) | ![](../blob/main/libraries/Bakku_no_Oni_BLUE/COOLBLUE/8.jpg?raw=true)
+![](../blob/main/libraries/Bakku_no_Oni_BLUE/COOLBLUE/07.jpg?raw=true) | ![](../blob/main/libraries/Bakku_no_Oni_BLUE/COOLBLUE/08.jpg?raw=true)
 COOLBLUE-09.jpg | COOLBLUE-10.jpg
-![](../blob/main/libraries/Bakku_no_Oni_BLUE/COOLBLUE/9.jpg?raw=true) | ![](../blob/main/libraries/Bakku_no_Oni_BLUE/COOLBLUE/10.jpg?raw=true)
+![](../blob/main/libraries/Bakku_no_Oni_BLUE/COOLBLUE/09.jpg?raw=true) | ![](../blob/main/libraries/Bakku_no_Oni_BLUE/COOLBLUE/10.jpg?raw=true)
 COOLBLUE-11.jpg | COOLBLUE-12.jpg
 ![](../blob/main/libraries/Bakku_no_Oni_BLUE/COOLBLUE/11.jpg?raw=true) | ![](../blob/main/libraries/Bakku_no_Oni_BLUE/COOLBLUE/12.jpg?raw=true)
 COOLBLUE-13.jpg | COOLBLUE-14.jpg

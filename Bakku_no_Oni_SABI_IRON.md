@@ -1,3 +1,5 @@
+https://archive.org/details/bakku-no-oni-sabi.-7z
+
 1.jpg | 2.jpg
 :-------------------------:|:-------------------------:
 ![](../blob/main/libraries/Bakku_no_Oni_SABI/IRON/01.jpg?raw=true) | ![](../blob/main/libraries/Bakku_no_Oni_SABI/IRON/02.jpg?raw=true)

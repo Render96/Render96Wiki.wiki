@@ -1,3 +1,5 @@
+https://archive.org/details/bakku-no-oni-blue
+
 1.jpg | 2.jpg
 :-------------------------:|:-------------------------:
 ![](../blob/main/libraries/Bakku_no_Oni_BLUE/WARMBLUE/01.jpg?raw=true) | ![](../blob/main/libraries/Bakku_no_Oni_BLUE/WARMBLUE/02.jpg?raw=true)

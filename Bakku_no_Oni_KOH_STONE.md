@@ -15,7 +15,7 @@ STONE-11.jpg | STONE-12.jpg
 ![](../blob/main/libraries/Bakku_no_Oni_KOH/STONE/11.jpg?raw=true) | ![](../blob/main/libraries/Bakku_no_Oni_KOH/STONE/12.jpg?raw=true)
 STONE-13.jpg | STONE-14.jpg
 ![](../blob/main/libraries/Bakku_no_Oni_KOH/STONE/13.jpg?raw=true) | ![](../blob/main/libraries/Bakku_no_Oni_KOH/STONE/14.jpg?raw=true)
-STONE-15.jpg | STONE-16.jpg
-![](../blob/main/libraries/Bakku_no_Oni_KOH/STONE/15.jpg?raw=true) | ![](../blob/main/libraries/Bakku_no_Oni_KOH/STONE/16.jpg?raw=true)
+STONE-15.jpg
+![](../blob/main/libraries/Bakku_no_Oni_KOH/STONE/15.jpg?raw=true)
 
 

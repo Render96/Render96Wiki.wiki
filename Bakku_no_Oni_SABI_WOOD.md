@@ -15,7 +15,7 @@ https://archive.org/details/bakku-no-oni-sabi.-7z
 ![](../blob/main/libraries/Bakku_no_Oni_SABI/WOOD/11.jpg?raw=true) | ![](../blob/main/libraries/Bakku_no_Oni_SABI/WOOD/12.jpg?raw=true)
 13.jpg | 14.jpg
 ![](../blob/main/libraries/Bakku_no_Oni_SABI/WOOD/13.jpg?raw=true) | ![](../blob/main/libraries/Bakku_no_Oni_SABI/WOOD/14.jpg?raw=true)
-15.jpg | 16.jpg
-![](../blob/main/libraries/Bakku_no_Oni_SABI/WOOD/15.jpg?raw=true) | ![](../blob/main/libraries/Bakku_no_Oni_SABI/WOOD/16.jpg?raw=true)
+15.jpg
+![](../blob/main/libraries/Bakku_no_Oni_SABI/WOOD/15.jpg?raw=true)
 
 

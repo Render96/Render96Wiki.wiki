@@ -25,5 +25,5 @@ SOIL-21.jpg | SOIL-22.jpg
 ![](../blob/main/libraries/Bakku_no_Oni_SABI_3/SOIL/21.jpg?raw=true) | ![](../blob/main/libraries/Bakku_no_Oni_SABI_3/SOIL/22.jpg?raw=true)
 SOIL-23.jpg | SOIL-24.jpg
 ![](../blob/main/libraries/Bakku_no_Oni_SABI_3/SOIL/23.jpg?raw=true) | ![](../blob/main/libraries/Bakku_no_Oni_SABI_3/SOIL/24.jpg?raw=true)
-SOIL-25.jpg | SOIL-26.jpg
-![](../blob/main/libraries/Bakku_no_Oni_SABI_3/SOIL/25.jpg?raw=true) | ![](../blob/main/libraries/Bakku_no_Oni_SABI_3/SOIL/26.jpg?raw=true)
+SOIL-25.jpg
+![](../blob/main/libraries/Bakku_no_Oni_SABI_3/SOIL/25.jpg?raw=true)

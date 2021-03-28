@@ -1,3 +1,12 @@
 * [Bakku no Oni BLUE COOLBLUE](Bakku_no_Oni_BLUE_COOLBLUE)
 * [Bakku no Oni BLUE WARMBLUE](Bakku_no_Oni_BLUE_WARMBLUE)
+-----
 * [Bakku no Oni KOH FLAME](Bakku_no_Oni_KOH_FLAME)
+* [Bakku no Oni KOH OTHER](Bakku_no_Oni_KOH_OTHER)
+* [Bakku no Oni KOH STONE](Bakku_no_Oni_KOH_STONE)
+* [Bakku no Oni KOH WALL](Bakku_no_Oni_KOH_WALL)
+-----
+* [Bakku no Oni SABI IRON](Bakku_no_Oni_SABI_IRON)
+* [Bakku no Oni SABI OTHER](Bakku_no_Oni_SABI_OTHER)
+* [Bakku no Oni SABI WALL](Bakku_no_Oni_SABI_WALL)
+* [Bakku no Oni SABI WOOD](Bakku_no_Oni_SABI_WOOD)

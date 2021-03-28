@@ -1,0 +1,1 @@
+https://archive.org/details/bakku-no-oni-sabi.-7z

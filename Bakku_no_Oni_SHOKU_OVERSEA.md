@@ -39,5 +39,5 @@ OVERSEA-35.jpg | OVERSEA-36.jpg
 ![](../blob/main/libraries/Bakku_no_Oni_SHOKU/OVERSEA/35.jpg?raw=true) | ![](../blob/main/libraries/Bakku_no_Oni_SHOKU/OVERSEA/36.jpg?raw=true)
 OVERSEA-37.jpg | OVERSEA-38.jpg
 ![](../blob/main/libraries/Bakku_no_Oni_SHOKU/OVERSEA/37.jpg?raw=true) | ![](../blob/main/libraries/Bakku_no_Oni_SHOKU/OVERSEA/38.jpg?raw=true)
-OVERSEA-39.jpg | OVERSEA-40.jpg
-![](../blob/main/libraries/Bakku_no_Oni_SHOKU/OVERSEA/39.jpg?raw=true) | ![](../blob/main/libraries/Bakku_no_Oni_SHOKU/OVERSEA/40.jpg?raw=true)
+OVERSEA-39.jpg
+![](../blob/main/libraries/Bakku_no_Oni_SHOKU/OVERSEA/39.jpg?raw=true)

@@ -1,23 +1,21 @@
 https://archive.org/details/bakku-no-oni-koh
 
-1.jpg | 2.jpg
+OTHER-01.jpg | OTHER-02.jpg
 :-------------------------:|:-------------------------:
 ![](../blob/main/libraries/Bakku_no_Oni_KOH/OTHER/01.jpg?raw=true) | ![](../blob/main/libraries/Bakku_no_Oni_KOH/OTHER/02.jpg?raw=true)
-3.jpg | 4.jpg
+OTHER-03.jpg | OTHER-04.jpg
 ![](../blob/main/libraries/Bakku_no_Oni_KOH/OTHER/03.jpg?raw=true) | ![](../blob/main/libraries/Bakku_no_Oni_KOH/OTHER/04.jpg?raw=true)
-5.jpg | 6.jpg
+OTHER-05.jpg | OTHER-06.jpg
 ![](../blob/main/libraries/Bakku_no_Oni_KOH/OTHER/05.jpg?raw=true) | ![](../blob/main/libraries/Bakku_no_Oni_KOH/OTHER/06.jpg?raw=true)
-7.jpg | 8.jpg
+OTHER-07.jpg | OTHER-08.jpg
 ![](../blob/main/libraries/Bakku_no_Oni_KOH/OTHER/07.jpg?raw=true) | ![](../blob/main/libraries/Bakku_no_Oni_KOH/OTHER/08.jpg?raw=true)
-9.jpg | 10.jpg
+OTHER-09.jpg | OTHER-10.jpg
 ![](../blob/main/libraries/Bakku_no_Oni_KOH/OTHER/09.jpg?raw=true) | ![](../blob/main/libraries/Bakku_no_Oni_KOH/OTHER/10.jpg?raw=true)
-11.jpg | 12.jpg
+OTHER-11.jpg | OTHER-12.jpg
 ![](../blob/main/libraries/Bakku_no_Oni_KOH/OTHER/11.jpg?raw=true) | ![](../blob/main/libraries/Bakku_no_Oni_KOH/OTHER/12.jpg?raw=true)
-13.jpg | 14.jpg
+OTHER-13.jpg | OTHER-14.jpg
 ![](../blob/main/libraries/Bakku_no_Oni_KOH/OTHER/13.jpg?raw=true) | ![](../blob/main/libraries/Bakku_no_Oni_KOH/OTHER/14.jpg?raw=true)
-15.jpg | 16.jpg
+OTHER-15.jpg | OTHER-16.jpg
 ![](../blob/main/libraries/Bakku_no_Oni_KOH/OTHER/15.jpg?raw=true) | ![](../blob/main/libraries/Bakku_no_Oni_KOH/OTHER/16.jpg?raw=true)
-17.jpg | 18.jpg
+OTHER-17.jpg | OTHER-18.jpg
 ![](../blob/main/libraries/Bakku_no_Oni_KOH/OTHER/17.jpg?raw=true) | ![](../blob/main/libraries/Bakku_no_Oni_KOH/OTHER/18.jpg?raw=true)
-
-

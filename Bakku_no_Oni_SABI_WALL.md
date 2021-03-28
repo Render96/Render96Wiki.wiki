@@ -21,7 +21,7 @@ https://archive.org/details/bakku-no-oni-sabi.-7z
 ![](../blob/main/libraries/Bakku_no_Oni_SABI/WALL/17.jpg?raw=true) | ![](../blob/main/libraries/Bakku_no_Oni_SABI/WALL/18.jpg?raw=true)
 19.jpg | 20.jpg
 ![](../blob/main/libraries/Bakku_no_Oni_SABI/WALL/19.jpg?raw=true) | ![](../blob/main/libraries/Bakku_no_Oni_SABI/WALL/20.jpg?raw=true)
-21.jpg | 22.jpg
-![](../blob/main/libraries/Bakku_no_Oni_SABI/WALL/21.jpg?raw=true) | ![](../blob/main/libraries/Bakku_no_Oni_SABI/WALL/22.jpg?raw=true)
+21.jpg
+![](../blob/main/libraries/Bakku_no_Oni_SABI/WALL/21.jpg?raw=true)
 
 

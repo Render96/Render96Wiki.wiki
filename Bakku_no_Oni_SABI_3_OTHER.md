@@ -25,5 +25,5 @@ OTHER-21.jpg | OTHER-22.jpg
 ![](../blob/main/libraries/Bakku_no_Oni_SABI_3/OTHER/21.jpg?raw=true) | ![](../blob/main/libraries/Bakku_no_Oni_SABI_3/OTHER/22.jpg?raw=true)
 OTHER-23.jpg | OTHER-24.jpg
 ![](../blob/main/libraries/Bakku_no_Oni_SABI_3/OTHER/23.jpg?raw=true) | ![](../blob/main/libraries/Bakku_no_Oni_SABI_3/OTHER/24.jpg?raw=true)
-OTHER-25.jpg | OTHER-26.jpg
-![](../blob/main/libraries/Bakku_no_Oni_SABI_3/OTHER/25.jpg?raw=true) | ![](../blob/main/libraries/Bakku_no_Oni_SABI_3/OTHER/26.jpg?raw=true)
+OTHER-25.jpg
+![](../blob/main/libraries/Bakku_no_Oni_SABI_3/OTHER/25.jpg?raw=true)

@@ -1,4 +1,4 @@
-https://archive.org/details/bakku-no-oni-shoku
+[![](../blob/main/libraries/DOWNLOAD.png?raw=true)](https://archive.org/details/bakku-no-oni-shoku "clickit")
 
 JAPANESE-01.jpg | JAPANESE-02.jpg
 :-------------------------:|:-------------------------:

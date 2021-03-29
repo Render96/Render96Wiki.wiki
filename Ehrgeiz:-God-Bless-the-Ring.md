@@ -1,6 +1,6 @@
 ![](https://i.imgur.com/W5nbeBf.jpg)
 
-Uses some of the same image libraries as Sonic Adventure
+Uses some of the same image libraries as Sonic Adventure.
 
 # Cinema Supply Vol.5
 

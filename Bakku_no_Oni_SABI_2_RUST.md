@@ -1,4 +1,4 @@
-https://archive.org/details/bakku-no-oni-sabi-2
+[![](../blob/main/libraries/DOWNLOAD.png?raw=true)](https://archive.org/details/bakku-no-oni-sabi-2 "clickit")
 
 RUST-01.jpg | RUST-02.jpg
 :-------------------------:|:-------------------------:

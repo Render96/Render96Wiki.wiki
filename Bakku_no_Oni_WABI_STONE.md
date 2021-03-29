@@ -1,4 +1,4 @@
-https://archive.org/details/bakku-no-oni-wabi.-7z
+[![](../blob/main/libraries/DOWNLOAD.png?raw=true)](https://archive.org/details/bakku-no-oni-wabi.-7z "clickit")
 
 STONE-01.jpg | STONE-02.jpg
 :-------------------------:|:-------------------------:

@@ -1,4 +1,4 @@
-https://archive.org/details/bakku-no-oni-koh
+[![](../blob/main/libraries/DOWNLOAD.png?raw=true)](https://archive.org/details/bakku-no-oni-koh "clickit")
 
 OTHER-01.jpg | OTHER-02.jpg
 :-------------------------:|:-------------------------:

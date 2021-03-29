@@ -1,4 +1,4 @@
-https://archive.org/details/bakku-no-oni-koh
+[![](../blob/main/libraries/DOWNLOAD.png?raw=true)](https://archive.org/details/bakku-no-oni-koh "clickit")
 
 STONE-01.jpg | STONE-02.jpg
 :-------------------------:|:-------------------------:

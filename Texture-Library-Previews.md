@@ -22,3 +22,8 @@
 -----
 * [Bakku no Oni SHOKU JAPANESE](Bakku_no_Oni_SHOKU_JAPANESE)
 * [Bakku no Oni SHOKU OVERSEA](Bakku_no_Oni_SHOKU_OVERSEA)
+-----
+* [Bakku no Oni WABI LEATHER](Bakku_no_Oni_WABI_LEATHER)
+* [Bakku no Oni WABI OTHER](Bakku_no_Oni_WABI_OTHER)
+* [Bakku no Oni WABI PLASTER](Bakku_no_Oni_WABI_PLASTER)
+* [Bakku no Oni WABI STONE](Bakku_no_Oni_WABI_STONE)

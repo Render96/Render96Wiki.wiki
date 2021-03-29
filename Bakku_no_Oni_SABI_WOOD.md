@@ -1,4 +1,4 @@
-https://archive.org/details/bakku-no-oni-sabi.-7z
+[![](../blob/main/libraries/DOWNLOAD.png?raw=true)](https://archive.org/details/bakku-no-oni-sabi.-7z "clickit")
 
 WOOD-01.jpg | WOOD-02.jpg
 :-------------------------:|:-------------------------:

@@ -1,4 +1,4 @@
-https://archive.org/details/bakku-no-oni-sabi-2
+[![](../blob/main/libraries/DOWNLOAD.png?raw=true)](https://archive.org/details/bakku-no-oni-sabi-2 "clickit")
 
 WATER-01.jpg | WATER-02.jpg
 :-------------------------:|:-------------------------:

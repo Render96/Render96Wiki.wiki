@@ -1,4 +1,4 @@
-https://archive.org/details/bakku-no-oni-blue
+[![](../blob/main/libraries/DOWNLOAD.png?raw=true)](https://archive.org/details/bakku-no-oni-blue "clickit")
 
 WARMBLUE-01.jpg | WARMBLUE-02.jpg
 :-------------------------:|:-------------------------:

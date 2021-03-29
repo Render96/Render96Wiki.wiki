@@ -1,3 +1,4 @@
+![](../blob/main/libraries/DOWNLOAD.png?raw=true)
 https://archive.org/details/bakku-no-oni-blue
 
 COOLBLUE-01.jpg | COOLBLUE-02.jpg

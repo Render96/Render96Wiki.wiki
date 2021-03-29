@@ -1,4 +1,4 @@
-https://archive.org/details/bakku-no-oni-wabi.-7z
+[![](../blob/main/libraries/DOWNLOAD.png?raw=true)](https://archive.org/details/bakku-no-oni-wabi.-7z "clickit")
 
 PLASTER-01.jpg | PLASTER-02.jpg
 :-------------------------:|:-------------------------:

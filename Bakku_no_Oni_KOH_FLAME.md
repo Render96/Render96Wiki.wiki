@@ -1,4 +1,4 @@
-https://archive.org/details/bakku-no-oni-koh
+[![](../blob/main/libraries/DOWNLOAD.png?raw=true)](https://archive.org/details/bakku-no-oni-koh "clickit")
 
 FLAME-01.jpg | FLAME-02.jpg
 :-------------------------:|:-------------------------:

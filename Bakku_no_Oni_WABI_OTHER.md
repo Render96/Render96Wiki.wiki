@@ -33,5 +33,5 @@ OTHER-29.jpg | OTHER-30.jpg
 ![](../blob/main/libraries/Bakku_no_Oni_WABI/OTHER/29.jpg?raw=true) | ![](../blob/main/libraries/Bakku_no_Oni_WABI/OTHER/30.jpg?raw=true)
 OTHER-31.jpg | OTHER-32.jpg
 ![](../blob/main/libraries/Bakku_no_Oni_WABI/OTHER/31.jpg?raw=true) | ![](../blob/main/libraries/Bakku_no_Oni_WABI/OTHER/32.jpg?raw=true)
-OTHER-33.jpg | OTHER-34.jpg
-![](../blob/main/libraries/Bakku_no_Oni_WABI/OTHER/33.jpg?raw=true) | ![](../blob/main/libraries/Bakku_no_Oni_WABI/OTHER/34.jpg?raw=true)
+OTHER-33.jpg
+![](../blob/main/libraries/Bakku_no_Oni_WABI/OTHER/33.jpg?raw=true)

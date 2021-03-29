@@ -1,4 +1,4 @@
-https://archive.org/details/bakku-no-oni-sabi-3
+[![](../blob/main/libraries/DOWNLOAD.png?raw=true)](https://archive.org/details/bakku-no-oni-sabi-3 "clickit")
 
 METAL-01.jpg | METAL-02.jpg
 :-------------------------:|:-------------------------:

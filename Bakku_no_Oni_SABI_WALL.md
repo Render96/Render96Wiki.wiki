@@ -1,4 +1,4 @@
-https://archive.org/details/bakku-no-oni-sabi.-7z
+[![](../blob/main/libraries/DOWNLOAD.png?raw=true)](https://archive.org/details/bakku-no-oni-sabi.-7z "clickit")
 
 WALL-01.jpg | WALL-02.jpg
 :-------------------------:|:-------------------------:

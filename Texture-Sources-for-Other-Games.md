@@ -55,6 +55,7 @@
 * [[Mario Party 8]]
 * [[Super Mario Galaxy]]
 * Super Smash Bros. Brawl
+* [Super Mario Galaxy 2](https://github.com/Render96/Render96Wiki/wiki/Texture-Sources-for-Super-Mario-Galaxy-2)
 
 ---
 

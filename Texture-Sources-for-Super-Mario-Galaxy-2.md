@@ -1,4 +1,4 @@
-## Our findings are still incomplete and a ongoing process.
+## Our findings are still incomplete and an ongoing process.
 
 If you wish to find new discoveries yourself, the CD's listed here may still have matches we didn't notice.
 

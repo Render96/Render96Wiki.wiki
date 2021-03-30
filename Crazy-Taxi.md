@@ -8,14 +8,42 @@ Uses the same image libraries as Sonic Adventure
 
 * http://a-z.jp/RF/C/CINEMASUPPLY/BACK/05/BACK.html
 
+## IMG0009.PCD
+
+![](../blob/main/libraries/Cinema_Supply_Vol_5/IMG0009.jpg?raw=true) | 
+
+In game usage | In game usage
+:-------------------------:|:-------------------------:
+![](https://i.imgur.com/URXyNXT.png) | ![](https://i.imgur.com/RiaxAAc.png)
+
+-----
+
 ## IMG0037.PCD
 
-Original | Ingame
+![](../blob/main/libraries/Cinema_Supply_Vol_5/IMG0037.jpg?raw=true) | 
+
+In game usage | In game usage
 :-------------------------:|:-------------------------:
-![](../blob/main/libraries/Cinema_Supply_Vol_5/IMG0037.jpg?raw=true) | ![](https://i.imgur.com/nPiYhBv.jpg)
+![](https://i.imgur.com/nPiYhBv.jpg)
+
+-----
 
 ## IMG0041.PCD
 
-Original | Ingame
+![](../blob/main/libraries/Cinema_Supply_Vol_5/IMG0041.jpg?raw=true)
+
+In game usage | In game usage
 :-------------------------:|:-------------------------:
-![](../blob/main/libraries/Cinema_Supply_Vol_5/IMG0041.jpg?raw=true) | ![](https://i.imgur.com/gWKS6El.jpg)
+![](https://i.imgur.com/gWKS6El.jpg)
+
+-----
+
+## IMG0069.PCD
+
+![](../blob/main/libraries/Cinema_Supply_Vol_5/IMG0009.jpg?raw=true) | 
+
+In game usage | In game usage
+:-------------------------:|:-------------------------:
+![](https://i.imgur.com/URXyNXT.png)
+
+-----

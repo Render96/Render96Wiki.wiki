@@ -10,9 +10,9 @@ Uses the same image libraries as Sonic Adventure
 
 ## IMG0037.PCD
 
-![](../blob/main/libraries/Cinema_Supply_Vol_5/IMG0037.jpg?raw=true)
-
-![](https://i.imgur.com/nPiYhBv.jpg)
+Original | Ingame
+:-------------------------:|:-------------------------:
+![](../blob/main/libraries/Cinema_Supply_Vol_5/IMG0037.jpg?raw=true) | ![](https://i.imgur.com/nPiYhBv.jpg)
 
 ## IMG0041.PCD
 

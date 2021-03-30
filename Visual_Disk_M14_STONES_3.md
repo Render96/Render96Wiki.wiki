@@ -1,3 +1,5 @@
+[![](../blob/main/libraries/DOWNLOAD.png?raw=true)](https://archive.org/details/visual-disk-m14-stones-3 "clickit")
+
 M14_01.jpg | M14_02.jpg
 :-------------------------:|:-------------------------:
 ![](../blob/main/libraries/VisualDisk_M14_STONES_3/M14_01.jpg?raw=true) | ![](../blob/main/libraries/VisualDisk_M14_STONES_3/M14_02.jpg?raw=true)

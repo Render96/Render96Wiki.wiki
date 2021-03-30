@@ -16,6 +16,6 @@ Original | Ingame
 
 ## IMG0041.PCD
 
-![](../blob/main/libraries/Cinema_Supply_Vol_5/IMG0041.jpg?raw=true)
-
-![](https://i.imgur.com/gWKS6El.jpg)
+Original | Ingame
+:-------------------------:|:-------------------------:
+![](../blob/main/libraries/Cinema_Supply_Vol_5/IMG0041.jpg?raw=true) | ![](https://i.imgur.com/gWKS6El.jpg)

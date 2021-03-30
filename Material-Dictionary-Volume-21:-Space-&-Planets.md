@@ -130,6 +130,23 @@
 
 > This image is used in Super Mario Galaxy 2's box art.
 
+<table>
+  <tr>
+    <th align="center">Source Texture</th>
+    <th align="center">Super Mario Galaxy 2</th>
+  </tr>
+  <tr>
+    <td align="center"><img src="http://i.sozaijiten.com/preview/990/99021195_PW.jpg" width="300"> </td>
+    <td align="center"><img src="https://i.imgur.com/H2Yh99A.png" width="200"> </td>
+  </tr>
+  <tr>
+    <td align="center">SV195.JPG</td>
+    <td align="center" colspan="2">WldMap03Stars2</td>
+  </tr>
+</table>
+
+> This image was edited for use in World 3's skybox.
+
 ***
 ### SV167
 <img src="http://i.sozaijiten.com/preview/990/99021167_PW.jpg" height="300">

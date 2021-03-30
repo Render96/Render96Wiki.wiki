@@ -8,8 +8,8 @@ Uses some of the same image libraries as Sonic Adventure.
 
 * http://a-z.jp/RF/C/CINEMASUPPLY/BACK/05/BACK.html
 
-## IMG0037.PCD;1 (Needs original image size)
+## IMG0037.PCD
 
-![](http://a-z.jp/RF/C/CINEMASUPPLY/BACK/05/Thumbnails/BACK-11337.jpg)
+![](../blob/main/libraries/Cinema_Supply_Vol_5/IMG0037.jpg?raw=true)
 
 ![](https://i.imgur.com/JV8kj5B.png)

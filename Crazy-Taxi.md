@@ -40,7 +40,7 @@ In game usage | In game usage
 
 ## IMG0069.PCD
 
-![](../blob/main/libraries/Cinema_Supply_Vol_5/IMG0009.jpg?raw=true) | 
+![](../blob/main/libraries/Cinema_Supply_Vol_5/IMG0069.jpg?raw=true) | 
 
 In game usage | In game usage
 :-------------------------:|:-------------------------:

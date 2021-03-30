@@ -28,6 +28,12 @@
 * [Bakku no Oni WABI PLASTER](Bakku_no_Oni_WABI_PLASTER)
 * [Bakku no Oni WABI STONE](Bakku_no_Oni_WABI_STONE)
 -----
+* [Cinema Supply Vol. 4 Act 1 Walls Trees Tiles Rocks The Sky](Cinema_Supply_Vol_4)
+* [Cinema Supply Vol. 5 Act 2 Walls Trees Tiles Rocks The Sky](Cinema_Supply_Vol_5)
+* [Cinema Supply Vol. 6 Act 3 Walls Trees Tiles Rocks The Sky](Cinema_Supply_Vol_6)
+* [Cinema Supply Vol. 10 Act 4 Walls Trees Tiles Rocks The Sky](Cinema_Supply_Vol_10)
+* [Cinema Supply Vol. 11 Fabric In Leather, Cloth, Etc](Cinema_Supply_Vol_11)
+-----
 * [Visual Disk F2 VEGETABLES](Visual_Disk_F2_VEGETABLES)
 * [Visual Disk L18 JEWELRY](Visual_Disk_L18_JEWELRY)
 * [Visual Disk M3 FABRIC](Visual_Disk_M3_FABRIC)

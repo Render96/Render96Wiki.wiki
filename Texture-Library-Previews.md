@@ -36,6 +36,14 @@
 * [Cinema Supply Vol. 10 Act 4 Walls Trees Tiles Rocks The Sky](Cinema_Supply_Vol_10)
 * [Cinema Supply Vol. 11 Fabric In Leather, Cloth, Etc](Cinema_Supply_Vol_11)
 -----
+* [DiAMAR Backgrounds and Textures 1](DiAMAR_Backgrounds_and_Textures_1)
+* [DiAMAR Backgrounds and Textures 2](DiAMAR_Backgrounds_and_Textures_2)
+* [DiAMAR Backgrounds and Textures 3](DiAMAR_Backgrounds_and_Textures_3)
+* [DiAMAR Backgrounds and Textures 4](DiAMAR_Backgrounds_and_Textures_4)
+* [DiAMAR Backgrounds and Textures 5](DiAMAR_Backgrounds_and_Textures_5)
+* [DiAMAR Backgrounds and Textures 6](DiAMAR_Backgrounds_and_Textures_6)
+* [DiAMAR Backgrounds and Textures 7](DiAMAR_Backgrounds_and_Textures_7)
+-----
 * [Visual Disk F2 VEGETABLES](Visual_Disk_F2_VEGETABLES)
 -----
 * [Visual Disk L18 JEWELRY](Visual_Disk_L18_JEWELRY)
@@ -46,9 +54,12 @@
 * [Visual Disk M6 SAND](Visual_Disk_M6_SAND)
 * [Visual Disk M7 PAPERS](Visual_Disk_M7_PAPERS)
 * [Visual Disk M8 WALLS](Visual_Disk_M8_WALLS)
+* [Visual Disk M14 STONES 3](Visual_Disk_M14_STONES_3)
 -----
 * [Visual Disk N1 OCEANS](Visual_Disk_N1_OCEANS)
 * [Visual Disk N6 WAVES](Visual_Disk_N6_WAVES)
+* [Visual Disk N9 WINTER LANDSCAPE](Visual_Disk_N9_WINTER_LANDSCAPE)
 * [Visual Disk N12 AUTUMN](Visual_Disk_N12_AUTUMN)
+* [Visual Disk N13 CLOUDS 2](Visual_Disk_N13_CLOUDS_2)
 * [Visual Disk N17 PLAINS](Visual_Disk_N17_PLAINS)
 * [Visual Disk N21 TREES 2](Visual_Disk_N21_TREES_2)

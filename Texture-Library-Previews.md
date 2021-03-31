@@ -46,7 +46,7 @@
 -----
 * [Visual Disk F2 VEGETABLES](Visual_Disk_F2_VEGETABLES)
 -----
-* [Visual Disk L18 JEWELRY](Visual_Disk_L18_JEWELRY)
+* [Visual Disk L18 JEWELRY (Need Full Res)](Visual_Disk_L18_JEWELRY)
 -----
 * [Visual Disk M2 METALS](Visual_Disk_M2_METALS)
 * [Visual Disk M3 FABRIC (Need Full Res)](Visual_Disk_M3_FABRIC)

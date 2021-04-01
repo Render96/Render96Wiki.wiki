@@ -1,7 +1,7 @@
 * [Alias3 Construction Materials](Alias3_Construction_Materials)
 -----
 
-![](https://i.imgur.com/xZwu4Ck.png)
+![](https://i.imgur.com/XkxzfG9.png)
 
 * [Bakku no Oni BLUE COOLBLUE](Bakku_no_Oni_BLUE_COOLBLUE)
 * [Bakku no Oni BLUE WARMBLUE](Bakku_no_Oni_BLUE_WARMBLUE)

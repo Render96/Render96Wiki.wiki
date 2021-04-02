@@ -51,11 +51,3 @@ BAC_47.jpg | BAC_48.jpg
 ![](../blob/main/libraries/DiAMAR_Backgrounds_and_Textures_1/BAC_47.jpg?raw=true) | ![](../blob/main/libraries/DiAMAR_Backgrounds_and_Textures_1/BAC_48.jpg?raw=true)
 BAC_49.jpg | BAC_50.jpg
 ![](../blob/main/libraries/DiAMAR_Backgrounds_and_Textures_1/BAC_49.jpg?raw=true) | ![](../blob/main/libraries/DiAMAR_Backgrounds_and_Textures_1/BAC_50.jpg?raw=true)
-Call Stack
-#	Function	File:Line
-Local Variables
-Variable	Value
-Display Expressions
-Expression	Value	
-Enter expression to watch
-Breakpoints and Watchpoints

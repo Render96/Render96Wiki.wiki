@@ -28,6 +28,8 @@
 * [Bakku no Oni SABI 2 RUST](Bakku_no_Oni_SABI_2_RUST)
 * [Bakku no Oni SABI 2 WATER](Bakku_no_Oni_SABI_2_WATER)
 -----
+![](https://i.imgur.com/DvnzZtm.png)
+
 * [Bakku no Oni SABI 3 METAL](Bakku_no_Oni_SABI_3_METAL)
 * [Bakku no Oni SABI 3 OTHER](Bakku_no_Oni_SABI_3_OTHER)
 * [Bakku no Oni SABI 3 SOIL](Bakku_no_Oni_SABI_3_SOIL)

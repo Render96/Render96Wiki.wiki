@@ -21,6 +21,8 @@
 * [Bakku no Oni SABI WALL](Bakku_no_Oni_SABI_WALL)
 * [Bakku no Oni SABI WOOD](Bakku_no_Oni_SABI_WOOD)
 -----
+![](https://i.imgur.com/u0p9lBo.png)
+
 * [Bakku no Oni SABI 2 IRON](Bakku_no_Oni_SABI_2_IRON)
 * [Bakku no Oni SABI 2 OTHER](Bakku_no_Oni_SABI_2_OTHER)
 * [Bakku no Oni SABI 2 RUST](Bakku_no_Oni_SABI_2_RUST)

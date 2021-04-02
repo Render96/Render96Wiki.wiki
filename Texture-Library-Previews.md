@@ -32,6 +32,8 @@
 * [Bakku no Oni SABI 3 OTHER](Bakku_no_Oni_SABI_3_OTHER)
 * [Bakku no Oni SABI 3 SOIL](Bakku_no_Oni_SABI_3_SOIL)
 -----
+![](https://i.imgur.com/YWwSWK1.png)
+
 * [Bakku no Oni SHOKU JAPANESE](Bakku_no_Oni_SHOKU_JAPANESE)
 * [Bakku no Oni SHOKU OVERSEA](Bakku_no_Oni_SHOKU_OVERSEA)
 -----

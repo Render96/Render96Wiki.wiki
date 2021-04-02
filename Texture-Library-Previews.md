@@ -46,6 +46,8 @@
 * [Bakku no Oni WABI PLASTER](Bakku_no_Oni_WABI_PLASTER)
 * [Bakku no Oni WABI STONE](Bakku_no_Oni_WABI_STONE)
 -----
+![](https://i.imgur.com/Y8qOT1c.png)
+
 * [Cinema Supply Vol. 4 Act 1 Walls Trees Tiles Rocks The Sky](Cinema_Supply_Vol_4)
 * [Cinema Supply Vol. 5 Act 2 Walls Trees Tiles Rocks The Sky](Cinema_Supply_Vol_5)
 * [Cinema Supply Vol. 6 Act 3 Walls Trees Tiles Rocks The Sky](Cinema_Supply_Vol_6)

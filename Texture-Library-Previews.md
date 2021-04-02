@@ -1,3 +1,5 @@
+![](https://i.imgur.com/PJ1CyJU.png)
+
 * [Alias3 Construction Materials](Alias3_Construction_Materials)
 -----
 

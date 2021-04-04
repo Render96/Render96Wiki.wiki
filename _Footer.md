@@ -72,3 +72,7 @@
 <img src="https://i.imgur.com/EQUVset.png" width="32" height="32">   **Fluvian** from [64History](https://www.64history.net/) <img src="https://i.imgur.com/Uf6RhSs.png" width="16" height="16"> 
 
 >* Found texture sources (cobble_stone)
+
+<img src="https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png" width="32" height="32">   **Sinclair** from [64History](https://github.com/Sinclair-Lighterfluid) <img src="https://i.imgur.com/Uf6RhSs.png" width="16" height="16"> 
+
+>* Bought Visual Disk N2 CLOUDS and Visual Disk N3 Mountains

@@ -1,3 +1,8 @@
+* Stuff we Need to find!
+* [Autodesk Texture Universe](../blob/main/pdfs/netyarozeautodesktexturesuniverse.pdf)
+
+-----
+
 ![](https://i.imgur.com/PJ1CyJU.png)
 
 * https://archive.org/details/alias3

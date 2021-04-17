@@ -19,10 +19,10 @@ These findings can be found in the [[Texture Sources for Other Games]] section o
 
 ![](https://i.imgur.com/nA1AT33.png)
 
-| About Render96             | Community Links                 | Credits
+| Render96 Texture Talk      | Community Links                 | Credits
 |:--------------------------:|:-------------------------------:|:------------------------------:
 | <img src="https://i.imgur.com/XMC5Ap0.png" alt="alt text" width="128" height="128"> | <img src="https://i.imgur.com/ssnNY2A.png" alt="alt text" width="128" height="128"> | <img src="https://i.imgur.com/JhjRAw9.png" alt="alt text" width="128" height="128">
-| [[Click here to learn more]] | [Community Links](https://linktr.ee/Render96)  | [The people behind it all](https://docs.google.com/spreadsheets/d/1FAHdbwGgGGAH-BthzRfX0S6YZwqitiO4_52ORsmJJXY/edit)
+| [Click here to talk to us](https://discord.gg/MV5QGukbTy) | [Community Links](https://linktr.ee/Render96)  | [The people behind it all](https://docs.google.com/spreadsheets/d/1FAHdbwGgGGAH-BthzRfX0S6YZwqitiO4_52ORsmJJXY/edit)
 | What started the project and what we are doing | Check us out via the link above to stay up to date | Thank you for coming along for the ride |
 
 ##### **Wiki contents are under construction, expect messy grammar or missing details in certain areas.**

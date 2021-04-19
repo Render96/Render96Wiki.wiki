@@ -81,7 +81,7 @@
 
 ![](https://i.imgur.com/EXjhwHw.png)
 
-* http://www.sozaijiten.com/cdrom/lineup.asp?pt=0
+* [[Datacraft Sozaijiten Series]]
 
 -----
 

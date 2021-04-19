@@ -2,16 +2,16 @@
 ![](https://i.imgur.com/EXjhwHw.png)
 ![](https://i.imgur.com/vzMNsiP.png)
 
-> These images are highly popular in the Japanese Video Game Industry. Compare these images with your favorite Japanese games and you are likely to find a match somewhere. 
-
-> "Sozaijiten" is Japanese for "Material Dictionary and 素材辞典 in Kanji.
-
 **We currently cannot provide downloads to these images as the parent company still provides them for sale.**
 ## Image previews
 
 * http://www.sozaijiten.com/cdrom/lineup.asp?pt=0
 
 > Full resolution size of images: 2950 x 2094 
+
+> These images are highly popular in the Japanese Video Game Industry. Compare these images with your favorite Japanese games and you are likely to find a match somewhere. 
+
+> "Sozaijiten" is Japanese for "Material Dictionary and 素材辞典 in Kanji.
 
 ## Known games images appear in
 

@@ -29,6 +29,7 @@ Dizain | [[VisualDisk M-6: Sand]] (Needs to be found)| Yes
 Dizain | [[VisualDisk M-8: Walls]] (Needs to be found)| Yes
 Dizain | [[VisualDisk M-9: Tiles]] (Needs to be found)| Yes
 ImageCELs | [[ImageCELs CD-ROM]] (Needs to be found)| Yes
+Photodisc| [[Photodisc Volume 8 Backgrounds & Objects]]| No
 Nintendo | [[Nintendo Asset Libraries]] | N/A
 
 <img src="https://i.imgur.com/dvntX30.png" width="700">

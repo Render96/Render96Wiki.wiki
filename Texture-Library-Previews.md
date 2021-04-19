@@ -139,6 +139,30 @@
 
 > Not known to be used in any games currently. Date of creation is unknown.
 
+### ImageGap Images Collection
+
+* http://www.imagegap.com/show_s/01_02_e.html
+
+> Matches found inside Sonic Adventure
+
+### Big Picture Image Collection
+
+* https://web.archive.org/web/19980124223823/http://www.uepsys.com/natur.htm
+
+> Nothing is known about this series other than it's from the early 90's
+
+### KN Image Collection
+
+* https://web.archive.org/web/20180205152409/http://www.kncj.jp/contents/case4/index.html
+
+> Nothing is known about this series other than that CD's float around Japanese auctions
+
+### Super GU Image Series
+
+* https://web.archive.org/web/19970624072236/http://www.apjapan.co.jp/product/material/photo/sgu/index.html
+
+> Same company that published the Bakku No Oni series. Little is known about them.
+
 ### Michal Franc Textures
 
 * https://archive.org/details/michal-franc-textures
@@ -159,3 +183,33 @@
 > Textures not known to be used in any games yet but series is known to be from earlier than 1996. 
 
 > Artbeats released a lot of stock video CD's which are known to be used with Sonic Adventure 1 and 2.
+
+### Vivid Details Photo Series
+
+* https://web.archive.org/web/19980613033654/http://www.vividdetails.com/Phtintro.html
+
+> Nothing is known about this series other than that it's from the early 90's
+
+### Digital Stock Photo Collection
+
+* https://web.archive.org/web/19961219033435/http://www.digitalstock.com/
+
+> Large photo series with American origins but was listed for sale in Japan around 1996 but was likely sold earlier. Was bought by Corbis.
+
+### Corel Photo Collection
+
+* http://theoldnet.com/get?year=1996&url=http://commerce.corel.com/catalog.html
+
+> A very large image series from the early 90's, various downloads for these image CD's can be found on archive.org but it's not known if any games used them.
+
+### PhotoDisc Image Collection
+
+* https://web.archive.org/web/19961229202358/http://photodisc.com/
+
+> Long running image series known to have its start around 1991. Volume 8 was used for the American box art of Super Mario 64 for the sky background. Was bought by Getty Images.
+
+### Fotosearch.com
+
+> https://www.fotosearch.com/stock-photos-categories/
+
+> Website containing various photos from a large assortment of companies around the world. Listed here for those looking for more places to search.

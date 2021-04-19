@@ -16,7 +16,6 @@ Alias Research | [[Alias/3]] | Yes
 Datacraft | [[Material Dictionary Volume 1: Textures & Stones]] | No
 Datacraft | [[Material Dictionary Volume 2: Paper, Cloth & Wood]] | No
 Datacraft | [[Material Dictionary Volume 3: Metal & Rust]] | No
-Datacraft | [[Material Dictionary Volume 4: Flame, Spark & Water]] | No
 Datacraft | [[Material Dictionary Volume 5: Sky & Clouds]] | No
 Datacraft | [[Material Dictionary Volume 6: Four Seasons・Nature]] | No
 Datacraft | [[Material Dictionary Volume 9: Paints / Pastel]] | No

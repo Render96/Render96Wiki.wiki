@@ -1,3 +1,5 @@
+> **Disclaimer:** If you intend to use these images for commercial work please note they likely still contain copyright to them. We only intend to preserve the images on archive.org that don't have a known official method of purchase so they don't become lost to time.
+-----
 * Stuff we Need to find!
 * [Autodesk Texture Universe](../blob/main/pdfs/netyarozeautodesktexturesuniverse.pdf)
 * [ImageCELs CD-ROM](https://web.archive.org/web/19980110084345/http://www.imagecels.com/im01000.html#top1) (Has matches for Super Mario 64, Crazy Taxi)

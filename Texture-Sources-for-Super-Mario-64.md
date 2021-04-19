@@ -28,6 +28,7 @@ Dizain | [[VisualDisk M-4: Wood]] | Yes
 Dizain | [[VisualDisk M-6: Sand]] | Yes
 Dizain | [[VisualDisk M-8: Walls]] | Yes
 Dizain | [[VisualDisk M-9: Tiles]] | Yes
+ImageCELs | [[ImageCELs CD-ROM]] | Yes
 Nintendo | [[Nintendo Asset Libraries]] | N/A
 
 <img src="https://i.imgur.com/dvntX30.png" width="700">

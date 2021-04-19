@@ -22,13 +22,13 @@ Datacraft | [[Material Dictionary Volume 9: Paints / Pastel]] | No
 Dizain | [[VisualDisk N-1: Oceans]] | Yes
 Dizain | [[VisualDisk N-2: Clouds]] | Yes
 Dizain | [[VisualDisk N-3: Mountains]] | Yes
-Dizain | [[VisualDisk M-1: Stones]] | Yes
+Dizain | [[VisualDisk M-1: Stones]] (Needs to be found)| Yes
 Dizain | [[VisualDisk M-2: Metals]] | Yes
 Dizain | [[VisualDisk M-4: Wood]] | Yes
-Dizain | [[VisualDisk M-6: Sand]] | Yes
-Dizain | [[VisualDisk M-8: Walls]] | Yes
-Dizain | [[VisualDisk M-9: Tiles]] | Yes
-ImageCELs | [[ImageCELs CD-ROM]] | Yes
+Dizain | [[VisualDisk M-6: Sand]] (Needs to be found)| Yes
+Dizain | [[VisualDisk M-8: Walls]] (Needs to be found)| Yes
+Dizain | [[VisualDisk M-9: Tiles]] (Needs to be found)| Yes
+ImageCELs | [[ImageCELs CD-ROM]] (Needs to be found)| Yes
 Nintendo | [[Nintendo Asset Libraries]] | N/A
 
 <img src="https://i.imgur.com/dvntX30.png" width="700">

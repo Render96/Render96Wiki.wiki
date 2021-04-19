@@ -18,6 +18,17 @@ Datacraft | [[Material Dictionary Volume 2: Paper, Cloth & Wood]] | No
 Datacraft | [[Material Dictionary Volume 3: Metal & Rust]] | No
 Datacraft | [[Material Dictionary Volume 4: Flame, Spark & Water]] | No
 Datacraft | [[Material Dictionary Volume 5: Sky & Clouds]] | No
+Datacraft | [[Material Dictionary Volume 6: Four Seasons・Nature]] | No
+Datacraft | [[Material Dictionary Volume 9: Paints / Pastel]] | No
+Dizain | [[VisualDisk N-1: Oceans]] | Yes
+Dizain | [[VisualDisk N-2: Clouds]] | Yes
+Dizain | [[VisualDisk N-3: Mountains]] | Yes
+Dizain | [[VisualDisk M-1: Stones]] | Yes
+Dizain | [[VisualDisk M-2: Metals]] | Yes
+Dizain | [[VisualDisk M-4: Wood]] | Yes
+Dizain | [[VisualDisk M-6: Sand]] | Yes
+Dizain | [[VisualDisk M-8: Walls]] | Yes
+Dizain | [[VisualDisk M-9: Tiles]] | Yes
 Nintendo | [[Nintendo Asset Libraries]] | N/A
 
 <img src="https://i.imgur.com/dvntX30.png" width="700">

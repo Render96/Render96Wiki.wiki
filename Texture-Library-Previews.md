@@ -1,4 +1,4 @@
-> **Disclaimer:** If you intend to use these images for commercial work please note they likely still contain copyright to them. We only intend to preserve the images on archive.org that don't have a known official method of purchase so they don't become lost to time.
+> **Disclaimer:** If you intend to use these images for commercial work please note they may still contain copyright to them. We only intend to preserve the images on archive.org that don't have a known official method of purchase so they don't become lost to time.
 -----
 * Stuff we Need to find!
 * [Autodesk Texture Universe](../blob/main/pdfs/netyarozeautodesktexturesuniverse.pdf)

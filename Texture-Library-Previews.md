@@ -114,3 +114,38 @@
 * [Visual Disk N17 PLAINS (Need Full Res)](Visual_Disk_N17_PLAINS)
 * [Visual Disk N21 TREES 2 (Need Full Res)](Visual_Disk_N21_TREES_2)
 -----
+
+## Websites for image series that need better documentation
+
+### Imageland Series
+
+* http://www.imageland.jp/iml/sozai/
+
+> Has matches found inside Sonic Adventure.
+
+### Mixa Collection
+
+* http://www.explode.jp/s/ctg-mixa.html#list
+
+>Only known to be used with Sonic Adventure currently but more than likely appears in more games.
+
+>CD's 1-10 are known to be from 1994.
+
+### ION Images Collection
+
+* http://ion.co.jp/wordpress/rf
+
+> Not known to be used in any games currently. Date of creation is unknown.
+
+### Michal Franc Textures
+
+* https://archive.org/details/michal-franc-textures
+* http://textures.forrest.cz/
+
+> Some matches were found with Sonic Adventure, we don't know the real origins of these images yet as they were only hosted here.
+
+### Textures For Professionals CD ROM Edition (1994) By Visual Software
+
+* https://archive.org/details/textures-for-professionals-cd-rom-edition-1994-by-visual-software
+
+> There's no current known games that use these textures, but it was available in 1994 meaning there's likely to be early 3D content that uses it.

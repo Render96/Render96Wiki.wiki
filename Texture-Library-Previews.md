@@ -115,7 +115,7 @@
 * [Visual Disk N21 TREES 2 (Need Full Res)](Visual_Disk_N21_TREES_2)
 -----
 
-## Websites for image series that need better documentation
+## Links for image series that need better documentation
 
 ### Imageland Series
 

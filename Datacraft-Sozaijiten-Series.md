@@ -1,4 +1,3 @@
-# Datacraft Sozaijiten Series
 ![](https://i.imgur.com/EXjhwHw.png)
 ![](https://i.imgur.com/vzMNsiP.png)
 

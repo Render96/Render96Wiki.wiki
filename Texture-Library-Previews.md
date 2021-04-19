@@ -194,7 +194,7 @@
 
 * https://web.archive.org/web/19961219033435/http://www.digitalstock.com/
 
-> Large photo series with American origins but was listed for sale in Japan around 1996 but was likely sold earlier. Was bought by Corbis.
+> Large photo series with American origins but was listed for sale in Japan around 1996. It's likely to be sold earlier in that region. Later purchased by Corbis.
 
 ### Corel Photo Collection
 

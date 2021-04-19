@@ -149,3 +149,11 @@
 * https://archive.org/details/textures-for-professionals-cd-rom-edition-1994-by-visual-software
 
 > There's no current known games that use these textures, but it was available in 1994 meaning there's likely to be early 3D content that uses it.
+
+### Art Beats Textures
+
+* https://web.archive.org/web/19961218202555/http://www.artbeats.com/products/prodmenu.htm
+
+> Textures not known to be used in any games yet but series is known to be from earlier than 1996. 
+
+> Artbeats released a lot of stock video CD's which are known to be used with Sonic Adventure 1 and 2.

@@ -2,7 +2,6 @@
 - # [[Texture Library Previews]]
 - # [[Texture Sources for Super Mario 64]]
 - # [[Texture Sources for Other Games]]
-- # [[Archived and Documented Texture CD's]]
 - # [[Procedural Textures]]
 - # [[Audio CD List]]
 - # [[90s Renders Resources]]

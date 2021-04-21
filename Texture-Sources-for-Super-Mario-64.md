@@ -10,27 +10,27 @@ If you wish to find new discoveries yourself, the CD's listed here may still hav
 
 Company | Library | Abandonware?
 --- | --- | ---
-A&P CO-ORDINATOR | [[Bakku no Oni WABI (バックの鬼 侘)]] | [Yes](https://archive.org/details/bakku-no-oni-wabi.-7z)
-A&P CO-ORDINATOR | [[Bakku no Oni SABI (バックの鬼寂)]] | [Yes](https://archive.org/details/bakku-no-oni-sabi.-7z)
-Alias Research | [[Alias/3]] | Yes
+A&P CO-ORDINATOR | [[Bakku no Oni WABI (バックの鬼 侘) (SM64)]] | [Yes](https://archive.org/details/bakku-no-oni-wabi.-7z)
+A&P CO-ORDINATOR | [[Bakku no Oni SABI (バックの鬼寂) (SM64)]] | [Yes](https://archive.org/details/bakku-no-oni-sabi.-7z)
+Alias Research | [[Alias/3 (SM64)]] | Yes
 Datacraft | [[Material Dictionary Volume 1: Textures & Stones (SM64)]] | No
-Datacraft | [[Material Dictionary Volume 2: Paper, Cloth & Wood]] | No
-Datacraft | [[Material Dictionary Volume 3: Metal & Rust]] | No
-Datacraft | [[Material Dictionary Volume 5: Sky & Clouds]] | No
-Datacraft | [[Material Dictionary Volume 6: Four Seasons・Nature]] | No
-Datacraft | [[Material Dictionary Volume 9: Paints / Pastel]] | No
-Dizain | [[VisualDisk N-1: Oceans]] | Yes
-Dizain | [[VisualDisk N-2: Clouds]] | Yes
-Dizain | [[VisualDisk N-3: Mountains]] | Yes
-Dizain | [[VisualDisk M-1: Stones]] (Needs to be found)| Yes
-Dizain | [[VisualDisk M-2: Metals]] | Yes
-Dizain | [[VisualDisk M-4: Wood]] | Yes
-Dizain | [[VisualDisk M-6: Sand]] (Needs to be found)| Yes
-Dizain | [[VisualDisk M-8: Walls]] (Needs to be found)| Yes
-Dizain | [[VisualDisk M-9: Tiles]] (Needs to be found)| Yes
-ImageCELs | [[ImageCELs CD-ROM]] (Needs to be found)| Yes
-Photodisc| [[Photodisc Volume 8 Backgrounds & Objects]]| No
-Nintendo | [[Nintendo Asset Libraries]] | N/A
+Datacraft | [[Material Dictionary Volume 2: Paper, Cloth & Wood (SM64)]] | No
+Datacraft | [[Material Dictionary Volume 3: Metal & Rust (SM64)]] | No
+Datacraft | [[Material Dictionary Volume 5: Sky & Clouds (SM64)]] | No
+Datacraft | [[Material Dictionary Volume 6: Four Seasons・Nature (SM64)]] | No
+Datacraft | [[Material Dictionary Volume 9: Paints / Pastel (SM64)]] | No
+Dizain | [[VisualDisk N-1: Oceans (SM64)]] | Yes
+Dizain | [[VisualDisk N-2: Clouds (SM64)]] | Yes
+Dizain | [[VisualDisk N-3: Mountains (SM64)]] | Yes
+Dizain | [[VisualDisk M-1: Stones (SM64)]] (Needs to be found)| Yes
+Dizain | [[VisualDisk M-2: Metals (SM64)]] | Yes
+Dizain | [[VisualDisk M-4: Wood (SM64)]] | Yes
+Dizain | [[VisualDisk M-6: Sand (SM64)]] (Needs to be found)| Yes
+Dizain | [[VisualDisk M-8: Walls (SM64)]] (Needs to be found)| Yes
+Dizain | [[VisualDisk M-9: Tiles (SM64)]] (Needs to be found)| Yes
+ImageCELs | [[ImageCELs CD-ROM (SM64)]] (Needs to be found)| Yes
+Photodisc| [[Photodisc Volume 8 Backgrounds & Objects (SM64)]]| No
+Nintendo | [[Nintendo Asset Libraries (SM64)]] | N/A
 
 <img src="https://i.imgur.com/dvntX30.png" width="700">
 

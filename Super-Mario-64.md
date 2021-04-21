@@ -1,4 +1,4 @@
-Library
+Texture Library
 | ---
 [A&P CO-ORDINATOR Bakku no Oni WABI (バックの鬼 侘)](https://github.com/Render96/Render96Wiki/wiki/Bakku-no-Oni-WABI-%28%E3%83%90%E3%83%83%E3%82%AF%E3%81%AE%E9%AC%BC-%E4%BE%98%29)
 [A&P CO-ORDINATOR Bakku no Oni SABI (バックの鬼寂)]

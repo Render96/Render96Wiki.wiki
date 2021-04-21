@@ -222,6 +222,22 @@
 
 > Released and created by Karen Laur, a texture artist at Valve. These are personal photos taken to create the textures for Half Life. Includes .psd files giving a inside look at how some were made.
 
+### Doom Source Photos
+
+* https://www.doomworld.com/vb/doom-general/85756-found-doom-sky-source-files/
+
+* https://www.youtube.com/watch?v=8L7v3vRA65E
+
+> Various information about Doom's source images linked here for those curious.
+
+### Resident Evil 4 HD Project
+
+> https://twitter.com/re4hdproject
+
+> https://www.re4hd.com/
+
+> Fan project to restore Resident Evil 4's textures in higher quality. Although not a link for image CD's, it details incredible work that's been done to track down the real world locations these images originated from. 
+
 ### Fotosearch.com
 
 * https://www.fotosearch.com/stock-photos-categories/

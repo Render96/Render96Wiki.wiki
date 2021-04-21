@@ -1,6 +1,6 @@
 # Nintendo Matches
 
-**Mario Section**
+**Mario**
 ------
 
 **[[Super Mario 64]]**

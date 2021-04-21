@@ -208,8 +208,22 @@
 
 > Long running image series known to have its start around 1991. Volume 8 was used for the American box art of Super Mario 64 for the sky background. Was bought by Getty Images.
 
+### Pixar Texture Library
+
+* https://renderman.pixar.com/pixar-one-twenty-eight
+
+* https://renderman.pixar.com/pixar-one-thirty
+
+> Textures created by Pixar in 1993. Currently no matches found but assumed to appear in various early Pixar works.
+
+### Half Life Source Textures
+
+* https://twhl.info/thread/view/20064?page=last
+
+> Released and created by Karen Laur, a texture artist at Valve. These are personal photos taken to create the textures for Half Life. Includes .psd files giving a inside look at how some were made.
+
 ### Fotosearch.com
 
-> https://www.fotosearch.com/stock-photos-categories/
+* https://www.fotosearch.com/stock-photos-categories/
 
 > Website containing various photos from a large assortment of companies around the world. Listed here for those looking for more places to search.

@@ -18,7 +18,6 @@ Company | Library | Abandonware?
 --- | --- | ---
 Datacraft | [[Material Dictionary Volume 8: Walls & Soils (SSBU)]] | No
 Datacraft | [[Material Dictionary Volume 14: Vegetables & Fruits (SSBU)]] | No
-Datacraft | [[Material Dictionary Volume 16: Barks & Annual rings (SSBU)]] | No
 Datacraft | [[Material Dictionary Volume 22: Food & Dishes (SSBU)]] | No
 Datacraft | [[Material Dictionary Volume 61: Cooking scenes-Kitchens (SSBU)]] | No
 Datacraft | [[Material Dictionary Volume 73: Japanese, Western & Chinese (SSBU)]] | No

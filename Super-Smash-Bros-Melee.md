@@ -2,7 +2,7 @@
 
 This game loves to use the Sozaijiten CD volumes. We've currently barely scratched the surface as there's still a lot here to be discovered. It's very likely you could come across a finding yourself by comparing in-game textures with the Sozai CD's.
 
-Some textures from this game are reused in [[Super Smash Bros. Ultimate]]
+Some textures from this game are reused in [[Super Smash Bros Ultimate]]
 
 Company | Library | Abandonware?
 --- | --- | ---

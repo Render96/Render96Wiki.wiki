@@ -13,3 +13,12 @@ Datacraft | [[Material Dictionary Volume 16: Barks & Annual rings (SSBM)]] | No
 Datacraft | [[Material Dictionary Volume 22: Food & Dishes (SSBM)]] | No
 Datacraft | [[Material Dictionary Volume 68: Japanese Seasonal Events (SSBM)]] | No
 Datacraft | [[Material Dictionary Volume 73: Japanese, Western & Chinese (SSBM)]] | No
+
+# _**Currently Missing**_
+
+## Food Items
+>Milk Carton
+
+>Burger
+
+>Donut

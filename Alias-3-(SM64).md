@@ -230,7 +230,7 @@ Textures in the Alias Texture Library found bundled with Alias 3 are used for Su
 
 ![](https://i.imgur.com/NvQxvYQ.png)
 
-* https://help.autodesk.com/view/ALIAS/2019/ENU/?guid=GUID-F6A89577-02FC-4008-9C1E-A1B7F28BE287
+* https://help.autodesk.com/view/ALIAS/2019/ENU/?guid=GUID-27A74CAE-D9DA-47D5-B696-2619E6BB5572
 
 Alias software came with these procedural textures that are used in a large amount of early 3D media. Nintendo used these for both in-game uses and promotional renders with Super Mario 64. You can still access these same exact procedurals to this day inside Maya and other Alias/Autodesk products. Blender can achieve similar looks with its own set of procedurals but they are not exactly the same. I will try to document how to use both Maya and Blender's procedurals for these textures on this page.
 

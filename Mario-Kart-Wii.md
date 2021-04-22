@@ -1,4 +1,4 @@
-<img src="https://images-na.ssl-images-amazon.com/images/I/71WaebgRjaS._SL1500_.jpg" height="350">
+![](../blob/main/media_labels/nintendo/mkwii.jpg?raw=true)
 
 **Mario Kart Wii** is a video game developed by Nintendo EAD and released for the Wii in 2008. It is the sixth main entry and best-selling game in the Mario Kart series, as well as the second best-selling game on the Wii overall.
 

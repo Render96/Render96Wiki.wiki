@@ -47,6 +47,11 @@
 
 [[Super Smash Bros. Ultimate]]
 
+**Other Ips**
+------
+
+[[Pilotwings 64]]
+
 </details>
 
 

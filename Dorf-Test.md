@@ -41,6 +41,6 @@
 
 [[Super Smash Bros. 64]]
 
-[[Super Smash Bros Melee]]
+[[Super Smash Bros. Melee]]
 
 [[Super Smash Bros Ultimate]]

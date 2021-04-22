@@ -62,6 +62,11 @@
 **Sonic Series**
 ------
 
+**Other Ips**
+------
+
+[[Crazy Taxi]]
+
 </details>
 
 # PC Gaming Matches

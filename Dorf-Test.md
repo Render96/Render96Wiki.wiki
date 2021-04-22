@@ -9,10 +9,13 @@ If you wish to find new discoveries yourself, the CD's listed here may still hav
 **Mario**
 ------
 
-**[[Super Mario 64]]**
+[[Super Mario 64]]
 
 **Legend of Zelda**
 ------
 
+[[The Legend of Zelda Ocarina of Time]]
+
 **Pokemon**
+
 ------

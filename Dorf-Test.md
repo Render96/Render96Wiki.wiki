@@ -50,6 +50,8 @@
 **Other Ips**
 ------
 
+* [[Peach's Castle (Unreleased Tech Demo)]]
+
 * [[Pilotwings 64]]
 
 </details>

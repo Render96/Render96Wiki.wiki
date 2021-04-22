@@ -1,3 +1,5 @@
+![](../blob/main/media_labels/nintendo/smg2.jpg?raw=true)
+
 ## Our findings are still incomplete and an ongoing process.
 
 If you wish to find new discoveries yourself, the CD's listed here may still have matches we didn't notice.

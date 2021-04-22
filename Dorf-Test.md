@@ -36,7 +36,7 @@
 **Pokemon Series**
 ------
 
-**Super Smash Bros Series**
+**Super Smash Bros. Series**
 ------
 
 [[Super Smash Bros. 64]]

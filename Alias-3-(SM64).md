@@ -53,7 +53,7 @@ Textures found bundled with Alias 3 are used for Super Mario 64's promotional im
 
 ***
 
-## Textures Used In Promotional Pre-Renders
+## Textures Used In Promotional Renders
 
 ### Vanish Cap Render
 <img src="https://i.imgur.com/bVj3FUH.png" width="300" height="375">

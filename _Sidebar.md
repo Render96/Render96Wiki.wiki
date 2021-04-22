@@ -1,7 +1,6 @@
 - # [[Home]]
 - # [[Texture Library Previews]]
 - # [[Video Game Development Encyclopedia]]
-- # [[Texture Sources for Other Games]]
 - # [[Audio CD List]]
 - # [[90s Renders Resources]]
 - # [[Fast64 Guides]]

@@ -136,3 +136,10 @@
 * [[Ehrgeiz: God Bless the Ring]]
 
 </details>
+
+---
+
+**Miscellaneous other findings**
+
+* Box art textures
+* Instruction manual textures

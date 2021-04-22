@@ -77,10 +77,13 @@
 * [[Sonic Adventure DX]]
 * [[Sonic Adventure 2]]
 
-**Other Ips**
+**Crazy Taxi Series**
 ------
 
 * [[Crazy Taxi]]
+
+**Other Ips**
+------
 
 </details>
 

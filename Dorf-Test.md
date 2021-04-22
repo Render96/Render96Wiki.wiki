@@ -48,3 +48,52 @@
 [[Super Smash Bros. Ultimate]]
 
 </details>
+
+
+# Sega Matches
+<details>
+  <summary>Click to expand!</summary>
+
+**Sonic Series**
+------
+
+</details>
+
+# PC Gaming Matches
+<details>
+  <summary>Click to expand!</summary>
+
+**Valve Series**
+------
+
+**ID Software Series**
+------
+
+**Gearbox Series**
+------
+
+**Bethesda Series**
+------
+
+</details>
+
+# Rare Matches
+<details>
+  <summary>Click to expand!</summary>
+
+**Banjo Kazooie Series**
+------
+
+**Donkey Kong Series**
+------
+
+</details>
+
+# Square Enix Matches
+<details>
+  <summary>Click to expand!</summary>
+
+**Final Fantasy Series**
+------
+
+</details>

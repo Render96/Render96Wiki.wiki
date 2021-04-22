@@ -61,6 +61,8 @@
 
 **Sonic Series**
 ------
+* [Sonic Adventure](https://github.com/PrincessMtH/sonic-adventure-textures/wiki)  (*sonic-adventure-textures wiki by PrincessMtH*)
+* [[Sonic Adventure 2]]
 
 **Other Ips**
 ------

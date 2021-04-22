@@ -1,0 +1,138 @@
+#### Although these games aren't our main priority, we feel it's important to document what we find regardless so that the information can be used to make more discoveries later down the road. We encourage anyone to use this information for their own projects or wiki's.
+
+>These findings are unrelated to the gigaleaks and began on a mere Google search of "Texture CD 1994" translated to Japanese and a lot of luck.
+
+>If you wish to find new discoveries yourself, the CD's listed here may still have matches we didn't notice.
+
+>The pages listed below are undergoing construction still, expect messy grammar or missing details.
+
+***
+
+**Frequently used textures without a home**
+
+* [[cobble_stone (The Texture of your Childhood)]] **(Found)**
+
+(_Mario Kart 64, Mortal Kombat 3, Donkey Kong Country series, Banjo-Kazooie and more_)
+
+***
+
+# Nintendo Matches
+<details open>
+  <summary>Click to Hide!</summary>
+
+**Mario Series**
+------
+
+* [[Super Mario 64]]
+* [[Super Mario Galaxy]]
+* [Super Mario Galaxy 2](https://github.com/Render96/Render96Wiki/wiki/Texture-Sources-for-Super-Mario-Galaxy-2)
+
+**Mario Kart Series**
+------
+
+* [[Mario Kart Wii]]
+
+**Mario Party Series**
+------
+
+* [[Mario Party 8]]
+
+**Legend of Zelda Series**
+------
+
+* [[The Legend of Zelda Ocarina of Time]]
+
+**Pokemon Series**
+------
+
+**Super Smash Bros. Series**
+------
+
+* [[Super Smash Bros. 64]]
+
+* [[Super Smash Bros. Melee]]
+
+* [[Super Smash Bros. Ultimate]]
+
+**Other Ips**
+------
+
+* [[3D Challenge (Unreleased Tech Demo)]]
+
+* [[Peach's Castle (Unreleased Tech Demo)]]
+
+* [[Pilotwings 64]]
+
+</details>
+
+***
+
+# Sega Matches
+<details open>
+  <summary>Click to Hide!</summary>
+
+**Sonic Series**
+------
+* [Sonic Adventure](https://github.com/PrincessMtH/sonic-adventure-textures/wiki)  (*sonic-adventure-textures wiki by PrincessMtH*)
+* [[Sonic Adventure DX]]
+* [[Sonic Adventure 2]]
+
+**Crazy Taxi Series**
+------
+
+* [[Crazy Taxi]]
+
+**Other Ips**
+------
+
+</details>
+
+***
+
+# PC Gaming Matches
+<details open>
+  <summary>Click to Hide!</summary>
+
+**Valve Series**
+------
+
+**ID Software Series**
+------
+
+**Gearbox Series**
+------
+
+**Bethesda Series**
+------
+
+</details>
+
+***
+
+# Rare Matches
+<details open>
+  <summary>Click to Hide!</summary>
+
+**Banjo Kazooie Series**
+------
+
+**Donkey Kong Series**
+------
+
+</details>
+
+***
+
+# Square Enix Matches
+<details open>
+  <summary>Click to Hide!</summary>
+
+**Final Fantasy Series**
+------
+
+**Other Ips**
+------
+
+* [[Ehrgeiz: God Bless the Ring]]
+
+</details>

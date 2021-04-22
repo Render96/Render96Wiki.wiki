@@ -12,7 +12,7 @@
 
 This is the most recent game known to use the Sozaijiten CD series (Super Mario 64 is the oldest known). **Potential to find more matches is high.**
 
-Some images used in this game also appear in [[Super Smash Bros Melee]]
+Some images used in this game also appear in [[Super Smash Bros. Melee]]
 
 Company | Library | Abandonware?
 --- | --- | ---

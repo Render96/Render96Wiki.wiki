@@ -178,7 +178,7 @@ Textures found bundled with Alias 3 are used for Super Mario 64's promotional im
 </tbody>
 </table>
 
-> Perspective warp to show how brick_6 matches (provided by Princess_MtH)
+> Perspective warp to show how brickwall_6 matches (provided by Princess_MtH)
 
 ![](https://i.imgur.com/zU5HfMs.gif)
 
@@ -205,8 +205,6 @@ Textures found bundled with Alias 3 are used for Super Mario 64's promotional im
 
 <img src="https://i.imgur.com/FyrJBCl.png" width="400" height="443">
 
-> alligator is used as a bump map for bowsers skin on his body, muzzle, and head
-
 <table class="source-tableeditor">
 <tbody>
 <tr>
@@ -219,3 +217,8 @@ Textures found bundled with Alias 3 are used for Super Mario 64's promotional im
 </tr>
 </tbody>
 </table>
+
+> alligator is used as a bump map for bowsers skin on his body, muzzle, and head
+
+
+***

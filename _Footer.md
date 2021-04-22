@@ -1,9 +1,8 @@
 <p align="center">
   
   [[Home]] |
-  [[Texture Sources for Super Mario 64]] |
+  [[Texture Library Previews]] |
   [[Texture Sources for Other Games]] |
-  [[Procedural Textures]] |
   [[Audio CD List]] |
   [[90s Renders Resources]] |
   

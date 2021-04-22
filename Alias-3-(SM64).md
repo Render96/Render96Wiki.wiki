@@ -249,6 +249,12 @@ Alias software came with these procedural textures that are used in a large amou
 <th> <img src="https://i.imgur.com/g6JBEVo.png" width="64" height="64"> </th>
 </tr>
 <tr>
+<th> Power Meter </th>
+</tr>
+<tr>
+<th> <img src="https://i.imgur.com/Gmuoyb0.png" width="64" height="64"> </th>
+</tr>
+<tr>
 <th> Tick Tock Clock Entrance </th>
 </tr>
 <tr>
@@ -259,3 +265,111 @@ Alias software came with these procedural textures that are used in a large amou
 
 ***
 
+## Procedural Textures Used In Renders
+
+### Logo
+
+<img src="https://i.imgur.com/5Gbe0EW.png" width="434" height="210">
+
+<table class="source-tableeditor">
+<tbody>
+<tr>
+<th>Maya (sWood)</th>
+<th>Blender (Wood)</th>
+</tr>
+<tr>
+<th> <img src="https://i.imgur.com/mYTGBjJ.png" width="200" height="200"> </th>
+<th> <img src="https://docs.blender.org/manual/es/2.79/_images/render_blender-render_textures_types_procedural_wood_panel.png" width="259" height="401"> </th>
+</tr>
+</tbody>
+</table>
+
+***
+
+### Bowser Arena
+
+<img src="https://i.imgur.com/v1uI574.png" width="397" height="496">
+
+<table class="source-tableeditor">
+<tbody>
+<tr>
+<th>Maya (?)</th>
+<th>Blender (Clouds)</th>
+</tr>
+<tr>
+<th> </th>
+<th> <img src="https://docs.blender.org/manual/es/2.79/_images/render_blender-render_textures_types_procedural_clouds_panel.png" width="259" height="401"> </th>
+</tr>
+</tbody>
+</table>
+
+>Clouds in Blender create the smudgy detail on the walls. This is shared with the Bronze Balls surrounding the arena.
+
+>Clouds in Blender set as a Normal Map with a Color Ramp will create the holes/marks on the walls. This is shared with the Bronze Balls surrounding the arena.
+
+
+***
+
+## Metal Mario Stage
+
+<img src="https://i.imgur.com/b4uLJGs.png" width="400" height="488">
+
+<table class="source-tableeditor">
+<tbody>
+<tr>
+<th>Maya (?)</th>
+<th>Blender (Clouds)</th>
+</tr>
+<tr>
+<th> </th>
+<th> <img src="https://docs.blender.org/manual/es/2.79/_images/render_blender-render_textures_types_procedural_clouds_panel.png" width="259" height="401"> </th>
+</tr>
+</tbody>
+</table>
+
+>Clouds in Blender create the smudgy detail on the walls.
+
+>Clouds in Blender set as a Normal Map with a Color Ramp will create the holes/marks on the walls. Same as the markings on the floor tiles.
+
+## Metal Mario Reflection
+
+<img src="https://i.imgur.com/oxioZOS.png" width="300" height="515">
+
+<table class="source-tableeditor">
+<tbody>
+<tr>
+<th>Maya (?)</th>
+<th>Blender 2.8 (?)</th>
+<th>Blender 2.7 (Blender Render) Mirror Reflections Material Setting</th>
+</tr>
+<tr>
+<th> </th>
+<th> </th>
+<th> <img src="https://docs.blender.org/manual/en/2.79/_images/render_blender-render_materials_properties_mirror_panel.png" width="276" height="197"> </th>
+</tr>
+</tbody>
+</table>
+
+>Although this is not a procedural texture, I felt like it was worth noting this same exact effect can be replicated in Blender 2.79 using the Blender Render. Simply check on the Mirror setting in the material panel and it will work the same. The method to do this in Blender 2.8 and Maya will be listed when found.
+
+
+***
+
+## Ending Cake
+
+<img src="https://i.imgur.com/GWRhObl.png" width="316" height="228"> 
+
+<table class="source-tableeditor">
+<tbody>
+<tr>
+<th>Maya (sWood)</th>
+<th>Blender (Wood)</th>
+</tr>
+<tr>
+<th> <img src="https://i.imgur.com/mYTGBjJ.png" width="200" height="200"> </th>
+<th> <img src="https://docs.blender.org/manual/es/2.79/_images/render_blender-render_textures_types_procedural_wood_panel.png" width="259" height="401"> </th>
+</tr>
+</tbody>
+</table>
+
+> sWood is used to create the table texture

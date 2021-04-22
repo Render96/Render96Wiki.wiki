@@ -39,7 +39,7 @@
 **Super Smash Bros Series**
 ------
 
-[[Super Smash Bros 64]]
+[[Super Smash Bros. 64]]
 
 [[Super Smash Bros Melee]]
 

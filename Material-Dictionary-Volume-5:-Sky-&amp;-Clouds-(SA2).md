@@ -12,3 +12,6 @@
 An edited version of this image with heavier shadows and increased saturation is used in Chao Lobby.
 
 <img src="https://i.imgur.com/pZ5LnKm.png" height="350">
+
+# See also
+* [Material Dictionary Volume 5: Sky & Clouds](https://github.com/Render96/Render96Wiki/wiki/Material-Dictionary-Volume-5%3A-Sky-%26amp%3B-Clouds)

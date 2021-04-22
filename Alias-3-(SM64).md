@@ -3,11 +3,6 @@ Textures found bundled with Alias 3 are used for Super Mario 64's promotional im
 ***
 ## In-Game Textures
 
-### brickwall_1
-
-<img src="https://i.imgur.com/ULYHtEn.png" width="200" height="200">
-
-
 <table class="source-tableeditor">
 <tbody>
 <tr>
@@ -28,10 +23,6 @@ Textures found bundled with Alias 3 are used for Super Mario 64's promotional im
 >Used for the brick underneath the water
 ***
 
-### cobble_stone
-<img src="https://i.imgur.com/YgAdnHE.png" width="200" height="200">
-
-
 
 <table class="source-tableeditor">
 <tbody>
@@ -50,8 +41,74 @@ Textures found bundled with Alias 3 are used for Super Mario 64's promotional im
 </tbody>
 </table>
 
+>Only found in Beta version
 
 ***
+
+<table class="source-tableeditor">
+<tbody>
+<tr>
+<th>marble_11</th>
+<th>File Select Icon</th>
+</tr>
+<tr>
+<td> <img src="https://i.imgur.com/xB8oE7r.png" width="200" height="200"> </td>
+<th> <img src="https://i.imgur.com/d6ECqi0.png" width="64" height="32"> </th>
+</tr>
+<tr>
+<td></td>
+<th>File Select Icon</th>
+</tr>
+<tr>
+<td></td>
+<th> <img src="https://i.imgur.com/w13n93B.png" width="64" height="32"> </th>
+</tr>
+<tr>
+<td></td>
+<th>File Select Icon</th>
+</tr>
+<tr>
+<td></td>
+<th> <img src="https://i.imgur.com/ImUE4PN.png" width="32" height="32"> </th>
+</tr>
+<tr>
+<td></td>
+<th>File Select Icon</th>
+</tr>
+<tr>
+<td></td>
+<th> <img src="https://i.imgur.com/h9jjImy.png" width="32" height="32"> </th>
+</tr>
+<tr>
+<td></td>
+<th>Pillar Inside Peach's Castle</th>
+</tr>
+<tr>
+<td></td>
+<th> <img src="https://i.imgur.com/sRttb8V.png" width="32" height="64"> </th>
+</tr>
+<tr>
+<td></td>
+<th>Pillar Inside Big Boo's Haunt</th>
+</tr>
+<tr>
+<td></td>
+<th> <img src="https://i.imgur.com/VLC6LOe.png" width="32" height="64"> </th>
+</tr>
+<tr>
+<th>Rotate 180°</th>
+<th>Moving Platform In Wet Dry World</th>
+</tr>
+<tr>
+<td></td>
+<th> <img src="https://i.imgur.com/dXiBUas.png" width="32" height="32"> </th>
+</tr>
+</tbody>
+</table>
+
+
+***
+
 
 ## Textures Used In Promotional Renders
 
@@ -120,6 +177,10 @@ Textures found bundled with Alias 3 are used for Super Mario 64's promotional im
 </tr>
 </tbody>
 </table>
+
+> Perspective warp to show how brick_6 matches (provided by Princess_MtH)
+
+![](https://i.imgur.com/zU5HfMs.gif)
 
 >Although not related to Alias 3, The sky is from [[Material Dictionary Volume 5: Sky & Clouds (SM64)]] and also used for Lethal Lava Land's Skybox.
 

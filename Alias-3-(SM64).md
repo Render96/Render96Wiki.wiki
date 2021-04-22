@@ -222,3 +222,40 @@ Textures found bundled with Alias 3 are used for Super Mario 64's promotional im
 
 
 ***
+# Procedural Textures
+
+![](https://i.imgur.com/NvQxvYQ.png)
+
+* https://help.autodesk.com/view/ALIAS/2019/ENU/?guid=GUID-F6A89577-02FC-4008-9C1E-A1B7F28BE287
+
+Alias software came with these procedural textures that are used in a large amount of early 3D media. Nintendo used these for both in-game uses and promotional renders with Super Mario 64. You can still access these same exact procedurals to this day inside Maya and other Alias/Autodesk products. Blender can achieve similar looks with its own set of procedurals but they are not exactly the same. I will try to document how to use both Maya and Blender's procedurals for these textures on this page.
+
+## In-Game Procedural Texture Uses
+
+### sWood
+
+![](https://i.imgur.com/mYTGBjJ.png)
+
+* https://help.autodesk.com/view/ALIAS/2019/ENU/?guid=GUID-0BF04AC2-2DCE-4B62-AE1A-90A80485264A
+
+>This is simply known as Wood inside Blender
+
+<table class="source-tableeditor">
+<tbody>
+<tr>
+<th>Course Icon</th>
+</tr>
+<tr>
+<th> <img src="https://i.imgur.com/g6JBEVo.png" width="64" height="64"> </th>
+</tr>
+<tr>
+<th> Tick Tock Clock Entrance </th>
+</tr>
+<tr>
+<th> <img src="https://i.imgur.com/5U2OGm4.png" width="64" height="64"> </th>
+</tr>
+</tbody>
+</table>
+
+***
+

@@ -17,8 +17,8 @@
 ***
 
 # Nintendo Matches
-<details>
-  <summary>Click to expand!</summary>
+<details open>
+  <summary>Click to Hide!</summary>
 
 **Mario Series**
 ------
@@ -51,8 +51,8 @@
 
 
 # Sega Matches
-<details>
-  <summary>Click to expand!</summary>
+<details open>
+  <summary>Click to Hide!</summary>
 
 **Sonic Series**
 ------
@@ -60,8 +60,8 @@
 </details>
 
 # PC Gaming Matches
-<details>
-  <summary>Click to expand!</summary>
+<details open>
+  <summary>Click to Hide!</summary>
 
 **Valve Series**
 ------
@@ -78,8 +78,8 @@
 </details>
 
 # Rare Matches
-<details>
-  <summary>Click to expand!</summary>
+<details open>
+  <summary>Click to Hide!</summary>
 
 **Banjo Kazooie Series**
 ------
@@ -90,8 +90,8 @@
 </details>
 
 # Square Enix Matches
-<details>
-  <summary>Click to expand!</summary>
+<details open>
+  <summary>Click to Hide!</summary>
 
 **Final Fantasy Series**
 ------

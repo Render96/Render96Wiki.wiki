@@ -17,6 +17,8 @@
 ***
 
 # Nintendo Matches
+<details>
+  <summary>Click to expand!</summary>
 
 **Mario Series**
 ------
@@ -44,3 +46,5 @@
 [[Super Smash Bros. Melee]]
 
 [[Super Smash Bros. Ultimate]]
+
+</details>

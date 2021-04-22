@@ -1,4 +1,8 @@
-Textures found bundled with Alias 3 are used for Super Mario 64's promotional images and appear in the beta version. Alias software also came with procedural textures that are used as well.
+![](https://i.imgur.com/kvdjymG.jpg)
+
+Textures in the Alias Texture Library found bundled with Alias 3 are used for Super Mario 64's promotional images and appear in the beta version. Alias software also came with procedural textures that are used as well.
+
+* https://archive.org/details/alias3
 
 ***
 ## In-Game Textures

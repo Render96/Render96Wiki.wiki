@@ -18,20 +18,25 @@
 
 # Nintendo Matches
 
-**Mario**
+**Mario Series**
 ------
 
 [[Super Mario 64]]
 
-**Legend of Zelda**
+**Mario Party Series**
+------
+
+[[Mario Party 8]]
+
+**Legend of Zelda Series**
 ------
 
 [[The Legend of Zelda Ocarina of Time]]
 
-**Pokemon**
+**Pokemon Series**
 ------
 
-**Super Smash Bros**
+**Super Smash Bros Series**
 ------
 
 [[Super Smash Bros 64]]

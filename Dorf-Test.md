@@ -23,17 +23,17 @@
 **Mario Series**
 ------
 
-[[Super Mario 64]]
+* [[Super Mario 64]]
 
 **Mario Party Series**
 ------
 
-[[Mario Party 8]]
+* [[Mario Party 8]]
 
 **Legend of Zelda Series**
 ------
 
-[[The Legend of Zelda Ocarina of Time]]
+* [[The Legend of Zelda Ocarina of Time]]
 
 **Pokemon Series**
 ------
@@ -41,16 +41,16 @@
 **Super Smash Bros. Series**
 ------
 
-[[Super Smash Bros. 64]]
+* [[Super Smash Bros. 64]]
 
-[[Super Smash Bros. Melee]]
+* [[Super Smash Bros. Melee]]
 
-[[Super Smash Bros. Ultimate]]
+* [[Super Smash Bros. Ultimate]]
 
 **Other Ips**
 ------
 
-[[Pilotwings 64]]
+* [[Pilotwings 64]]
 
 </details>
 
@@ -67,7 +67,7 @@
 **Other Ips**
 ------
 
-[[Crazy Taxi]]
+* [[Crazy Taxi]]
 
 </details>
 

@@ -2,7 +2,7 @@
   
   [[Home]] |
   [[Texture Library Previews]] |
-  [[Texture Sources for Other Games]] |
+  [[Video Game Development Encyclopedia]] |
   [[Audio CD List]] |
   [[90s Renders Resources]] |
   

@@ -6,7 +6,7 @@ If you wish to find new discoveries yourself, the CD's listed here may still hav
 
 ---
 
-<img src="https://i.imgur.com/xTOcazg.png" width="700">
+![](../blob/main/media_labels/nintendo/sm64.jpg?raw=true)
 
 Company | Library | Abandonware?
 --- | --- | ---

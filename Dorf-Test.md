@@ -54,6 +54,7 @@
 
 </details>
 
+***
 
 # Sega Matches
 <details open>
@@ -70,6 +71,8 @@
 * [[Crazy Taxi]]
 
 </details>
+
+***
 
 # PC Gaming Matches
 <details open>
@@ -89,6 +92,8 @@
 
 </details>
 
+***
+
 # Rare Matches
 <details open>
   <summary>Click to Hide!</summary>
@@ -100,6 +105,8 @@
 ------
 
 </details>
+
+***
 
 # Square Enix Matches
 <details open>

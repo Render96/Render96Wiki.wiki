@@ -130,4 +130,9 @@
 **Final Fantasy Series**
 ------
 
+**Other Ips**
+------
+
+* [[Ehrgeiz: God Bless the Ring]]
+
 </details>

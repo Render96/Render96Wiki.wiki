@@ -23,3 +23,7 @@ If you wish to find new discoveries yourself, the CD's listed here may still hav
 ------
 
 [[Super Smash Bros 64]]
+
+[[Super Smash Bros Melee]]
+
+[[Super Smash Bros Ultimate]]

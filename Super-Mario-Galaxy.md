@@ -1,4 +1,5 @@
-![](../blob/main/media_labels/nintendo/smg.jpg?raw=true)
+<img src="![](../blob/main/media_labels/nintendo/smg.jpg?raw=true)" width="700">
+
 
 <img src="https://i.imgur.com/mI2etnF.png" width="700">
 

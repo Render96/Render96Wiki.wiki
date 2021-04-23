@@ -8,7 +8,7 @@ If you wish to find new discoveries yourself, the CD's listed here may still hav
 
 ## Texture CD List
 
-![](https://i.imgur.com/xTOcazg.png)
+![](https://i.imgur.com/9eiMFoi.png)
 
 Company | Library | Abandonware?
 --- | --- | ---

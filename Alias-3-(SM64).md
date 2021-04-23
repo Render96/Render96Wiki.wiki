@@ -347,8 +347,8 @@ Alias software came with these procedural textures that are used in a large amou
 <th>Blender 2.7 (Blender Render) Mirror Reflections Material Setting</th>
 </tr>
 <tr>
-<th> </th>
-<th> </th>
+<th></th>
+<th> <img src="https://i.imgur.com/MT6YKQt.png" width="283" height="331">  </th>
 <th> <img src="https://docs.blender.org/manual/en/2.79/_images/render_blender-render_materials_properties_mirror_panel.png" width="276" height="197"> </th>
 </tr>
 </tbody>

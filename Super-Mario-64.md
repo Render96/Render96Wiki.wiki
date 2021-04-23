@@ -1,4 +1,4 @@
-<img src="https://i.imgur.com/d6suV8r.png" width="500">
+<img src="https://github.com/Render96/Render96Wiki/blob/main/media_labels/nintendo/sm64.jpg" width="500" height="348">![](https://github.com/Render96/Render96Wiki/blob/main/wiki_pictures/mario_shock.png)
 
 ## Our findings are still incomplete and a ongoing process.
 

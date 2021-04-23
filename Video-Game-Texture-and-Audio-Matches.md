@@ -23,6 +23,7 @@
 ### Mario Series
 
 * [[Super Mario 64]]
+* [[Mario Kart 64]]
 * [[Super Mario Galaxy]]
 * [Super Mario Galaxy 2](https://github.com/Render96/Render96Wiki/wiki/Texture-Sources-for-Super-Mario-Galaxy-2)
 

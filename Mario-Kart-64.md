@@ -1,4 +1,4 @@
-<img src="https://i.imgur.com/lKV7HBK.png" width="500">
+<img src="https://i.imgur.com/3Ag38Ce.jpg" width="500">
 
 ## Our findings are still incomplete and a ongoing process.
 

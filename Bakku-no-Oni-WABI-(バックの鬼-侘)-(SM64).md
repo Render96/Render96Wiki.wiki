@@ -10,7 +10,7 @@ Of all the courses in Super Mario 64, Lethal Lava Land gets the most mileage out
 
 ***
 ### LEATHER 27
-<img src="https://i.imgur.com/Ec6ayCI.png" height="300">
+<img src="https://raw.githubusercontent.com/Render96/Render96Wiki/main/libraries/Bakku_no_Oni_WABI/LEATHER/27.jpg" height="300">
 
 <table>
   <tr>
@@ -19,7 +19,7 @@ Of all the courses in Super Mario 64, Lethal Lava Land gets the most mileage out
     <th align="center">Render96</th>
   </tr>
   <tr>
-    <td align="center"> <img src="https://i.imgur.com/Ec6ayCI.png" width="266" height="200"> </td>
+    <td align="center"> <img src="https://raw.githubusercontent.com/Render96/Render96Wiki/main/libraries/Bakku_no_Oni_WABI/LEATHER/27.jpg" width="266" height="200"> </td>
     <td align="center"> <img src="https://i.imgur.com/Wfckjnr.png" width="64" height="64"> </td>
     <td align="center"> <img src="https://raw.githubusercontent.com/pokeheadroom/RENDER96-HD-TEXTURE-PACK/master/gfx/textures/fire/lll_textures.05800.rgba16.png" width="200" height="200"> </td>
   </tr>
@@ -33,7 +33,7 @@ Of all the courses in Super Mario 64, Lethal Lava Land gets the most mileage out
 
 ***
 ### LEATHER 36
-<img src="https://i.imgur.com/nn30zyG.png" height="300">
+<img src="https://raw.githubusercontent.com/Render96/Render96Wiki/main/libraries/Bakku_no_Oni_WABI/LEATHER/36.jpg" height="300">
 
 <table>
   <tr>
@@ -42,7 +42,7 @@ Of all the courses in Super Mario 64, Lethal Lava Land gets the most mileage out
     <th align="center">Render96</th>
   </tr>
   <tr>
-    <td align="center"> <img src="https://i.imgur.com/nn30zyG.png" width="266" height="200"> </td>
+    <td align="center"> <img src="https://raw.githubusercontent.com/Render96/Render96Wiki/main/libraries/Bakku_no_Oni_WABI/LEATHER/36.jpg" width="266" height="200"> </td>
     <td align="center"> <img src="https://i.imgur.com/2DioXHW.png" width="64" height="64"> </td>
     <td align="center"> <img src="https://raw.githubusercontent.com/pokeheadroom/RENDER96-HD-TEXTURE-PACK/master/gfx/textures/fire/lll_textures.0A800.rgba16.png" width="200" height="200"> </td>
   </tr>
@@ -54,7 +54,7 @@ Of all the courses in Super Mario 64, Lethal Lava Land gets the most mileage out
 
 ***
 ### OTHER 09
-<img src="https://i.imgur.com/PfrpFhL.png" height="300">
+<img src="https://raw.githubusercontent.com/Render96/Render96Wiki/main/libraries/Bakku_no_Oni_WABI/OTHER/09.jpg" height="300">
 
 <table>
   <tr>
@@ -63,7 +63,7 @@ Of all the courses in Super Mario 64, Lethal Lava Land gets the most mileage out
     <th align="center">Render96</th>
   </tr>
   <tr>
-    <td align="center"> <img src="https://i.imgur.com/PfrpFhL.png" width="266" height="200"> </td>
+    <td align="center"> <img src="https://raw.githubusercontent.com/Render96/Render96Wiki/main/libraries/Bakku_no_Oni_WABI/OTHER/09.jpg" width="266" height="200"> </td>
     <td align="center"> <img src="https://i.imgur.com/2BKvaDT.png" width="64" height="64"> </td>
     <td align="center"> <img src="https://raw.githubusercontent.com/pokeheadroom/RENDER96-HD-TEXTURE-PACK/master/gfx/textures/fire/lll_textures.0A000.rgba16.png" width="200" height="200"> </td>
   </tr>
@@ -77,7 +77,7 @@ Of all the courses in Super Mario 64, Lethal Lava Land gets the most mileage out
 
 ***
 ### OTHER 12
-<img src="https://i.imgur.com/yXhviDi.png" height="300">
+<img src="https://raw.githubusercontent.com/Render96/Render96Wiki/main/libraries/Bakku_no_Oni_WABI/OTHER/12.jpg" height="300">
 
 <table>
   <tr>
@@ -86,7 +86,7 @@ Of all the courses in Super Mario 64, Lethal Lava Land gets the most mileage out
     <th align="center">Render96</th>
   </tr>
   <tr>
-    <td align="center"> <img src="https://i.imgur.com/yXhviDi.png" width="266" height="200"> </td>
+    <td align="center"> <img src="https://raw.githubusercontent.com/Render96/Render96Wiki/main/libraries/Bakku_no_Oni_WABI/OTHER/12.jpg" width="266" height="200"> </td>
     <td align="center"> <img src="https://i.imgur.com/3RvnYlE.png" width="64" height="64"> </td>
     <td align="center"> <img src="https://raw.githubusercontent.com/pokeheadroom/RENDER96-HD-TEXTURE-PACK/master/gfx/levels/lll/3.rgba16.png" width="200" height="200"> </td>
   </tr>
@@ -99,8 +99,8 @@ Of all the courses in Super Mario 64, Lethal Lava Land gets the most mileage out
 > This unused texture was found alongside textures specific to Lethal Lava Land. Aside from being a crop, it appears to have not been modified from its original source.
 
 ***
-### OTHER 39
-<img src="https://i.imgur.com/GvFqc4m.png" height="300">
+### OTHER 29
+<img src="https://raw.githubusercontent.com/Render96/Render96Wiki/main/libraries/Bakku_no_Oni_WABI/OTHER/29.jpg" height="300">
 
 <table class="source-tableeditor">
 <tbody>
@@ -110,7 +110,7 @@ Of all the courses in Super Mario 64, Lethal Lava Land gets the most mileage out
 <td align="center">Render96</td>
 </tr>
 <tr>
-<td align="center" rowspan="3"> <img src="https://i.imgur.com/GvFqc4m.png" width="266" height="200"> </td>
+<td align="center" rowspan="3"> <img src="https://raw.githubusercontent.com/Render96/Render96Wiki/main/libraries/Bakku_no_Oni_WABI/OTHER/29.jpg" width="266" height="200"> </td>
 <td align="center"> <img src="https://i.imgur.com/5k1iZE0.png" width="64" height="64"> </td>
 <td align="center"> <img src="https://raw.githubusercontent.com/pokeheadroom/RENDER96-HD-TEXTURE-PACK/master/gfx/levels/bowser_1/1.rgba16.png" width="200" height="200"> </td>
 </tr>
@@ -132,7 +132,7 @@ Of all the courses in Super Mario 64, Lethal Lava Land gets the most mileage out
 
 ***
 ### PLASTER 09
-<img src="https://i.imgur.com/oHpJl2L.png" height="300">
+<img src="https://raw.githubusercontent.com/Render96/Render96Wiki/main/libraries/Bakku_no_Oni_WABI/PLASTER/09.jpg" height="300">
 
 <table class="source-tableeditor">
 <tbody>
@@ -142,7 +142,7 @@ Of all the courses in Super Mario 64, Lethal Lava Land gets the most mileage out
 <td align="center">Render96</td>
 </tr>
 <tr>
-<td align="center" rowspan="1"> <img src="https://i.imgur.com/oHpJl2L.png" width="266" height="200"> </td>
+<td align="center" rowspan="1"> <img src="https://raw.githubusercontent.com/Render96/Render96Wiki/main/libraries/Bakku_no_Oni_WABI/PLASTER/09.jpg" width="266" height="200"> </td>
 <td align="center"> <img src="https://i.imgur.com/ghFvZRd.png" width="64" height="64"> </td>
 <td align="center"> <img src="https://raw.githubusercontent.com/pokeheadroom/RENDER96-HD-TEXTURE-PACK/master/gfx/textures/fire/lll_textures.03000.rgba16.png" width="200" height="200"> </td>
 </tr>
@@ -155,7 +155,7 @@ Of all the courses in Super Mario 64, Lethal Lava Land gets the most mileage out
 
 ***
 ### PLASTER 15
-<img src="https://i.imgur.com/IjiCPDH.png" height="300">
+<img src="https://raw.githubusercontent.com/Render96/Render96Wiki/main/libraries/Bakku_no_Oni_WABI/PLASTER/15.jpg" height="300">
 
 <table class="source-tableeditor">
 <tbody>
@@ -165,7 +165,7 @@ Of all the courses in Super Mario 64, Lethal Lava Land gets the most mileage out
 <td align="center">Render96</td>
 </tr>
 <tr>
-<td align="center" rowspan="3"> <img src="https://i.imgur.com/IjiCPDH.png" width="266" height="200"> </td>
+<td align="center" rowspan="3"> <img src="https://raw.githubusercontent.com/Render96/Render96Wiki/main/libraries/Bakku_no_Oni_WABI/PLASTER/15.jpg" width="266" height="200"> </td>
 <td align="center"> <img src="https://i.imgur.com/bXM3pZV.png" width="64" height="64"> </td>
 <td align="center"> <img src="https://raw.githubusercontent.com/pokeheadroom/RENDER96-HD-TEXTURE-PACK/master/gfx/textures/grass/wf_textures.04000.rgba16.png" width="200" height="200"> </td>
 </tr>
@@ -187,7 +187,7 @@ Of all the courses in Super Mario 64, Lethal Lava Land gets the most mileage out
 
 ***
 ### STONE 3
-<img src="https://i.imgur.com/XnqFxeB.png" height="300">
+<img src="https://raw.githubusercontent.com/Render96/Render96Wiki/main/libraries/Bakku_no_Oni_WABI/STONE/03.jpg" height="300">
 
 <table class="source-tableeditor">
 <tbody>
@@ -197,7 +197,7 @@ Of all the courses in Super Mario 64, Lethal Lava Land gets the most mileage out
 <td align="center">Render96</td>
 </tr>
 <tr>
-<td align="center" rowspan="1"> <img src="https://i.imgur.com/XnqFxeB.png" width="266" height="200"> </td>
+<td align="center" rowspan="1"> <img src="https://raw.githubusercontent.com/Render96/Render96Wiki/main/libraries/Bakku_no_Oni_WABI/STONE/03.jpg" width="266" height="200"> </td>
 <td align="center"> <img src="https://i.imgur.com/rc40XGe.png" width="64" height="64"> </td>
 <td align="center"> <img src="https://raw.githubusercontent.com/pokeheadroom/RENDER96-HD-TEXTURE-PACK/master/gfx/textures/fire/lll_textures.02000.rgba16.png" width="200" height="200"> </td>
 </tr>
@@ -210,7 +210,7 @@ Of all the courses in Super Mario 64, Lethal Lava Land gets the most mileage out
 
 ***
 ### STONE 18
-<img src="https://i.imgur.com/uRAXpv8.png" height="300">
+<img src="https://raw.githubusercontent.com/Render96/Render96Wiki/main/libraries/Bakku_no_Oni_WABI/STONE/18.jpg" height="300">
 
 <table class="source-tableeditor">
 <tbody>
@@ -220,7 +220,7 @@ Of all the courses in Super Mario 64, Lethal Lava Land gets the most mileage out
 <td align="center">Render96</td>
 </tr>
 <tr>
-<td align="center" rowspan="5"> <img src="https://i.imgur.com/uRAXpv8.png" width="266" height="200"> </td>
+<td align="center" rowspan="5"> <img src="https://raw.githubusercontent.com/Render96/Render96Wiki/main/libraries/Bakku_no_Oni_WABI/STONE/18.jpg" width="266" height="200"> </td>
 <td align="center"> <img src="https://i.imgur.com/kraXqzy.png" width="64" height="64"> </td>
 <td align="center"> <img src="https://raw.githubusercontent.com/pokeheadroom/RENDER96-HD-TEXTURE-PACK/master/gfx/textures/grass/wf_textures.04800.rgba16.png" width="200" height="200"</td>
 </tr>

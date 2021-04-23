@@ -60,7 +60,7 @@ Q Up Arts | [[The Denny Jaeger Private Collection Vol. 1]] | No
 Rarefaction | [A Poke in the Ear with a Sharp Stick (SDII)](../blob/main/pdfs/A%20Poke%20in%20the%20Ear%20with%20a%20Sharp%20Stick%20(SDII)%20Index.pdf) | No
 Roland | [[L-CD702 Orchestral Family Vol. 1]] | No
 Sound Ideas | [Series 1000](../blob/main/pdfs/Sound%20Ideas%20Series%201000.pdf) | No
-Sound Ideas | [Series 6000](../blob/main/pdfs/Sound%20Ideas%20Series%206000.pdf) | No
+Sound Ideas | [[Series 6000]] | No
 Sound Ideas | [Warner Bros. SFX Library](../blob/main/pdfs/Warner%20Bros.%20SFX%20Library.pdf) | No
 Sound Ideas | [Universal Studios SFX Library](../blob/main/pdfs/Universal%20Studios%20SFX%20Library.pdf) | No
 Spectrasonics | [[Bass Legends Disc 1]] | No

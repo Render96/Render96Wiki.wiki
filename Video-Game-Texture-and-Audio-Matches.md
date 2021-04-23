@@ -16,37 +16,31 @@
 
 ***
 
-# Nintendo Matches
+## Nintendo Matches
 <details open>
   <summary>Click to Hide!</summary>
 
-**Mario Series**
-------
+### Mario Series
 
 * [[Super Mario 64]]
 * [[Super Mario Galaxy]]
 * [Super Mario Galaxy 2](https://github.com/Render96/Render96Wiki/wiki/Texture-Sources-for-Super-Mario-Galaxy-2)
 
-**Mario Kart Series**
-------
+### Mario Kart Series
 
 * [[Mario Kart Wii]]
 
-**Mario Party Series**
-------
+### Mario Party Series
 
 * [[Mario Party 8]]
 
-**Legend of Zelda Series**
-------
+### Legend of Zelda Series
 
 * [[The Legend of Zelda Ocarina of Time]]
 
-**Pokemon Series**
-------
+### Pokemon Series
 
-**Super Smash Bros. Series**
-------
+### Super Smash Bros. Series
 
 * [[Super Smash Bros. 64]]
 
@@ -54,8 +48,7 @@
 
 * [[Super Smash Bros. Ultimate]]
 
-**Other Ips**
-------
+### Other Nintendo IP's
 
 * [[3D Challenge (Unreleased Tech Demo)]]
 
@@ -67,71 +60,65 @@
 
 ***
 
-# Sega Matches
+## Sega Matches
 <details open>
   <summary>Click to Hide!</summary>
 
-**Sonic Series**
-------
+### Sonic Series
+
 * [Sonic Adventure](https://github.com/PrincessMtH/sonic-adventure-textures/wiki)  (*sonic-adventure-textures wiki by PrincessMtH*)
 * [[Sonic Adventure DX]]
 * [[Sonic Adventure 2]]
 
-**Crazy Taxi Series**
-------
+### Crazy Taxi Series
+
 
 * [[Crazy Taxi]]
 
-**Other Ips**
-------
+### Other Sega IP's
 
 </details>
 
 ***
 
-# PC Gaming Matches
+## PC Gaming Matches
 <details open>
   <summary>Click to Hide!</summary>
 
-**Valve Series**
+### Valve Games
 ------
 
-**ID Software Series**
+### ID Software Games
 ------
 
-**Gearbox Series**
+### Gearbox Games
 ------
 
-**Bethesda Series**
-------
+### Bethesda Games
 
 </details>
 
 ***
 
-# Rare Matches
+## Rare Matches
 <details open>
   <summary>Click to Hide!</summary>
 
-**Banjo Kazooie Series**
-------
+### Banjo Kazooie Series
 
-**Donkey Kong Series**
-------
+### Donkey Kong Series
 
 </details>
 
 ***
 
-# Square Enix Matches
+## Square Enix Matches
 <details open>
   <summary>Click to Hide!</summary>
 
-**Final Fantasy Series**
-------
+### Final Fantasy Series
 
-**Other Ips**
-------
+### Other Square Enix IP's
 
 * [[Ehrgeiz: God Bless the Ring]]
 

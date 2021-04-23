@@ -1,5 +1,3 @@
-![](../blob/main/media_labels/nintendo/sm64.jpg?raw=true)
-
 ## Our findings are still incomplete and a ongoing process.
 
 If you wish to find new discoveries yourself, the CD's listed here may still have matches we didn't notice. Any releases in the Sozaijiten series after Volume 9 is unlikely to contain matches for Super Mario 64, but are likely to be used in other games made afterwards. Super Mario 64 began development in September, 1994, while all of the CD's found to have matches date back to around that same time with most originating from Japan, so there's potential in anything close to that time period or region.
@@ -7,6 +5,10 @@ If you wish to find new discoveries yourself, the CD's listed here may still hav
 >These findings are unrelated to the gigaleaks and began on a mere Google search of "Texture CD 1994" translated to Japanese and a lot of luck.
 
 ---
+
+## Texture CD List
+
+![](https://i.imgur.com/xTOcazg.png)
 
 Company | Library | Abandonware?
 --- | --- | ---
@@ -34,9 +36,8 @@ Nintendo | [[Nintendo Asset Libraries (SM64)]] | N/A
 
 ------
 
-### If you want to see an example on how these audio findings are being used check out the [Render96 Audio Spreadsheet](https://docs.google.com/spreadsheets/d/1HB6RZmMlAcXAmR2IsTtpD7jrIylTjoCoRf0qfAICYik/edit?usp=sharing)
+## Audio CD List
 
----
 Company | Library | Abandonware?
 --- | --- | ---
 AKAI | [[CD-ROM Sound Library Vol. 1 XL]] | No
@@ -69,7 +70,10 @@ Korg | [01R/W](../blob/main/pdfs/01RW_OM_E3.pdf)
 Roland | [JD-900](../blob/main/pdfs/JD-990_OM.pdf)
 Roland | [SC-88](../blob/main/pdfs/SC-88_OM.pdf)
 
+
 <img src="https://i.imgur.com/dvntX30.png" width="700">
+
+### If you want to see an example on how these audio findings are being used check out the [Render96 Audio Spreadsheet](https://docs.google.com/spreadsheets/d/1HB6RZmMlAcXAmR2IsTtpD7jrIylTjoCoRf0qfAICYik/edit?usp=sharing)
 
 ***
 ### If you want to see an example of how we use these texture findings, check out the [Render96 HD Texture Pack.](https://github.com/pokeheadroom/RENDER96-HD-TEXTURE-PACK)

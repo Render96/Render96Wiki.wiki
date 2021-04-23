@@ -79,6 +79,8 @@ Roland | [SC-88](../blob/main/pdfs/SC-88_OM.pdf)
 
 ### If you want to see an example on how these audio findings are being used check out the [Render96 Audio Spreadsheet](https://docs.google.com/spreadsheets/d/1HB6RZmMlAcXAmR2IsTtpD7jrIylTjoCoRf0qfAICYik/edit?usp=sharing)
 
+***
+
 ## Extra Pages
 
 * [[Fast64 Guides]]
@@ -89,4 +91,3 @@ Roland | [SC-88](../blob/main/pdfs/SC-88_OM.pdf)
 
 > Gallery for promotional images created for Super Mario 64
 
-***

@@ -348,14 +348,17 @@ Alias software came with these procedural textures that are used in a large amou
 </tr>
 <tr>
 <th></th>
-<th> <img src="https://i.imgur.com/MT6YKQt.png" width="283" height="331">  </th>
+<th> </th>
 <th> <img src="https://docs.blender.org/manual/en/2.79/_images/render_blender-render_materials_properties_mirror_panel.png" width="276" height="197"> </th>
 </tr>
 </tbody>
 </table>
 
->Although this is not a procedural texture, I felt like it was worth noting this same exact effect can be replicated in Blender 2.79 using the Blender Render. Simply check on the Mirror setting in the material panel and it will work the same. The method to do this in Blender 2.8 and Maya will be listed when found.
+>Although this is not a procedural texture, I felt like it was worth noting this same exact effect can be replicated in Blender 2.79 using the Blender Render. Simply check on the Mirror setting in the material panel and it will work the same.
 
+>In Blender 2.8 setting the Metallic slider to 1.000 in a Principled BSDF material will create a reflective look similar to this render but it will not recreate the same lighting. Both Eevee and Cycles lack the ability to produce the same lighting as early 3D programs did and need proper node set-ups to achieve similar results. Blender Render found in Blender 2.79 and below will recreate the look exactly the same.
+
+>Maya should have the ability to recreate this but the right settings need to be documented.
 
 ***
 

@@ -13,5 +13,5 @@ https://www.sound-ideas.com/Product/42/The-Original-General-Series-6000-Sound-Ef
 Usage In game | Origin 
 --- | ---
 Death | [Sound Ideas, Series 6000, Animal, Creature - Large Animal Death Scream](https://soundideas.sourceaudio.com/#!details?id=7620195)
-Inhale [test](https://static.wikia.nocookie.net/soundeffects/images/3/31/Sound_Ideas%2C_CARTOON%2C_BREATHE_-_BIG_INHALE_THROUGH_MOUTH.ogg/revision/latest?cb=20161111153736)
+Inhale | [test](https://static.wikia.nocookie.net/soundeffects/images/3/31/Sound_Ideas%2C_CARTOON%2C_BREATHE_-_BIG_INHALE_THROUGH_MOUTH.ogg/revision/latest?cb=20161111153736)
 

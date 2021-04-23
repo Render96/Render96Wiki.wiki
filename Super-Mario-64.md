@@ -36,7 +36,7 @@ ImageCELs | [[ImageCELs CD-ROM (SM64)]] (Needs to be found)| Yes
 Photodisc| [[Photodisc Volume 8 Backgrounds & Objects (SM64)]]| No
 Nintendo | [[Nintendo Asset Libraries (SM64)]] | N/A
 
-### If you want to see an example of how we use these texture findings, check out the [Render96 HD Texture Pack.](https://github.com/pokeheadroom/RENDER96-HD-TEXTURE-PACK)
+#### If you want to see an example of how we use these texture findings, check out the [Render96 HD Texture Pack.](https://github.com/pokeheadroom/RENDER96-HD-TEXTURE-PACK)
 
 ------
 

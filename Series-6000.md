@@ -46,4 +46,20 @@ Usage In game | Origin
 --- | ---
 Cock | [Sound Ideas, Series 6000, Tank, Military - Sherman Tank: Gun Breech: Open](https://soundideas.sourceaudio.com/#!details?id=7613918)
 Crank | [Sound Ideas, Series 6000, Winch - Chain Pulled By Winch 2](https://soundideas.sourceaudio.com/#!details?id=7615136)
-Fire | [Sound Ideas, Series 6000, Gun, Tank - Howitzer: Single Shot 3](https://soundideas.sourceaudio.com/#!details?id=7615136)
+Fire | [Sound Ideas, Series 6000, Gun, Tank - Howitzer: Single Shot 3](https://soundideas.sourceaudio.com/#!details?id=7615739)
+Rise/Turn | [Sound Ideas, Series 6000, Industry, Hydraulic - Electric Hydraulic Machine: Up Full, Factory](https://soundideas.sourceaudio.com/#!details?id=7615201)
+
+## Doors
+Usage In game | Origin 
+--- | ---
+Metal Close | [Sound Ideas, Series 6000, Door, Wood - Close 4](https://www.audiomicro.com/close-wood-doors-door-royalty-free-stock-music-966210)
+Metal Open | [Sound Ideas, Series 6000, Door, Dungeon - Dungeon Door: Light Close And Latch, Castle](https://soundideas.sourceaudio.com/#!details?id=7617577)
+Wood Open | [Sound Ideas, Series 6000, Door, Wood - Open 4](https://www.audiomicro.com/open-wood-doors-door-royalty-free-stock-music-966208)
+
+## Water 
+Usage In game | Origin 
+--- | ---
+Bubbles | [Sound Ideas, Series 6000, Bubbles, Water](https://soundideas.sourceaudio.com/#!details?id=7618754)
+Swimming | [Sound Ideas, Series 6000, Bubbles, Underwater - Steady Underwater Bubbles](https://soundideas.sourceaudio.com/#!details?id=7618762)
+Tide | [Sound Ideas, Series 6000, Water, Bubbles - Swirling Bubbles](https://soundideas.sourceaudio.com/#!details?id=7618750)
+

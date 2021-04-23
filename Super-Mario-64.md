@@ -16,7 +16,7 @@ Company | Library | Abandonware?
 --- | --- | ---
 A&P CO-ORDINATOR | [[Bakku no Oni WABI (バックの鬼 侘) (SM64)]] | [Yes](https://archive.org/details/bakku-no-oni-wabi.-7z)
 A&P CO-ORDINATOR | [[Bakku no Oni SABI (バックの鬼寂) (SM64)]] | [Yes](https://archive.org/details/bakku-no-oni-sabi.-7z)
-Alias Research | [[Alias/3 (SM64)]] | Yes
+Alias Research | [[Alias/3 (SM64)]] (Source textures for the renders!) | Yes
 Datacraft | [[Material Dictionary Volume 1: Textures & Stones (SM64)]] | No
 Datacraft | [[Material Dictionary Volume 2: Paper, Cloth & Wood (SM64)]] | No
 Datacraft | [[Material Dictionary Volume 3: Metal & Rust (SM64)]] | No

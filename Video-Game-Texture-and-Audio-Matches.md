@@ -8,7 +8,7 @@
 
 ***
 
-**Frequently used textures without a home**
+**Special Pages**
 
 * [[cobble_stone (The Texture of your Childhood)]] **(Found)**
 

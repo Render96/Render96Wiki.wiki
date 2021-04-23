@@ -9,9 +9,41 @@ https://www.sound-ideas.com/Product/42/The-Original-General-Series-6000-Sound-Ef
 
 [PDF of the Series 6000](../blob/main/pdfs/Sound%20Ideas%20Series%206000.pdf)
 
+# Actors
+
 ## Bowser
 Usage In game | Origin 
 --- | ---
 Death | [Sound Ideas, Series 6000, Animal, Creature - Large Animal Death Scream](https://soundideas.sourceaudio.com/#!details?id=7620195)
-Inhale | [test](https://static.wikia.nocookie.net/soundeffects/images/3/31/Sound_Ideas%2C_CARTOON%2C_BREATHE_-_BIG_INHALE_THROUGH_MOUTH.ogg/revision/latest?cb=20161111153736)
+Laugh | [Sound Ideas, Series 6000, Human, Laugh - Comical Laugh: Male](https://soundideas.sourceaudio.com/#!details?id=7615363)
 
+## Penguin
+Usage In game | Origin 
+--- | ---
+Walk| [Sound Ideas, Series 6000, Alarm, Car - Set Car Alarm, Auto](https://soundideas.sourceaudio.com/#!details?id=7620267)
+
+## Misc Npcs
+Usage In game | Origin 
+--- | ---
+Swoop | [Sound Ideas, Series 6000, Bird, Hawk - Calls, Animal Birds](https://soundideas.sourceaudio.com/#!details?id=7619032)
+Boo Laugh | [Sound Ideas, Series 6000, Human, Laugh - Comical Laugh: Male](https://soundideas.sourceaudio.com/#!details?id=7615363)
+Chain Chomp Bark | [Sound Ideas, Series 6000, Dog, Rottweiler - Medium Dog, Barking, Animal](https://soundideas.sourceaudio.com/#!details?id=7620192)
+Klepto | [Sound Ideas, Series 6000, Bird, Goose - Buff Goose: Calling, Geese, Animal 1](https://soundideas.sourceaudio.com/#!details?id=7619037)
+Piranha Plant | [Sound Ideas, Series 6000, Human, Sigh - Sigh: Female 1](https://soundideas.sourceaudio.com/#!details?id=7615323)
+
+# Environment
+
+## Birds
+Usage In game | Origin 
+--- | ---
+Call 1 | [Sound Ideas, Series 6000, Bird, Skylark - Singing, Animal](https://soundideas.sourceaudio.com/#!details?id=7618998)
+Call 2 | [Sound Ideas, Series 6000, Bird, Budgies - Ambience: Various Calls](https://soundideas.sourceaudio.com/#!details?id=7619054)
+Call 3 | [Sound Ideas, Series 6000, Bird, Canaries - Ambience: Various Calls, Canary](https://soundideas.sourceaudio.com/#!details?id=7619053)
+Crickets | [Sound Ideas, Series 6000, Bird, Nightingale - Singing, Animal](https://soundideas.sourceaudio.com/#!details?id=7619020)
+
+## Cannon
+Usage In game | Origin 
+--- | ---
+Cock | [Sound Ideas, Series 6000, Tank, Military - Sherman Tank: Gun Breech: Open](https://soundideas.sourceaudio.com/#!details?id=7613918)
+Crank | [Sound Ideas, Series 6000, Winch - Chain Pulled By Winch 2](https://soundideas.sourceaudio.com/#!details?id=7615136)
+Fire | [Sound Ideas, Series 6000, Gun, Tank - Howitzer: Single Shot 3](https://soundideas.sourceaudio.com/#!details?id=7615136)

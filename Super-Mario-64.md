@@ -36,6 +36,8 @@ ImageCELs | [[ImageCELs CD-ROM (SM64)]] (Needs to be found)| Yes
 Photodisc| [[Photodisc Volume 8 Backgrounds & Objects (SM64)]]| No
 Nintendo | [[Nintendo Asset Libraries (SM64)]] | N/A
 
+### If you want to see an example of how we use these texture findings, check out the [Render96 HD Texture Pack.](https://github.com/pokeheadroom/RENDER96-HD-TEXTURE-PACK)
+
 ------
 
 ## Audio CD List (Matches not listed currently, only CD's used)
@@ -77,5 +79,14 @@ Roland | [SC-88](../blob/main/pdfs/SC-88_OM.pdf)
 
 ### If you want to see an example on how these audio findings are being used check out the [Render96 Audio Spreadsheet](https://docs.google.com/spreadsheets/d/1HB6RZmMlAcXAmR2IsTtpD7jrIylTjoCoRf0qfAICYik/edit?usp=sharing)
 
+## Extra Pages
+
+* [[Fast64 Guides]]
+
+> Guides for creating custom content in Super Mario 64.
+
+* [[SM64 Render Gallery (Highest Quality Known)]]
+
+> Gallery for promotional images created for Super Mario 64
+
 ***
-### If you want to see an example of how we use these texture findings, check out the [Render96 HD Texture Pack.](https://github.com/pokeheadroom/RENDER96-HD-TEXTURE-PACK)

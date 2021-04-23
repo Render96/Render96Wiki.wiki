@@ -358,6 +358,8 @@ Alias software came with these procedural textures that are used in a large amou
 
 >In Blender 2.8 setting the Metallic slider to 1.000 in a Principled BSDF material will create a reflective look similar to this render but it will not recreate the same lighting. Both Eevee and Cycles lack the ability to produce the same lighting as early 3D programs did and need proper node set-ups to achieve similar results. Blender Render found in Blender 2.79 and below will recreate the look exactly the same.
 
+> See the [[How to Achieve 90s Render look in Blender 2.8]] page which details a node set-up to get similar results as Blender 2.79 Blender Render lighting inside Blender 2.8.
+
 >Maya should have the ability to recreate this but the right settings need to be documented.
 
 ***

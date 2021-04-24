@@ -7,3 +7,17 @@ If you wish to find new discoveries yourself, the CD's listed here may still hav
 >These findings are unrelated to the gigaleaks and began on a mere Google search of "Texture CD 1994" translated to Japanese and a lot of luck.
 
 ---
+
+Company | Library | Abandonware?
+--- | --- | ---
+Alias Research | [[Alias/3 (MK64)]] (Source textures for the renders!) | Yes
+Datacraft | [[Material Dictionary Volume 1: Textures & Stones (MK64)]] | No
+Datacraft | [[Material Dictionary Volume 2: Paper, Cloth & Wood (MK64)]] | No
+Datacraft | [[Material Dictionary Volume 6: Four Seasons・Nature (MK64)]] | No
+Dizain | [[VisualDisk N-3: Mountains (MK64)]] | Yes
+Dizain | [[VisualDisk M-2: Metals (MK64)]] | Yes
+Dizain | [[VisualDisk M-4: Wood (MK64)]] | Yes
+Dizain | [[VisualDisk M-6: Sand (MK64)]] (Needs to be found)| Yes
+Dizain | [[VisualDisk M-9: Tiles (MK64)]] (Needs to be found)| Yes
+Photodisc| [[Photodisc Volume 8 Backgrounds & Objects (MK64)]]| No
+Nintendo | [[Nintendo Asset Libraries (MK64)]] | N/A

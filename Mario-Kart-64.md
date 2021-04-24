@@ -1,4 +1,4 @@
-<img src="https://i.imgur.com/3Ag38Ce.jpg" width="500">![](https://i.imgur.com/0ThIfPv.png)
+<img src="https://i.imgur.com/3Ag38Ce.jpg" width="500"> ![](https://i.imgur.com/54gO0rw.gif)
 
 ## Our findings are still incomplete and a ongoing process.
 

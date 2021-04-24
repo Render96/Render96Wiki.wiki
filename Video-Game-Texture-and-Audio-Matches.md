@@ -127,7 +127,10 @@
 
 ---
 
-**Miscellaneous other findings**
+## Other Game Matches
+<details open>
+  <summary>Click to Hide!</summary>
 
-* Box art textures
-* Instruction manual textures
+* [[Mischief Makers]]
+
+</details>

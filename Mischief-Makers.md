@@ -1,0 +1,44 @@
+<img src="https://i.imgur.com/moMBpWA.jpg" width="321" height="450"> ![](https://i.imgur.com/h8tjQti.gif)
+
+>Shake! Shake!
+
+Released in 1997 on the Nintendo 64, Mischief Makers is a fairly good action platforming game created by Treasure Ltd. who also made games such as Gunstar Hero's and Wario World. This game likes to use a few images from the Sozaijiten series for its textures.  
+
+---
+
+## Texture CD List
+
+Company | Library | Abandonware?
+--- | --- | ---
+Alias Research | [[Alias/3 (Mischief Makers)]] | Yes
+Datacraft | [[Material Dictionary Volume 8: Walls & Soils (Mischief Makers)]] | No
+
+
+***
+
+
+To fill out this empty space I'm just gonna throw a bunch of cool art here.
+
+### Trouble Shooting! (Mischief Makers Art Book)
+
+<img src="https://i.imgur.com/JW3FOkH.jpg" width="333" height="500">
+
+* https://archive.org/details/troubleshooting_202002
+
+> Art book for Tetsuhiko Kikuchis drawings done during the development of the game.
+
+### Yuke Yu !! Trouble Makers Official Challenge Book
+
+![](https://i.imgur.com/HZUe5dt.jpg)
+
+> A strategy guide for the game released only in Japan. It contains some rare images of the models used to create the sprites. I haven't found a scan online but I will gladly link one if it exists.
+
+<img src="https://i.imgur.com/LdapNoN.jpg" width="500" height="406">
+
+>Source of image: https://twitter.com/Thdark101/status/1375587705883664384?s=20
+
+### Mischief Makers Manual (US Version)
+
+<img src="https://i.imgur.com/Nps1UwY.jpg" width="273" height="400">
+
+* https://www.gamesdatabase.org/Media/SYSTEM/Nintendo_N64//Manual/formated/Mischief_Makers_-_1997_-_Nintendo.pdf

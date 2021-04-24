@@ -42,3 +42,11 @@ To fill out this empty space I'm just gonna throw a bunch of cool art here.
 <img src="https://i.imgur.com/Nps1UwY.jpg" width="273" height="400">
 
 * https://www.gamesdatabase.org/Media/SYSTEM/Nintendo_N64//Manual/formated/Mischief_Makers_-_1997_-_Nintendo.pdf
+
+### Artwork Scan Gallery
+
+<img src="https://i.imgur.com/nj1KoBD.jpg" width="300" height="300">
+
+* https://videogameartarchive.com/tagged/mischief-makers
+
+> A gallery of the artwork for the game

@@ -2,7 +2,7 @@
 
 >Shake! Shake!
 
-Released in 1997 on the Nintendo 64, Mischief Makers is a fairly good action platforming game created by Treasure Ltd. who also made games such as Gunstar Hero's and Wario World. This game likes to use a few images from the Sozaijiten series for its textures.  
+Released in 1997 on the Nintendo 64, Mischief Makers is a fairly good action platforming game created by Treasure Ltd. who also made games such as Gunstar Heroes and Wario World. This game likes to use a few images from the Sozaijiten series for its textures.  
 
 ---
 

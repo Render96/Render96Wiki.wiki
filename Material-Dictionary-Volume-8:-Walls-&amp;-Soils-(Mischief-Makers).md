@@ -1,6 +1,6 @@
 ![](https://i.imgur.com/yqZl309.gif)
 
-* https://www.sozaijiten.com/cdrom/sozaijiten.asp?vol=8
+* http://www.sozaijiten.com/cdrom/sozaijiten.asp?vol=8
 
 
 ***

@@ -1,5 +1,5 @@
 # MIXA PRO Vol.1: Scenery of the World
->Cover image needed.
+<img src="https://github.com/Render96/Render96Wiki/blob/main/media_labels/texture_libraries/mixa_pro_vol1.jpg">
 
 ---
 

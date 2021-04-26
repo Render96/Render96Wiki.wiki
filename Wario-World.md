@@ -13,4 +13,4 @@ Company | Library | Abandonware?
 --- | --- | ---
 Alias Research | [[Alias/3 (Wario World)]] | Yes
 Datacraft | [[Sozaijiten Volume 5: Sky & Clouds (Wario World)]] | No
-Datacraft | [[Material Dictionary Volume 8: Walls & Soils (Wario World)]] | No
+Datacraft | [[Sozaijiten Volume 8: Walls & Soils (Wario World)]] | No

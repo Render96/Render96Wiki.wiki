@@ -6,7 +6,7 @@
 
 Company | Library | Abandonware?
 --- | --- | ---
-Datacraft | [[Material Dictionary Volume 21: Space/Planets (SMG)]] | No
+Datacraft | [[Sozaijiten Volume 21: Space/Planets (SMG)]] | No
 
 
 <img src="https://i.imgur.com/mI2etnF.png" width="700">

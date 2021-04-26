@@ -11,7 +11,7 @@ Released in 1997 on the Nintendo 64, Mischief Makers is a fairly good action pla
 Company | Library | Abandonware?
 --- | --- | ---
 ? | [[Procedural Textures (Mischief Makers)]] | Yes
-Datacraft | [[Material Dictionary Volume 8: Walls & Soils (Mischief Makers)]] | No
+Datacraft | [[Sozaijiten Volume 8: Walls & Soils (Mischief Makers)]] | No
 
 
 ***

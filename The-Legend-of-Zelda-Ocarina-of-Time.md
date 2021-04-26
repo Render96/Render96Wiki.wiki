@@ -4,6 +4,6 @@ This game shares texture sources with Super Mario 64. Not much texture research 
 
 Company | Library | Abandonware?
 --- | --- | ---
-Datacraft | [[Material Dictionary Volume 1: Textures & Stones (OOT)]] | No
-Datacraft | [[Material Dictionary Volume 2: Paper, Cloth & Wood (OOT)]] | No
+Datacraft | [[Sozaijiten Volume 1: Textures & Stones (OOT)]] | No
+Datacraft | [[Sozaijiten Volume 2: Paper, Cloth & Wood (OOT)]] | No
 UNKNOWN | [[UNKNOWN (OOT)]] | UNKNOWN

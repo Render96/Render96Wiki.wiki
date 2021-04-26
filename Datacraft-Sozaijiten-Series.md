@@ -16,9 +16,9 @@
 
 **Nintendo 64**
  
-* [[Super Smash Bros.]]
+* [[Super Smash Bros. 64]]
 * The Legend of Zelda: Majora's Mask
-* [[The Legend of Zelda: Ocarina of Time]]
+* [[The Legend of Zelda Ocarina of Time]]
 
 ---
 

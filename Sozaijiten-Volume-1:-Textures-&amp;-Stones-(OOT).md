@@ -1,4 +1,4 @@
-# Material Dictionary Volume 1: Textures & Stones
+
 
 ![](https://www.suruga-ya.jp/database/pics_light/game/145044026.jpg)
 

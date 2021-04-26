@@ -1,4 +1,3 @@
-# Material Dictionary Volume 5: Sky & Clouds
 
 <img src="https://i.imgur.com/ZpMAVXi.jpg" height="380">
 

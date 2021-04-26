@@ -18,12 +18,12 @@ Company | Library | Abandonware?
 A&P CO-ORDINATOR | [[Bakku no Oni WABI (バックの鬼 侘) (SM64)]] | [Yes](https://archive.org/details/bakku-no-oni-wabi.-7z)
 A&P CO-ORDINATOR | [[Bakku no Oni SABI (バックの鬼寂) (SM64)]] | [Yes](https://archive.org/details/bakku-no-oni-sabi.-7z)
 Alias Research | [[Alias/3 (SM64)]] (Source textures for the renders!) | Yes
-Datacraft | [[Material Dictionary Volume 1: Textures & Stones (SM64)]] | No
-Datacraft | [[Material Dictionary Volume 2: Paper, Cloth & Wood (SM64)]] | No
-Datacraft | [[Material Dictionary Volume 3: Metal & Rust (SM64)]] | No
-Datacraft | [[Material Dictionary Volume 5: Sky & Clouds (SM64)]] | No
-Datacraft | [[Material Dictionary Volume 6: Four Seasons・Nature (SM64)]] | No
-Datacraft | [[Material Dictionary Volume 9: Paints / Pastel (SM64)]] | No
+Datacraft | [[Sozaijiten Volume 1: Textures & Stones (SM64)]] | No
+Datacraft | [[Sozaijiten Volume 2: Paper, Cloth & Wood (SM64)]] | No
+Datacraft | [[Sozaijiten Volume 3: Metal & Rust (SM64)]] | No
+Datacraft | [[Sozaijiten Volume 5: Sky & Clouds (SM64)]] | No
+Datacraft | [[Sozaijiten Volume 6: Four Seasons・Nature (SM64)]] | No
+Datacraft | [[Sozaijiten Volume 9: Paints / Pastel (SM64)]] | No
 Dizain | [[VisualDisk N-1: Oceans (SM64)]] | Yes
 Dizain | [[VisualDisk N-2: Clouds (SM64)]] | Yes
 Dizain | [[VisualDisk N-3: Mountains (SM64)]] | Yes

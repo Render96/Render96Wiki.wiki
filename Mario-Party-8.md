@@ -4,4 +4,4 @@
 
 Company | Library | Abandonware?
 --- | --- | ---
-Datacraft | [[Material Dictionary Volume 5: Sky & Clouds (MP8)]] | No
+Datacraft | [[Sozaijiten Volume 5: Sky & Clouds (MP8)]] | No

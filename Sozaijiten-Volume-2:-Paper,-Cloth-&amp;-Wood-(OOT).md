@@ -1,4 +1,4 @@
-# Material Dictionary Volume 2: Paper, Cloth & Wood
+
 
 <img src="https://i.imgur.com/uIX33H4.jpg" width="450" height="432">
 

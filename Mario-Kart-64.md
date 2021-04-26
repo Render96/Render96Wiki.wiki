@@ -11,9 +11,9 @@ If you wish to find new discoveries yourself, the CD's listed here may still hav
 Company | Library | Abandonware?
 --- | --- | ---
 Alias Research | [[Alias/3 (MK64)]] (Source textures for the renders!) | Yes
-Datacraft | [[Material Dictionary Volume 1: Textures & Stones (MK64)]] | No
-Datacraft | [[Material Dictionary Volume 2: Paper, Cloth & Wood (MK64)]] | No
-Datacraft | [[Material Dictionary Volume 6: Four Seasons・Nature (MK64)]] | No
+Datacraft | [[Sozaijiten Volume 1: Textures & Stones (MK64)]] | No
+Datacraft | [[Sozaijiten Volume 2: Paper, Cloth & Wood (MK64)]] | No
+Datacraft | [[Sozaijiten Volume 6: Four Seasons・Nature (MK64)]] | No
 Dizain | [[VisualDisk N-3: Mountains (MK64)]] | Yes
 Dizain | [[VisualDisk M-2: Metals (MK64)]] | Yes
 Dizain | [[VisualDisk M-4: Wood (MK64)]] | Yes

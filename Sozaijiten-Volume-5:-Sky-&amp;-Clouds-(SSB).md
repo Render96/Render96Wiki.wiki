@@ -1,4 +1,4 @@
-# Material Dictionary Volume 5: Sky & Clouds
+
 
 ![](https://i.imgur.com/ZpMAVXi.jpg)
 

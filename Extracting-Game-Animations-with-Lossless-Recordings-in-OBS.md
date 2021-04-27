@@ -83,7 +83,7 @@ Now that this is all set make sure to click **save** on the bottom right. Scroll
 
 **VLC is weird and will not make these changes work unless you exit the program after saving.** Now that everything is set simply find the video file you want and open it in VLC which will spam images into your selected folder for every frame of the video you watch. You can now use the images in this folder to import as a .png sequence in Adobe programs.
 
-## Creating Green Screens with Texture Packs for Clean Extraction
+## Creating Green Screens with Texture Packs for Easy Extraction
 
 It will be difficult to extract what you need if the object you want to extract is not inside the right background. Luckily for many emulators there's methods to sprite/texture hack in solid colors or create greenscreen levels with the custom level hacking tools a game may have.
 

@@ -39,7 +39,7 @@ To fill out this empty space I'm just gonna throw a bunch of cool art here.
 <tbody>
 <tr>
 <th> <img src="https://i.imgur.com/HZUe5dt.jpg" width="300" height="450"> </th>
-<td> <img src="https://i.imgur.com/LdapNoN.jpg" width="394" height="320"> </td>
+<td> <img src="https://i.imgur.com/LdapNoN.jpg" width="350" height="284"> </td>
 </tr>
 </tbody>
 </table>
@@ -49,16 +49,34 @@ To fill out this empty space I'm just gonna throw a bunch of cool art here.
 >Source of image: https://twitter.com/Thdark101/status/1375587705883664384?s=20
 
 
-### Mischief Makers Manual (US Version)
 
-<img src="https://i.imgur.com/Nps1UwY.jpg" width="273" height="400">
 
-* https://www.gamesdatabase.org/Media/SYSTEM/Nintendo_N64//Manual/formated/Mischief_Makers_-_1997_-_Nintendo.pdf
 
-### Artwork Scan Gallery
+## Artwork Gallery
 
-<img src="https://i.imgur.com/nj1KoBD.jpg" width="300" height="300">
+<table class="source-tableeditor">
+<tbody>
+<tr>
+<th> <img src="https://i.imgur.com/nj1KoBD.jpg" width="200" height="200"> </th>
+<th> <img src="https://64.media.tumblr.com/0f618722a853be719cf205d5f54373f1/tumblr_o9oii3lMrz1tu022ro1_1280.png" width="200" height="200"> </th>
+<th> <img src="https://64.media.tumblr.com/568488743faaa9fc6072f0d35dc5ee71/tumblr_o9oi34byeZ1tu022ro2_1280.png" width="200" height="247"> </th>
+</tr>
+</tbody>
+</table>
 
 * https://videogameartarchive.com/tagged/mischief-makers
 
 > A gallery of the artwork for the game
+
+
+## Mischief Makers Manual (US Version)
+
+<table class="source-tableeditor">
+<tbody>
+<tr>
+<th> <img src="https://i.imgur.com/Nps1UwY.jpg" width="273" height="400"> </th>
+</tr>
+</tbody>
+</table>
+
+* https://www.gamesdatabase.org/Media/SYSTEM/Nintendo_N64//Manual/formated/Mischief_Makers_-_1997_-_Nintendo.pdf

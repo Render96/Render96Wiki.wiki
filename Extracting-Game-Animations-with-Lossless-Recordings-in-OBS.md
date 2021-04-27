@@ -1,5 +1,3 @@
-#### Guide written by Fanamel <img src="https://pbs.twimg.com/profile_images/847737416366538752/wXDnyxcW_400x400.jpg" width="16" height="16">
-
 To add to the presentation of this wiki I've been adding little animations to the pages that seem fun. I'll be using this page as a guide on my process to keep myself reminded in the future how to do so and help other people interested in animation extraction for their own needs.
 
 Keep in mind this guide assumes you have some understanding of the programs being used and the technical side of games such as knowing pixel resolutions and frames per second. If you don't this may be hard to follow.
@@ -121,3 +119,5 @@ Now that I had a good background to extract her shaking animation from, I loaded
 ***
 
 Hope this page has been useful for other people! Please note my current method of creating .gif's can result in a inaccurate framerate that is not the exact same as the source footage which is something I'm still looking to improve. I'll update this page as I see better ways to present this info or find new and better methods of doing this.
+
+> Guide written by Fanamel <img src="https://pbs.twimg.com/profile_images/847737416366538752/wXDnyxcW_400x400.jpg" width="16" height="16">

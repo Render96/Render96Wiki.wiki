@@ -82,3 +82,40 @@ Now that this is all set make sure to click **save** on the bottom right. Scroll
 **Make sure you turn this off when using VLC normally. Having this checkmarked on will mean it will create images every single time you watch a video inside VLC.**
 
 **VLC is weird and will not make these changes work unless you exit the program after saving.** Now that everything is set simply find the video file you want and open it in VLC which will spam images into your selected folder for every frame of the video you watch. You can now use the images in this folder to import as a .png sequence in Adobe programs.
+
+## Creating Green Screens with Texture Packs for Clean Extraction
+
+It will be difficult to extract what you need if the object you want to extract is not inside the right background. Luckily for many emulators there's methods to sprite/texture hack in solid colors or create greenscreen levels with the custom level hacking tools a game may have.
+
+### Wario World Example 
+
+In [[Wario World]] there was an area at the top of the HUB area for the first world that allowed the perfect place to get footage from.
+
+<img src="https://i.imgur.com/w8EY3qS.png" width="400" height="300">
+
+I simply dumped the texture with Dolphin, recolored it as solid green, then had the Dolphin load it back in through a texture pack
+
+<img src="https://i.imgur.com/sZReoRJ.png" width="400" height="300">
+
+Using Dolphin's free cam feature it let me zoom the camera into Wario and get footage of his idle animation for this gif
+
+![](https://i.imgur.com/pRPhwU5.gif)
+
+This gif without the background was created by taking the .png sequence created through VLC then importing it into Adobe Premiere Pro. Inside there I used the **Ultra Key** effect to remove the green background. The footage was then exported back into a .png sequence which was then imported into Photoshop to export as a .gif. I use Photoshop's **Save for Web** .gif export because it tends to be higher quality than Premiere Pro's .gif export and allows more customization with the color palette if it needs to be edited.
+
+### Mischief Makers Example
+
+For the [[Mischief Makers]] page I had an idea of her shaking the texture CD label. For this I booted up Project64 and dumped the background textures to replace them with a purple color not found on Marina's sprite.
+
+![](https://i.imgur.com/1UtI19v.png)
+
+![](https://i.imgur.com/CBqulMd.png)
+
+Now that I had a good background to extract her shaking animation from, I loaded the .png sequence into photoshop and animated the CD cover with her shaking sprite.
+
+![](https://i.imgur.com/yqZl309.gif)
+
+
+***
+
+Hope this page has been useful for other people! Please note my current method of creating .gif's can result in a inaccurate framerate that is not the exact same as the source footage which is something I'm still looking to improve. I'll update this page as I see better ways to present this info or find new and better methods of doing this.

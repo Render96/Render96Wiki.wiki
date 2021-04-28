@@ -2,8 +2,30 @@
 
 This game shares texture sources with Super Mario 64. Not much texture research has been done on this game yet.
 
+***
+
+## Texture CD List
+
 Company | Library | Abandonware?
 --- | --- | ---
 Datacraft | [[Sozaijiten Volume 1: Textures & Stones (OOT)]] | No
 Datacraft | [[Sozaijiten Volume 2: Paper, Cloth & Wood (OOT)]] | No
 UNKNOWN | [[UNKNOWN (OOT)]] | UNKNOWN
+
+## Extra Content
+
+### High Quality OoT Art Gallery
+
+<table class="source-tableeditor">
+<tbody>
+<tr>
+<th> <img src="https://live.staticflickr.com/65535/51125922914_550037bdca_3k.jpg" width="217" height="300"> </th>
+<th> <img src="https://live.staticflickr.com/65535/51126984725_470fea0f42_h.jpg" width="250" height="167"> </th>
+<th> <img src="https://live.staticflickr.com/65535/51128960418_c680b1271d.jpg" width="160" height="300"> </th>
+</tr>
+</tbody>
+</table>
+
+* https://www.flickr.com/photos/historyofhyrule/albums/72157629221382071/page1
+
+> A collection of all the known art for the game in the highest quality

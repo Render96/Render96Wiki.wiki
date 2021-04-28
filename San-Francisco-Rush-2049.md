@@ -6,7 +6,7 @@ Released by Atari in June 1999 and ported to consoles by Midway Games, this game
 
 **Ports:** Nintendo 64, Dreamcast, Game Boy Color
 
-> Special thanks to <img src="https://i.imgur.com/ehzPpVK.png" width="24" height="24">  [**Stevie**](https://www.youtube.com/channel/UCBkOoKB77DEPn9tmOXkgZTQ) for providing the info for this page
+> Special thanks to <img src="https://i.imgur.com/Yj94aAR.png" width="24" height="24">  [**Stevie**](https://www.youtube.com/channel/UCBkOoKB77DEPn9tmOXkgZTQ) for providing the info for this page
 ***
 
 

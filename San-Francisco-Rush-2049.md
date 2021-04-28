@@ -109,3 +109,36 @@ Released by Atari in June 1999 and ported to consoles by Midway Games, this game
 </tr>
 </tbody>
 </table>
+
+
+***
+
+## Extra Content
+
+### Stephen Riesenberger - Portfolio	
+
+<table class="source-tableeditor">
+<tbody>
+<tr>
+<th> <img src="https://i.imgur.com/wV9LAAh.jpg" width="400" height="299"> </th>
+</tr>
+</tbody>
+</table>
+
+* https://sites.google.com/view/stv2049/rush-2049
+
+> Stephen Riesenberger's page for his work on San Francisco Rush 2049. Gives some interesting insight on the games development.
+
+## 2049 N64 HQ Soundtrack
+
+<table class="source-tableeditor">
+<tbody>
+<tr>
+<th> <img src="https://i.imgur.com/zeH3yln.jpg" width="491" height="300"> </th>
+</tr>
+</tbody>
+</table>
+
+* https://www.youtube.com/watch?v=X0tqZcjRwd8&list=PLxGkKa8DWejFjwwNZijl5v7VLxjeYzrBq&index=2&t=1s
+
+> Youtube playlist of the games soundtrack in HQ using the source audio files

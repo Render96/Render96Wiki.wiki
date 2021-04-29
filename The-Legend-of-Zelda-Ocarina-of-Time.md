@@ -1,4 +1,5 @@
-![](../blob/main/media_labels/nintendo/loz_oot.jpg?raw=true)
+<img src="https://github.com/Render96/Render96Wiki/blob/main/media_labels/nintendo/loz_oot.jpg" width="500" height="250">
+<img src="https://github.com/Render96/Render96Wiki/blob/main/wiki_pictures/ganon_spin.gif" width="128" height="256">
 
 This game shares texture sources with Super Mario 64. Not much texture research has been done on this game yet.
 

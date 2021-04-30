@@ -119,6 +119,51 @@
 
 ## Links for image series and content that need better documentation
 
+### Megacollection of 90's textures
+
+* https://archive.org/details/3_Old_stuff/3%20anon%20old%20stuff/90s_explosion_stock_footage/Pyrocover.jpg
+
+> A huge assortment of textures from the 90's and early 2000's. It is uncertain if these contain everything from the programs/CD's listed or if the images are the highest quality available. Matches inside here have been found inside **Sonic Adventure, Mario Party 4, Tomb Raider, and San Francisco Rush 2049** so far
+
+##### Contains images from the following:
+> 3DStudio
+
+> Artbeats
+
+> Dosch
+
+> Marlin Studios
+
+### Michal Franc Textures
+
+* https://archive.org/details/michal-franc-textures
+* http://textures.forrest.cz/
+
+> Mixed bag of textures from various places. Some are identified from 3DStudio but most are unidentified so far. Matches were found with Sonic Adventure.
+
+##### Contains images from the following:
+> 3DStudio
+
+### Textures For Professionals CD ROM Edition (1994) By Visual Software
+
+* https://archive.org/details/textures-for-professionals-cd-rom-edition-1994-by-visual-software
+
+> There's no current known games that use these textures, but it was available in 1994 meaning there's likely to be early 3D content that uses it.
+
+### Pixar Texture Library
+
+* https://renderman.pixar.com/pixar-one-twenty-eight
+
+* https://renderman.pixar.com/pixar-one-thirty
+
+> Textures created by Pixar in 1993. Currently no matches found but assumed to appear in various early Pixar works.
+
+### Half Life Source Textures
+
+* https://twhl.info/thread/view/20064?page=last
+
+> Released and created by Karen Laur, a texture artist at Valve. These are personal photos taken to create the textures for Half Life. Includes .psd files giving a inside look at how some were made.
+
 ### Imageland Series
 
 * http://www.imageland.jp/iml/sozai/
@@ -163,19 +208,6 @@
 
 > Same company that published the Bakku No Oni series. Little is known about them.
 
-### Michal Franc Textures
-
-* https://archive.org/details/michal-franc-textures
-* http://textures.forrest.cz/
-
-> Some matches were found with Sonic Adventure, we don't know the real origins of these images yet as they were only hosted here.
-
-### Textures For Professionals CD ROM Edition (1994) By Visual Software
-
-* https://archive.org/details/textures-for-professionals-cd-rom-edition-1994-by-visual-software
-
-> There's no current known games that use these textures, but it was available in 1994 meaning there's likely to be early 3D content that uses it.
-
 ### Art Beats Textures
 
 * https://web.archive.org/web/19961218202555/http://www.artbeats.com/products/prodmenu.htm
@@ -207,20 +239,6 @@
 * https://web.archive.org/web/19961229202358/http://photodisc.com/
 
 > Long running image series known to have its start around 1991. Volume 8 was used for the American box art of Super Mario 64 for the sky background. Was bought by Getty Images.
-
-### Pixar Texture Library
-
-* https://renderman.pixar.com/pixar-one-twenty-eight
-
-* https://renderman.pixar.com/pixar-one-thirty
-
-> Textures created by Pixar in 1993. Currently no matches found but assumed to appear in various early Pixar works.
-
-### Half Life Source Textures
-
-* https://twhl.info/thread/view/20064?page=last
-
-> Released and created by Karen Laur, a texture artist at Valve. These are personal photos taken to create the textures for Half Life. Includes .psd files giving a inside look at how some were made.
 
 ### Doom Source Photos
 

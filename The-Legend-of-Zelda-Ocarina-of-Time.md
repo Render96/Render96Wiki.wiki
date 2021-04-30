@@ -27,6 +27,8 @@ UNKNOWN | [[UNKNOWN (OOT)]] | UNKNOWN
 </tbody>
 </table>
 
+![](https://i.imgur.com/2jWZXio.png) Click this on the page to download entire album
+
 * https://www.flickr.com/photos/historyofhyrule/albums/72157629221382071/page1
 
 > A collection of all the known art for the game in the highest quality

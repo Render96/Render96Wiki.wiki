@@ -84,11 +84,26 @@ Roland | [SC-88](../blob/main/pdfs/SC-88_OM.pdf)
 
 ## Extra Pages
 
+### High Quality Super Mario 64 Render Gallery
+
+<table class="source-tableeditor">
+<tbody>
+<tr>
+<th> <img src="https://live.staticflickr.com/65535/51159569915_88cc6528ae_b.jpg" width="251" height="300"> </th>
+<th> <img src="https://live.staticflickr.com/65535/51158701908_8e2dee86d7.jpg" width="179" height="300"> </th>
+<th> <img src="https://live.staticflickr.com/65535/51159576095_ba2d84d326_b.jpg" width="300" height="265"> </th>
+</tr>
+</tbody>
+</table>
+
+![](https://i.imgur.com/2jWZXio.png) Click this on the page to download entire album
+
+* https://www.flickr.com/photos/192936381@N04/albums/72157719108725177
+
+> A collection of all the known promotional art for the game in the highest quality. Contains some rarely seen renders.
+
+### Fast64 Guides
+
 * [[Fast64 Guides]]
 
 > Guides for creating custom content in Super Mario 64.
-
-* [[SM64 Render Gallery (Highest Quality Known)]]
-
-> Gallery for promotional images created for Super Mario 64
-

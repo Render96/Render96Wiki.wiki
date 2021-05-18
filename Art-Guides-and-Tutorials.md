@@ -12,3 +12,5 @@
 
 [[Extracting Game Animations with Lossless Recordings in OBS]]
 ---
+[Fast64 Guides](https://github.com/Render96/Render96Wiki/wiki/Fast64-Guides)
+---

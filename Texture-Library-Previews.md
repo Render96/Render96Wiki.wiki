@@ -108,7 +108,6 @@
 ![](https://i.imgur.com/cWq3eIS.png)
 
 * [Visual Disk N1 OCEANS](Visual_Disk_N1_OCEANS)
-* [Visual Disk N2 CLOUDS](Visual_Disk_N2_CLOUDS)
 * [Visual Disk N6 WAVES](Visual_Disk_N6_WAVES)
 * [Visual Disk N9 WINTER LANDSCAPE](Visual_Disk_N9_WINTER_LANDSCAPE)
 * [Visual Disk N12 AUTUMN (Need Full Res)](Visual_Disk_N12_AUTUMN)

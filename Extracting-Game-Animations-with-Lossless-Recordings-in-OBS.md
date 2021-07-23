@@ -38,6 +38,10 @@ Set **Color Format to RGB** then set **Color Range to Full**. If this isn't done
 
 ![](https://i.imgur.com/rPbAZTr.png)
 
+Also set **Color Space** to **709** instead of 601 for more accurate colors.
+
+![](https://i.imgur.com/zDa2vSd.png)
+
 Now you need to know the exact resolution and FPS your gameplay footage is. Once you know this go to **File > Settings > Video** and type in what it is.
 
 ![](https://i.imgur.com/620nPy5.png)

@@ -1,0 +1,61 @@
+![](https://i.imgur.com/kz01xKA.jpg)
+
+* https://web.archive.org/web/20030426022927/http://formandfunction.com/portfolio/f+f_textures.html
+
+First released in the summer of 1990 by **Form and Function**, Wraptures is one of the earliest texture CD's available and has seen usage in various Sega and Nintendo material. <ins>We're still on the hunt to have these all archived.</ins>
+
+## Texture CD List
+
+Company | Library | Archived?
+--- | --- | ---
+Form and Function | [[Wraptures One]] | Not Found
+Form and Function | [[Wraptures Two]] | [Yes](https://archive.org/details/wraptures-two)
+Form and Function | [[Page Overtures One]] | Not Found
+Form and Function | [[Page Overtures Two]] | Not Found
+Form and Function | [WraptureReels Disc One] | Not Found
+
+## CD Previews
+
+### Wraptures One
+
+![](https://i.imgur.com/93MiX4w.png)
+
+***
+
+### Wraptures Two
+
+![](https://i.imgur.com/u9m5rPx.png)
+
+***
+
+### Page Overtures One
+
+![](https://i.imgur.com/iCMI1kd.png)
+
+***
+
+### Page Overtures Two
+
+![](https://i.imgur.com/ptNaJ1N.png)
+
+
+***
+
+
+## Known games images appear in
+
+**Nintendo**
+ 
+* [[Super Mario 64]]
+* Super Mario RPG
+* [[The Legend of Zelda Ocarina of Time]]
+
+**Sega**
+
+* Sonic Xtreme
+* Sonic Adventure
+* Virtua Fighter 2
+
+
+
+

@@ -8,11 +8,11 @@ First released in the summer of 1990 by **Form and Function**, Wraptures is one 
 
 Company | Library | Archived?
 --- | --- | ---
-Form and Function | [[Wraptures One]] | Not Found
-Form and Function | [[Wraptures Two]] | [Yes](https://archive.org/details/wraptures-two)
-Form and Function | [[Page Overtures One]] | Not Found
-Form and Function | [[Page Overtures Two]] | Not Found
-Form and Function | [[WraptureReels Disc One]] | Not Found
+Form and Function | [[Wraptures One]] | [[Not Found]]
+Form and Function | [Wraptures Two](https://archive.org/details/wraptures-two) | Yes
+Form and Function | [[Page Overtures One]] | [[Not Found]]
+Form and Function | [[Page Overtures Two]] | [[Not Found]]
+Form and Function | [[WraptureReels Disc One]] | [[Not Found]]
 
 ## CD Previews
 

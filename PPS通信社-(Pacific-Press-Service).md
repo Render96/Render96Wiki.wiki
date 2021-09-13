@@ -12,4 +12,4 @@
 The only game known to source from this company so far is Mario Artist Paint Studio thanks to the manual stating so.
 
 ![](https://i.imgur.com/YIIv4rp.png)
-###### Image of page from Mario Artist Paint Studio manual, thanks to Luigiblood for posting the info on twitter
+###### -Image of page from Mario Artist Paint Studio manual, thanks to Luigiblood for posting the info on twitter

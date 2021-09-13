@@ -120,6 +120,13 @@
 
 * [Wraptures](Wraptures)
 -----
+<img src="https://i.imgur.com/SboLBm7.jpg?1" width="180" height="110">
+
+* [[PPS通信社 Pacific Press Service]]
+
+
+***
+
 
 ## Links for image series and content that need better documentation
 

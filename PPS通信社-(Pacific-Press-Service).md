@@ -1,4 +1,4 @@
-![](https://i.imgur.com/SboLBm7.jpg)
+![](https://i.imgur.com/SboLBm7.jpg?1)
 
 * https://search.ppsimages.co.jp/cgi-bin/search.cgi
 

@@ -35,6 +35,7 @@ Dizain | [[VisualDisk M-8: Walls (SM64)]] (Needs to be found)| Yes
 Dizain | [[VisualDisk M-9: Tiles (SM64)]] (Needs to be found)| Yes
 ImageCELs | [[ImageCELs CD-ROM (SM64)]] (Needs to be found)| Yes
 Photodisc| [[Photodisc Volume 8 Backgrounds & Objects (SM64)]]| No
+Form and Function | [[Wraptures Two (SM64)]] | Yes
 Nintendo | [[Nintendo Asset Libraries (SM64)]] | N/A
 
 #### If you want to see an example of how we use these texture findings, check out the [Render96 HD Texture Pack.](https://github.com/pokeheadroom/RENDER96-HD-TEXTURE-PACK)

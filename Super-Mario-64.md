@@ -23,6 +23,7 @@ Datacraft | [[Sozaijiten Volume 2: Paper, Cloth & Wood (SM64)]] | No
 Datacraft | [[Sozaijiten Volume 3: Metal & Rust (SM64)]] | No
 Datacraft | [[Sozaijiten Volume 5: Sky & Clouds (SM64)]] | No
 Datacraft | [[Sozaijiten Volume 6: Four Seasons・Nature (SM64)]] | No
+Datacraft | [[Sozaijiten Volume 8: Walls & Soils (SM64)]] | No
 Datacraft | [[Sozaijiten Volume 9: Paints / Pastel (SM64)]] | No
 Dizain | [[VisualDisk N-1: Oceans (SM64)]] | Yes
 Dizain | [[VisualDisk N-2: Clouds (SM64)]] | Yes

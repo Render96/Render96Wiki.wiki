@@ -4,7 +4,7 @@
 
 * Highest resolution images **(3072×2048) .pict** format are within the **MAC** folders of these CD's. There's a issue where images are missing the file type extension and appear as (file), use a program such as XnView to convert back to .pict.
 
-
+We are missing 3 CD's: **SABI 4**, **BODIES**, **MAPPING DEMON**
 
 ## Previews and Downloads
 

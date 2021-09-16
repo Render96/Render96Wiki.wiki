@@ -8,8 +8,7 @@
 
 ### <ins>How to obtain highest resolution photos from these CD's</ins>
 
-There's a issue where images are missing the file type extension and appear as a blank (file) within the MAC folders, **add .pict at the end of the filename to convert back**. After doing so the resolution will be 3072x32 which will make it appear broken. You will now need to open the image in the program [ImageMagick](https://imagemagick.org/script/index.php) to succesfully view it and save it again at full 3072×2048 resolution. _**That's a lot of stupid steps but it's the best we know currently so feel free to drop us a hint if you know a better method.**_
-
+There's a issue where images are missing the file type extension and appear as a blank (file) within the MAC folders, **add .pict at the end of the filename to convert back**. After doing so the resolution will be 3072x32 which will make it appear broken. You will now need to open the image in the program [ImageMagick](https://imagemagick.org/script/index.php) to succesfully view it and save it again at full 3072×2048 resolution.
 ## Previews and Downloads
 
 <img src="https://i.imgur.com/18poLWt.png" width="623" height="110">

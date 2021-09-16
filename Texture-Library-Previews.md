@@ -11,57 +11,11 @@
 * Alias3 Construction Materials
 -----
 
-<img src="https://i.imgur.com/18poLWt.png" width="623" height="110">
+<img src="https://i.imgur.com/Bkz5cOE.png" width="623" height="110">
 
-* [Bakku no Oni BLUE COOLBLUE](Bakku_no_Oni_BLUE_COOLBLUE)
-* [Bakku no Oni BLUE WARMBLUE](Bakku_no_Oni_BLUE_WARMBLUE)
+* [[Bakku no Oni (Series)]]
 -----
 
-<img src="https://i.imgur.com/xgPfRHA.png" width="623" height="110">
-
-* [Bakku no Oni KOH FLAME](Bakku_no_Oni_KOH_FLAME)
-* [Bakku no Oni KOH OTHER](Bakku_no_Oni_KOH_OTHER)
-* [Bakku no Oni KOH STONE](Bakku_no_Oni_KOH_STONE)
-* [Bakku no Oni KOH WALL](Bakku_no_Oni_KOH_WALL)
------
-
-<img src="https://i.imgur.com/WSrqfVX.png" width="623" height="110">
-
-* [Bakku no Oni SABI IRON](Bakku_no_Oni_SABI_IRON)
-* [Bakku no Oni SABI OTHER](Bakku_no_Oni_SABI_OTHER)
-* [Bakku no Oni SABI WALL](Bakku_no_Oni_SABI_WALL)
-* [Bakku no Oni SABI WOOD](Bakku_no_Oni_SABI_WOOD)
------
-
-<img src="https://i.imgur.com/u0p9lBo.png" width="623" height="110">
-
-* [Bakku no Oni SABI 2 IRON](Bakku_no_Oni_SABI_2_IRON)
-* [Bakku no Oni SABI 2 OTHER](Bakku_no_Oni_SABI_2_OTHER)
-* [Bakku no Oni SABI 2 RUST](Bakku_no_Oni_SABI_2_RUST)
-* [Bakku no Oni SABI 2 WATER](Bakku_no_Oni_SABI_2_WATER)
------
-
-<img src="https://i.imgur.com/DvnzZtm.png" width="623" height="110">
-
-* [Bakku no Oni SABI 3 METAL](Bakku_no_Oni_SABI_3_METAL)
-* [Bakku no Oni SABI 3 OTHER](Bakku_no_Oni_SABI_3_OTHER)
-* [Bakku no Oni SABI 3 SOIL](Bakku_no_Oni_SABI_3_SOIL)
------
-
-<img src="https://i.imgur.com/YWwSWK1.png" width="623" height="110">
-
-* [Bakku no Oni SHOKU JAPANESE](Bakku_no_Oni_SHOKU_JAPANESE)
-* [Bakku no Oni SHOKU OVERSEA](Bakku_no_Oni_SHOKU_OVERSEA)
------
-
-<img src="https://i.imgur.com/jDXRgJt.png" width="623" height="110">
-
-
-* [Bakku no Oni WABI LEATHER](Bakku_no_Oni_WABI_LEATHER)
-* [Bakku no Oni WABI OTHER](Bakku_no_Oni_WABI_OTHER)
-* [Bakku no Oni WABI PLASTER](Bakku_no_Oni_WABI_PLASTER)
-* [Bakku no Oni WABI STONE](Bakku_no_Oni_WABI_STONE)
------
 ![](https://i.imgur.com/Y8qOT1c.png)
 
 * [Cinema Supply Vol. 4 Act 1 Walls Trees Tiles Rocks The Sky](Cinema_Supply_Vol_4)

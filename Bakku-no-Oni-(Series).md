@@ -2,9 +2,13 @@
 
 * Earliest Date of Release Known: 1994
 
-* Highest resolution images **(3072×2048) .pict** format are within the **MAC** folders of these CD's. There's a issue where images are missing the file type extension and appear as (file), use a program such as XnView to convert back to .pict.
+* Highest resolution images **(3072×2048) .pict** format. Located within the MAC folders of these CD's.
 
-We are missing 3 CD's: **SABI 4**, **BODIES**, **MAPPING DEMON**
+* We are missing 3 CD's: **SABI 4**, **BODIES**, **MAPPING DEMON**
+
+### <ins>How to obtain highest resolution photos from these CD's</ins>
+
+There's a issue where images are missing the file type extension and appear as a blank (file) within the MAC folders, **add .pict at the end of the filename to convert back**. After doing so the resolution will be 3072x32 which will make it appear broken. You will now need to open the image in the program [ImageMagick](https://imagemagick.org/script/index.php) to succesfully view it and save it again at full 3072×2048 resolution. _**That's a lot of stupid steps but it's the best we know currently so feel free to drop us a hint if you know a better method.**_
 
 ## Previews and Downloads
 

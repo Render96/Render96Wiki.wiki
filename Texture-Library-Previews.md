@@ -40,7 +40,7 @@
 
 
 -----
-<img src="https://i.imgur.com/yIfPWpx.jpg" width="424" height="110">
+<img src="https://i.imgur.com/yIfPWpx.jpg" width="300" height="80">
 
 * [[ImageCELs (Series)]]
 

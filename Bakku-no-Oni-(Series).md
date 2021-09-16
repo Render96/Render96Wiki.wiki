@@ -1,3 +1,5 @@
+![](https://i.imgur.com/1unNqn2.png)
+
 * https://web.archive.org/web/19980509002630/http://www.apjapan.co.jp/product/material/photo/back/right.html
 
 * Earliest Date of Release Known: 1994

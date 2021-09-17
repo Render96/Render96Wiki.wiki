@@ -10,7 +10,7 @@
 * https://archive.org/details/alias3
 -----
 
-<img src="https://i.imgur.com/Bkz5cOE.png" width="623" height="110">
+<img src="https://i.imgur.com/Bkz5cOE.png" width="580" height="100">
 
 * [[Bakku no Oni (Series)]]
 -----

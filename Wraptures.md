@@ -4,6 +4,10 @@
 
 First released in the summer of 1990 by **Form and Function**, Wraptures is one of the earliest texture CD's available and has seen usage in various Sega and Nintendo material. <ins>We're still on the hunt to have these all archived.</ins>
 
+### <ins>How to use photos from these CD's</ins>
+
+There's a issue where images are missing the file type extension and appear as a blank (file), **add .pict at the end of the filename to convert back**.
+
 ## Texture CD List
 
 Company | Library | Archived?

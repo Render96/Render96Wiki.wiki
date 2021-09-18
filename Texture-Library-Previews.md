@@ -10,7 +10,7 @@
 * https://archive.org/details/alias3
 -----
 
-<img src="https://i.imgur.com/Bkz5cOE.png" width="580" height="100">
+![](https://i.imgur.com/6V55l7a.png)
 
 * [[Bakku no Oni (Series)]]
 -----
@@ -40,7 +40,7 @@
 
 
 -----
-<img src="https://i.imgur.com/yIfPWpx.jpg" width="300" height="80">
+![](https://i.imgur.com/zyAaRGp.jpg)
 
 * [[ImageCELs (Series)]]
 

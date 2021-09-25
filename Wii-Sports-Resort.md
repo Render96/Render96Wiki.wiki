@@ -1,6 +1,6 @@
 <img src="https://www.mobygames.com/images/covers/l/519171-wii-sports-resort-wii-front-cover.jpg" width="400" height="537">
 
-Wii Sports Resort is a sports video game developed by Nintendo for the Wii, as the sequel of *[[Wii Sports]]*. It is the first game that uses the Wii MotionPlus adapter.
+**Wii Sports Resort** is a sports video game developed by Nintendo for the Wii, as the sequel of *[[Wii Sports]]*. It is the first game that uses the Wii MotionPlus adapter.
 
 ## Our findings are still incomplete and an ongoing process.
 

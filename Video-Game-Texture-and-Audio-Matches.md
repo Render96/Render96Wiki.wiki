@@ -76,6 +76,10 @@
 
 * [[Crazy Taxi]]
 
+### Skies of Arcadia Series
+
+* [[Skies of Arcadia]]
+
 ### Other Sega IP's
 
 </details>

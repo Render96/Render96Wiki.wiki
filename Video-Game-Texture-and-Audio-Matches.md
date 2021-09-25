@@ -47,6 +47,8 @@
 
 * [[Super Smash Bros. Melee]]
 
+* [[Super Smash Bros. Brawl]]
+
 * [[Super Smash Bros. Ultimate]]
 
 ### Wii Series

@@ -140,6 +140,8 @@
 <details open>
   <summary>Click to Hide!</summary>
 
+* [[MiniCopter: Adventure Flight]]
+
 * [[Mischief Makers]]
 
 * [[San Francisco Rush 2049]]

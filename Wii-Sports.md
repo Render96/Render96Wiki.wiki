@@ -9,5 +9,5 @@ If you wish to find new discoveries yourself, the CD's listed here may still hav
 Company | Library | Abandonware?
 --- | --- | ---
 Datacraft | [[Sozaijiten Volume 8: Walls & Soils (WS)]] | No
-Datacraft | [[Sozaijiten Volume 53: Wood grain, Joinery and Wicker (WS)]] | No
+Datacraft | [[Sozaijiten Volume 53: Wood grain, Interlocked wood & Hardles (WS)]] | No
 Dizain | [[VisualDisk N-2: Clouds (WS)]] | Yes

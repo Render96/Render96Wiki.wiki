@@ -49,6 +49,11 @@
 
 * [[Super Smash Bros. Ultimate]]
 
+### Wii Series
+
+* [[Wii Sports]]
+* [[Wii Sports Resort]]
+
 ### Other Nintendo IP's
 
 * [[3D Challenge (Unreleased Tech Demo)]]

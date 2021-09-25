@@ -66,6 +66,18 @@
 
 ***
 
+## Monolith Soft Matches
+<details open>
+  <summary>Click to Hide!</summary>
+
+### Xenoblade Series
+
+* [[Xenoblade Chronicles]]
+
+</details>
+
+***
+
 ## Sega Matches
 <details open>
   <summary>Click to Hide!</summary>

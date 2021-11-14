@@ -2,6 +2,7 @@
 # Table of Contents:
 ### Characters
 - [Banjo & Kazooie](#banjo--kazooie)
+- [Heads](#heads)
 ### Enemies
 - [Gruntilda](#gruntilda)
 ### Items
@@ -9,8 +10,10 @@
 ### Artworks
 - [Box Art](#box-art)
 - [Logo](#logo)
+- [Scenes](#scenes)
 
-Banjo & Kazooie
+### Characters
+#### Banjo & Kazooie
 ---
 Banjo_Kazooie_001 | Banjo_Kazooie_002 | Banjo_Kazooie_003 | Banjo_Kazooie_004 | Banjo_Kazooie_005 
 :-------------------------:|:-------------------------:|:-------------------------:|:-------------------------:|:-------------------------:
@@ -28,7 +31,14 @@ Banjo_Kazooie_026 | Banjo_Kazooie_027 | Banjo_Kazooie_028 | Banjo_Kazooie_029 | 
 Banjo_Kazooie_031 | Banjo_Kazooie_032 | Banjo_Kazooie_033 | Banjo_Kazooie_034 | Banjo_Kazooie_035 
 [<img src='../blob/main/wiki_pictures/banjo_kazooie_renders/Banjo_Kazooie_031.png?raw=true' alt='alt text' width='128' height='128'>](../blob/main/wiki_pictures/banjo_kazooie_renders/Banjo_Kazooie_031.png?raw=true 'clickit') | [<img src='../blob/main/wiki_pictures/banjo_kazooie_renders/Banjo_Kazooie_032.png?raw=true' alt='alt text' width='128' height='128'>](../blob/main/wiki_pictures/banjo_kazooie_renders/Banjo_Kazooie_032.png?raw=true 'clickit') | [<img src='../blob/main/wiki_pictures/banjo_kazooie_renders/Banjo_Kazooie_033.png?raw=true' alt='alt text' width='128' height='128'>](../blob/main/wiki_pictures/banjo_kazooie_renders/Banjo_Kazooie_033.png?raw=true 'clickit')
 
-Gruntilda
+#### Head
+---
+Head_001 | Head_002 | Head_003 | Head_004 | Head_005 
+:-------------------------:|:-------------------------:|:-------------------------:|:-------------------------:|:-------------------------:
+[<img src='../blob/main/wiki_pictures/banjo_kazooie_renders/Head_001.png?raw=true' alt='alt text' width='128' height='128'>](../blob/main/wiki_pictures/banjo_kazooie_renders/Head_001.png?raw=true 'clickit') | [<img src='../blob/main/wiki_pictures/banjo_kazooie_renders/Head_002.png?raw=true' alt='alt text' width='128' height='128'>](../blob/main/wiki_pictures/banjo_kazooie_renders/Head_002.png?raw=true 'clickit') | [<img src='../blob/main/wiki_pictures/banjo_kazooie_renders/Head_003.png?raw=true' alt='alt text' width='128' height='128'>](../blob/main/wiki_pictures/banjo_kazooie_renders/Head_003.png?raw=true 'clickit') | [<img src='../blob/main/wiki_pictures/banjo_kazooie_renders/Head_004.png?raw=true' alt='alt text' width='128' height='128'>](../blob/main/wiki_pictures/banjo_kazooie_renders/Head_004.png?raw=true 'clickit')
+
+### Enemies
+#### Gruntilda
 ---
 Gruntilda_001 | Gruntilda_002 | Gruntilda_003 | Gruntilda_004 | Gruntilda_005 
 :-------------------------:|:-------------------------:|:-------------------------:|:-------------------------:|:-------------------------:
@@ -36,7 +46,8 @@ Gruntilda_001 | Gruntilda_002 | Gruntilda_003 | Gruntilda_004 | Gruntilda_005
 Gruntilda_006 | Gruntilda_007 | Gruntilda_008 | Gruntilda_009 | Gruntilda_010 
 [<img src='../blob/main/wiki_pictures/banjo_kazooie_renders/Gruntilda_006.png?raw=true' alt='alt text' width='128' height='128'>](../blob/main/wiki_pictures/banjo_kazooie_renders/Gruntilda_006.png?raw=true 'clickit') | [<img src='../blob/main/wiki_pictures/banjo_kazooie_renders/Gruntilda_007.png?raw=true' alt='alt text' width='128' height='128'>](../blob/main/wiki_pictures/banjo_kazooie_renders/Gruntilda_007.png?raw=true 'clickit') | [<img src='../blob/main/wiki_pictures/banjo_kazooie_renders/Gruntilda_008.png?raw=true' alt='alt text' width='128' height='128'>](../blob/main/wiki_pictures/banjo_kazooie_renders/Gruntilda_008.png?raw=true 'clickit')
 
-Item Art
+### Items
+####Item Art
 ---
 Items_001 | Items_002 | Items_003 | Items_004 | Items_005 
 :-------------------------:|:-------------------------:|:-------------------------:|:-------------------------:|:-------------------------:
@@ -46,13 +57,14 @@ Items_006 | Items_007 | Items_008 | Items_009 | Items_010
 Items_011 | Items_012 | Items_013 | Items_014 | Items_015 
 [<img src='../blob/main/wiki_pictures/banjo_kazooie_renders/Items_011.png?raw=true' alt='alt text' width='128' height='128'>](../blob/main/wiki_pictures/banjo_kazooie_renders/Items_011.png?raw=true 'clickit') | [<img src='../blob/main/wiki_pictures/banjo_kazooie_renders/Items_012.png?raw=true' alt='alt text' width='128' height='128'>](../blob/main/wiki_pictures/banjo_kazooie_renders/Items_012.png?raw=true 'clickit') | [<img src='../blob/main/wiki_pictures/banjo_kazooie_renders/Items_013.png?raw=true' alt='alt text' width='128' height='128'>](../blob/main/wiki_pictures/banjo_kazooie_renders/Items_013.png?raw=true 'clickit') | [<img src='../blob/main/wiki_pictures/banjo_kazooie_renders/Items_014.png?raw=true' alt='alt text' width='128' height='128'>](../blob/main/wiki_pictures/banjo_kazooie_renders/Items_014.png?raw=true 'clickit') | [<img src='../blob/main/wiki_pictures/banjo_kazooie_renders/Items_015.png?raw=true' alt='alt text' width='128' height='128'>](../blob/main/wiki_pictures/banjo_kazooie_renders/Items_015.png?raw=true 'clickit')
 
-Box Art
+### Artworks
+#### Box Art
 ---
 Box_Art_001 | Box_Art_002 | Box_Art_003 | Box_Art_004 | Box_Art_005 
 :-------------------------:|:-------------------------:|:-------------------------:|:-------------------------:|:-------------------------:
 [<img src='../blob/main/wiki_pictures/banjo_kazooie_renders/Box_Art_001.png?raw=true' alt='alt text' width='128' height='128'>](../blob/main/wiki_pictures/banjo_kazooie_renders/Box_Art_001.png?raw=true 'clickit') | [<img src='../blob/main/wiki_pictures/banjo_kazooie_renders/Box_Art_002.png?raw=true' alt='alt text' width='128' height='128'>](../blob/main/wiki_pictures/banjo_kazooie_renders/Box_Art_002.png?raw=true 'clickit') | [<img src='../blob/main/wiki_pictures/banjo_kazooie_renders/Box_Art_003.png?raw=true' alt='alt text' width='128' height='128'>](../blob/main/wiki_pictures/banjo_kazooie_renders/Box_Art_003.png?raw=true 'clickit') | [<img src='../blob/main/wiki_pictures/banjo_kazooie_renders/Box_Art_004.png?raw=true' alt='alt text' width='128' height='128'>](../blob/main/wiki_pictures/banjo_kazooie_renders/Box_Art_004.png?raw=true 'clickit')
 
-Logo
+#### Logo
 ---
 Logo_001 | Logo_002 | Logo_003 | Logo_004 | Logo_005 
 :-------------------------:|:-------------------------:|:-------------------------:|:-------------------------:|:-------------------------:
@@ -61,3 +73,9 @@ Logo_006 | Logo_007 | Logo_008 | Logo_009 | Logo_010
 [<img src='../blob/main/wiki_pictures/banjo_kazooie_renders/Logo_006.png?raw=true' alt='alt text' width='128' height='128'>](../blob/main/wiki_pictures/banjo_kazooie_renders/Logo_006.png?raw=true 'clickit') | [<img src='../blob/main/wiki_pictures/banjo_kazooie_renders/Logo_007.png?raw=true' alt='alt text' width='128' height='128'>](../blob/main/wiki_pictures/banjo_kazooie_renders/Logo_007.png?raw=true 'clickit') | [<img src='../blob/main/wiki_pictures/banjo_kazooie_renders/Logo_008.png?raw=true' alt='alt text' width='128' height='128'>](../blob/main/wiki_pictures/banjo_kazooie_renders/Logo_008.png?raw=true 'clickit') | [<img src='../blob/main/wiki_pictures/banjo_kazooie_renders/Logo_009.png?raw=true' alt='alt text' width='128' height='128'>](../blob/main/wiki_pictures/banjo_kazooie_renders/Logo_009.png?raw=true 'clickit') | [<img src='../blob/main/wiki_pictures/banjo_kazooie_renders/Logo_010.png?raw=true' alt='alt text' width='128' height='128'>](../blob/main/wiki_pictures/banjo_kazooie_renders/Logo_010.png?raw=true 'clickit')
 Logo_011 | Logo_012 | Logo_013 | Logo_014 | Logo_015 
 [<img src='../blob/main/wiki_pictures/banjo_kazooie_renders/Logo_011.png?raw=true' alt='alt text' width='128' height='128'>](../blob/main/wiki_pictures/banjo_kazooie_renders/Logo_011.png?raw=true 'clickit') | [<img src='../blob/main/wiki_pictures/banjo_kazooie_renders/Logo_012.png?raw=true' alt='alt text' width='128' height='128'>](../blob/main/wiki_pictures/banjo_kazooie_renders/Logo_012.png?raw=true 'clickit')
+
+#### Scenes
+Engine_Room_art_work_001 | Engine_Room_art_work_002 | Engine_Room_art_work_003 | Engine_Room_art_work_004 | Engine_Room_art_work_005 
+:-------------------------:|:-------------------------:|:-------------------------:|:-------------------------:|:-------------------------:
+[<img src='../blob/main/wiki_pictures/banjo_kazooie_renders/Engine_Room_art_work_001.png?raw=true' alt='alt text' width='128' height='128'>](../blob/main/wiki_pictures/banjo_kazooie_renders/Engine_Room_art_work_001.png?raw=true 'clickit')
+---

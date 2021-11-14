@@ -8,6 +8,7 @@
 - [Item Art](#item-art)
 ### Artworks
 - [Box Art](#box-art)
+- [Logo](#logo)
 
 Banjo & Kazooie
 ---
@@ -50,3 +51,13 @@ Box Art
 Box_Art_001 | Box_Art_002 | Box_Art_003 | Box_Art_004 | Box_Art_005 
 :-------------------------:|:-------------------------:|:-------------------------:|:-------------------------:|:-------------------------:
 [<img src='../blob/main/wiki_pictures/banjo_kazooie_renders/Box_Art_001.png?raw=true' alt='alt text' width='128' height='128'>](../blob/main/wiki_pictures/banjo_kazooie_renders/Box_Art_001.png?raw=true 'clickit') | [<img src='../blob/main/wiki_pictures/banjo_kazooie_renders/Box_Art_002.png?raw=true' alt='alt text' width='128' height='128'>](../blob/main/wiki_pictures/banjo_kazooie_renders/Box_Art_002.png?raw=true 'clickit') | [<img src='../blob/main/wiki_pictures/banjo_kazooie_renders/Box_Art_003.png?raw=true' alt='alt text' width='128' height='128'>](../blob/main/wiki_pictures/banjo_kazooie_renders/Box_Art_003.png?raw=true 'clickit') | [<img src='../blob/main/wiki_pictures/banjo_kazooie_renders/Box_Art_004.png?raw=true' alt='alt text' width='128' height='128'>](../blob/main/wiki_pictures/banjo_kazooie_renders/Box_Art_004.png?raw=true 'clickit')
+
+Logo
+---
+Logo_001 | Logo_002 | Logo_003 | Logo_004 | Logo_005 
+:-------------------------:|:-------------------------:|:-------------------------:|:-------------------------:|:-------------------------:
+[<img src='../blob/main/wiki_pictures/banjo_kazooie_renders/Logo_001.png?raw=true' alt='alt text' width='128' height='128'>](../blob/main/wiki_pictures/banjo_kazooie_renders/Logo_001.png?raw=true 'clickit') | [<img src='../blob/main/wiki_pictures/banjo_kazooie_renders/Logo_002.png?raw=true' alt='alt text' width='128' height='128'>](../blob/main/wiki_pictures/banjo_kazooie_renders/Logo_002.png?raw=true 'clickit') | [<img src='../blob/main/wiki_pictures/banjo_kazooie_renders/Logo_003.png?raw=true' alt='alt text' width='128' height='128'>](../blob/main/wiki_pictures/banjo_kazooie_renders/Logo_003.png?raw=true 'clickit') | [<img src='../blob/main/wiki_pictures/banjo_kazooie_renders/Logo_004.png?raw=true' alt='alt text' width='128' height='128'>](../blob/main/wiki_pictures/banjo_kazooie_renders/Logo_004.png?raw=true 'clickit') | [<img src='../blob/main/wiki_pictures/banjo_kazooie_renders/Logo_005.png?raw=true' alt='alt text' width='128' height='128'>](../blob/main/wiki_pictures/banjo_kazooie_renders/Logo_005.png?raw=true 'clickit')
+Logo_006 | Logo_007 | Logo_008 | Logo_009 | Logo_010 
+[<img src='../blob/main/wiki_pictures/banjo_kazooie_renders/Logo_006.png?raw=true' alt='alt text' width='128' height='128'>](../blob/main/wiki_pictures/banjo_kazooie_renders/Logo_006.png?raw=true 'clickit') | [<img src='../blob/main/wiki_pictures/banjo_kazooie_renders/Logo_007.png?raw=true' alt='alt text' width='128' height='128'>](../blob/main/wiki_pictures/banjo_kazooie_renders/Logo_007.png?raw=true 'clickit') | [<img src='../blob/main/wiki_pictures/banjo_kazooie_renders/Logo_008.png?raw=true' alt='alt text' width='128' height='128'>](../blob/main/wiki_pictures/banjo_kazooie_renders/Logo_008.png?raw=true 'clickit') | [<img src='../blob/main/wiki_pictures/banjo_kazooie_renders/Logo_009.png?raw=true' alt='alt text' width='128' height='128'>](../blob/main/wiki_pictures/banjo_kazooie_renders/Logo_009.png?raw=true 'clickit') | [<img src='../blob/main/wiki_pictures/banjo_kazooie_renders/Logo_010.png?raw=true' alt='alt text' width='128' height='128'>](../blob/main/wiki_pictures/banjo_kazooie_renders/Logo_010.png?raw=true 'clickit')
+Logo_011 | Logo_012 | Logo_013 | Logo_014 | Logo_015 
+[<img src='../blob/main/wiki_pictures/banjo_kazooie_renders/Logo_011.png?raw=true' alt='alt text' width='128' height='128'>](../blob/main/wiki_pictures/banjo_kazooie_renders/Logo_011.png?raw=true 'clickit') | [<img src='../blob/main/wiki_pictures/banjo_kazooie_renders/Logo_012.png?raw=true' alt='alt text' width='128' height='128'>](../blob/main/wiki_pictures/banjo_kazooie_renders/Logo_012.png?raw=true 'clickit')

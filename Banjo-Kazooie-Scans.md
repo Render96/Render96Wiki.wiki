@@ -75,7 +75,7 @@ Logo_011 | Logo_012 | Logo_013 | Logo_014 | Logo_015
 [<img src='../blob/main/wiki_pictures/banjo_kazooie_renders/Logo_011.png?raw=true' alt='alt text' width='128' height='128'>](../blob/main/wiki_pictures/banjo_kazooie_renders/Logo_011.png?raw=true 'clickit') | [<img src='../blob/main/wiki_pictures/banjo_kazooie_renders/Logo_012.png?raw=true' alt='alt text' width='128' height='128'>](../blob/main/wiki_pictures/banjo_kazooie_renders/Logo_012.png?raw=true 'clickit')
 
 #### Scenes
-Engine_Room_art_work_001 | Engine_Room_art_work_002 | Engine_Room_art_work_003 | Engine_Room_art_work_004 | Engine_Room_art_work_005 
+Engine_Room_artwork_001 | Unknown | Unknown | Unknown  | Unknown 
 :-------------------------:|:-------------------------:|:-------------------------:|:-------------------------:|:-------------------------:
-[<img src='../blob/main/wiki_pictures/banjo_kazooie_renders/Engine_Room_art_work_001.png?raw=true' alt='alt text' width='128' height='128'>](../blob/main/wiki_pictures/banjo_kazooie_renders/Engine_Room_art_work_001.png?raw=true 'clickit')
+[<img src='../blob/main/wiki_pictures/banjo_kazooie_renders/Engine_Room_artwork_001.png?raw=true' alt='alt text' width='128' height='128'>](../blob/main/wiki_pictures/banjo_kazooie_renders/Engine_Room_artwork_001.png?raw=true 'clickit')
 ---

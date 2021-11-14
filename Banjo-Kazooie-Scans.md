@@ -1,8 +1,6 @@
 
 # Table of Contents:
-- [Banjo & Kazooie](#Banjo-&-Kazooie)
-- [Section 2: EDITING MESH, TEXTURES AND EXPORT](#Section-2)
-- [Section 3: PUTTING THE LEVEL INTO THE GAME](#Section-3)
+- [Banjo & Kazooie](#banjo--kazooie)
 
 Banjo & Kazooie
 ---

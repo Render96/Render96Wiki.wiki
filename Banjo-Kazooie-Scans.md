@@ -5,7 +5,7 @@
 ### Enemies
 - [Gruntilda](#gruntilda)
 ### Items
-- [Items](#items)
+- [Item Art](#item-art)
 ### Artworks
 - [Box Art](#box-art)
 
@@ -35,7 +35,7 @@ Gruntilda_001 | Gruntilda_002 | Gruntilda_003 | Gruntilda_004 | Gruntilda_005
 Gruntilda_006 | Gruntilda_007 | Gruntilda_008 | Gruntilda_009 | Gruntilda_010 
 [<img src='../blob/main/wiki_pictures/banjo_kazooie_renders/Gruntilda_006.png?raw=true' alt='alt text' width='128' height='128'>](../blob/main/wiki_pictures/banjo_kazooie_renders/Gruntilda_006.png?raw=true 'clickit') | [<img src='../blob/main/wiki_pictures/banjo_kazooie_renders/Gruntilda_007.png?raw=true' alt='alt text' width='128' height='128'>](../blob/main/wiki_pictures/banjo_kazooie_renders/Gruntilda_007.png?raw=true 'clickit') | [<img src='../blob/main/wiki_pictures/banjo_kazooie_renders/Gruntilda_008.png?raw=true' alt='alt text' width='128' height='128'>](../blob/main/wiki_pictures/banjo_kazooie_renders/Gruntilda_008.png?raw=true 'clickit')
 
-Items
+Item Art
 ---
 Items_001 | Items_002 | Items_003 | Items_004 | Items_005 
 :-------------------------:|:-------------------------:|:-------------------------:|:-------------------------:|:-------------------------:

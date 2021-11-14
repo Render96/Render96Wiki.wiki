@@ -1,3 +1,11 @@
+
+# Table of Contents:
+- [Banjo & Kazooie](#Banjo-&-Kazooie)
+- [Section 2: EDITING MESH, TEXTURES AND EXPORT](#Section-2)
+- [Section 3: PUTTING THE LEVEL INTO THE GAME](#Section-3)
+
+Banjo & Kazooie
+
 banjo test 1 | banjo test 2 | banjo test 3 | banjo test 4 | banjo test 5 | banjo test 6
 :-------------------------:|:-------------------------:|:-------------------------:|:-------------------------:|:-------------------------:|:-------------------------:
 [<img src="../blob/main/wiki_pictures/banjo_kazooie_renders/Banjo_Kazooie_001.png?raw=true" alt="alt text" width="128" height="128">](../blob/main/wiki_pictures/banjo_kazooie_renders/Banjo_Kazooie_001.png?raw=true "clickit") | [<img src="../blob/main/wiki_pictures/banjo_kazooie_renders/Banjo_Kazooie_002.png?raw=true" alt="alt text" width="128" height="128">](../blob/main/wiki_pictures/banjo_kazooie_renders/Banjo_Kazooie_002.png?raw=true "clickit") | [<img src="../blob/main/wiki_pictures/banjo_kazooie_renders/Banjo_Kazooie_003.png?raw=true" alt="alt text" width="128" height="128">](../blob/main/wiki_pictures/banjo_kazooie_renders/Banjo_Kazooie_003.png?raw=true "clickit") | [<img src="../blob/main/wiki_pictures/banjo_kazooie_renders/Banjo_Kazooie_004.png?raw=true" alt="alt text" width="128" height="128">](../blob/main/wiki_pictures/banjo_kazooie_renders/Banjo_Kazooie_004.png?raw=true "clickit") | [<img src="../blob/main/wiki_pictures/banjo_kazooie_renders/Banjo_Kazooie_005.png?raw=true" alt="alt text" width="128" height="128">](../blob/main/wiki_pictures/banjo_kazooie_renders/Banjo_Kazooie_005.png?raw=true "clickit") | [<img src="../blob/main/wiki_pictures/banjo_kazooie_renders/Banjo_Kazooie_006.png?raw=true" alt="alt text" width="128" height="128">](../blob/main/wiki_pictures/banjo_kazooie_renders/Banjo_Kazooie_006.png?raw=true "clickit")

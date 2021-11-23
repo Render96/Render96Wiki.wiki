@@ -10,106 +10,49 @@ Released by Atari in June 1999 and ported to consoles by Midway Games, this game
 ***
 
 
-## Unknown Textures
+## Texture CD List
 
 <table class="source-tableeditor">
 <tbody>
 <tr>
-<th>Photo found from reverse search</th>
-<th>In-Game Texture</th>
+<th>Company</th>
+<th>Library</th>
+<th>Abandonware?</th>
+</tr>
+</tr>
+<th> Artbeats  </th>
+<th> [[City Surfaces (sf2049)]] </th>
+<th> No </th>
+<tr>
+<th> Autodesk Inc.  </th>
+<th> [[Autodesk Texture Universe (sf2049)]] </th>
+<th> No </th>
+<tr>
+<th>  </th>
+<th> [[FireCD (sf2049)]] </th>
+<th> Yes </th>
+</tr>
+<th> Form and Function </th>
+<th> [[Wraptures 2 (sfrush, sf2049)]] </th>
+<th> Yes </th>
 </tr>
 <tr>
-<th> <img src="https://i.imgur.com/Qx5dyHO.png" width="300" height="156"> </th>
-<th> <img src="https://i.imgur.com/UxgZgWn.png" width="128" height="32">  </th>
-</tr>
+<th> ImageCELs </th>
+<th> [[ImageCELs CD-ROM (sf2049)]] </th>
+<th> Yes </th>
 </tbody>
 </table>
 
-> Yellow Car match found by GrumpyI3unny
+## Audio CD List
 
 <table class="source-tableeditor">
 <tbody>
 <tr>
-<th>Photo found from reverse search</th>
-<th>In-Game Texture</th>
-</tr>
-<tr>
-<th> <img src="https://i.imgur.com/c39AojS.jpg" width="240" height="182"> </th>
-<th> <img src="https://i.imgur.com/21MFC7S.png" width="128" height="128">  </th>
-</tr>
+<th> Hollywood Edge </th>
+<th> [[Premiere Edition Vol. 1 (sfrush, sf2049)]] </th>
+<th> No </th>
 </tbody>
 </table>
-
-<table class="source-tableeditor">
-<tbody>
-<tr>
-<th>Photo found from reverse search</th>
-<th>In-Game Texture</th>
-</tr>
-<tr>
-<th> <img src="https://i.imgur.com/fMO92d3.jpg" width="250" height="250"> </th>
-<th> <img src="https://i.imgur.com/yMqFOK5.png" width="128" height="128">  </th>
-</tr>
-</tbody>
-</table>
-
-<table class="source-tableeditor">
-<tbody>
-<tr>
-<th>Photo found from reverse search</th>
-<th>In-Game Texture</th>
-</tr>
-<tr>
-<th> <img src="https://i.imgur.com/q40IoLi.gif" width="128" height="128"> </th>
-<th> <img src="https://i.imgur.com/aaKjesv.gif" width="64" height="64">  </th>
-</tr>
-<tr>
-<th></th>
-<th>Frames</th>
-</tr>
-<tr>
-<th></th>
-<th> <img src="https://i.imgur.com/J5EOBt2.png" width="64" height="64">  </th>
-</tr>
-<tr>
-<th></th>
-<th> <img src="https://i.imgur.com/0D5Adfz.png" width="64" height="64">  </th>
-</tr>
-<tr>
-<th></th>
-<th> <img src="https://i.imgur.com/n9ASYA5.png" width="64" height="64">  </th>
-</tr>
-<tr>
-<th></th>
-<th> <img src="https://i.imgur.com/ijgcse8.png" width="64" height="64">  </th>
-</tr>
-<tr>
-<th></th>
-<th> <img src="https://i.imgur.com/f3hzBAV.png" width="64" height="64">  </th>
-</tr>
-<tr>
-<th></th>
-<th> <img src="https://i.imgur.com/fQLKNbw.png" width="64" height="64">  </th>
-</tr>
-<tr>
-<th></th>
-<th> <img src="https://i.imgur.com/uq1KKp7.png" width="64" height="64">  </th>
-</tr>
-<tr>
-<th></th>
-<th> <img src="https://i.imgur.com/oYFze3j.png" width="64" height="64">  </th>
-</tr>
-<tr>
-<th></th>
-<th> <img src="https://i.imgur.com/L3QjxAA.png" width="64" height="64">  </th>
-</tr>
-<tr>
-<th></th>
-<th> <img src="https://i.imgur.com/WnyEtCu.png" width="64" height="64">  </th>
-</tr>
-</tbody>
-</table>
-
 
 ***
 
@@ -142,3 +85,7 @@ Released by Atari in June 1999 and ported to consoles by Midway Games, this game
 * https://www.youtube.com/watch?v=X0tqZcjRwd8&list=PLxGkKa8DWejFjwwNZijl5v7VLxjeYzrBq&index=2&t=1s
 
 > Youtube playlist of the games soundtrack in HQ using the source audio files
+
+* https://sfrush.org/archive/rush-2049.com/
+
+> Reconstruction of the official Rush 2049 website from 1999.

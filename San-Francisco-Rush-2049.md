@@ -6,10 +6,6 @@ Released by Atari in June 1999 and ported to consoles by Midway Games, this game
 
 **Ports:** Nintendo 64, Dreamcast, Game Boy Color
 
-> Special thanks to <img src="https://i.imgur.com/Yj94aAR.png" width="24" height="24">  [**Stevie**](https://www.youtube.com/channel/UCBkOoKB77DEPn9tmOXkgZTQ) for providing the info for this page
-***
-
-
 ## Texture CD List
 
 <table class="source-tableeditor">
@@ -28,7 +24,7 @@ Released by Atari in June 1999 and ported to consoles by Midway Games, this game
 <th> [[Autodesk Texture Universe (sf2049)]] </th>
 <th> No </th>
 <tr>
-<th>  </th>
+<th> Exodus Multimedia </th>
 <th> [[FireCD (sf2049)]] </th>
 <th> Yes </th>
 </tr>
@@ -47,6 +43,10 @@ Released by Atari in June 1999 and ported to consoles by Midway Games, this game
 
 <table class="source-tableeditor">
 <tbody>
+<tr>
+<th> Best Service </th>
+<th> [[Voice Spectral Vol. 1 (sfrush, sf2049)]] </th>
+<th> No </th>
 <tr>
 <th> Hollywood Edge </th>
 <th> [[Premiere Edition Vol. 1 (sfrush, sf2049)]] </th>

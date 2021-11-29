@@ -135,7 +135,7 @@ This is by far the most used texture library for Both San Francisco Rush (Dec 19
     <td align="center"> <img src="https://i.imgur.com/LWudRnI.png" width="240" height="120"> </td>
     <td align="center"> <img src="https://i.imgur.com/Ng07dT6.png" width="120" height="120"> </td>
     <td align="center"> <img src="https://i.imgur.com/AIsQG8m.png" width="120" height="120"> </td>
-    <td align="center"> <img src="https://i.imgur.com/AIsQG8m.png" width="120" height="120"> </td>
+    <td align="center"> <img src="https://i.imgur.com/sYTS0JI.png" width="120" height="120"> </td>
   </tr>
   <tr>
     <td align="center">Sandstone 3.0•32•1024x512</td>

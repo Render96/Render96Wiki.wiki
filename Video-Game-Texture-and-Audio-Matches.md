@@ -89,6 +89,7 @@
 * [Sonic Adventure](https://github.com/PrincessMtH/sonic-adventure-textures/wiki)  (*sonic-adventure-textures wiki by PrincessMtH*)
 * [[Sonic Adventure DX]]
 * [[Sonic Adventure 2]]
+* [[Shadow the Hedgehog]]
 * [[Sonic and the Secret Rings]]
 ### Crazy Taxi Series
 

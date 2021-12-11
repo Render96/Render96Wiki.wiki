@@ -90,7 +90,9 @@
 * [[Sonic Adventure DX]]
 * [[Sonic Adventure 2]]
 * [[Shadow the Hedgehog]]
+* [[Sonic Riders]]
 * [[Sonic and the Secret Rings]]
+* [[Sonic Colours]]
 ### Crazy Taxi Series
 
 

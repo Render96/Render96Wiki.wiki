@@ -6,5 +6,5 @@ Company | Library | Abandonware?
 --- | --- | ---
 Datacraft | [[Sozaijiten Volume 21: Space/Planets]] | No
 Textures.com | [[Rocks Smooth]] | Yes
-Forrest Gump Texture Library | [[Stone]] | Yes
+AutoDesk | [[3DS Max 9]] | No
 Unkown | [[Unknown]] | ???

@@ -4,7 +4,7 @@
 
 Company | Library | Abandonware?
 --- | --- | ---
-Datacraft | [[Sozaijiten Volume 21: Space/Planets]] | No
-Textures.com | [[Rocks Smooth]] | Yes
-AutoDesk | [[3DS Max 9]] | No
-Unkown | [[Unknown]] | ???
+Datacraft | [[Sozaijiten Volume 21: Space/Planets (SATSR)]] | No
+Textures.com | [[Rocks Smooth (SATSR)]] | Yes
+AutoDesk | [[3DS Max 9 (SATSR)]] | No
+Unkown | [[Unknown (SATSR)]] | ???

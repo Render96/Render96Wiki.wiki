@@ -92,7 +92,8 @@
 * [[Shadow the Hedgehog]]
 * [[Sonic Riders]]
 * [[Sonic and the Secret Rings]]
-* [[Sonic Colours]]
+* [[Sonic Colours]] 
+* [[Sonic Generations]]
 ### Crazy Taxi Series
 
 

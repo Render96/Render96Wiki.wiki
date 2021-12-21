@@ -157,6 +157,7 @@
 ## Other Game Matches
 <details open>
   <summary>Click to Hide!</summary>
+
 * [[Dragon Age Origins]]
 
 * [[MiniCopter: Adventure Flight]]

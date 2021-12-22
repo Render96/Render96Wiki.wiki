@@ -5,4 +5,7 @@
 Company | Library | Abandonware?
 --- | --- | ---
 Datacraft | [[Material Dictionary Volume 5: Sky & Clouds (SA2)]] | No
+Datacraft | [[Material Dictionary Volume 8: Walls / Soil (SA2)]] | No
 Datacraft | [[Material Dictionary Volume 13: Leaves & Leaf veins (SA2)]] | No
+Datacraft | [[Material Dictionary Volume 21: Space/Planet (SA2)]] | No
+Cinema Supply | [[Back no Tetsujin Volume 5 (SA2)]] | Yes

@@ -12,7 +12,7 @@ Sand Ruins
 </tr>
 <tr>
 <td align="center" rowspan="1"> <img src="http://i.sozaijiten.com/preview/990/99008055_PW.jpg"> </td>
-<td align="center"> <img src="https://cdn.discordapp.com/attachments/805434506411638826/923090929714343946/tex1_256x256_m_ffe5e2d4134dd12e_14.png" width="512" height="512"> </td>
+<td align="center"> <img src="https://cdn.discordapp.com/attachments/805434506411638826/923090929714343946/tex1_256x256_m_ffe5e2d4134dd12e_14.png" width="256" height="256"> </td>
 </tr>
 <tr>
 <td align="center"> </td>
@@ -33,7 +33,7 @@ Babylon Garden
 </tr>
 <tr>
 <td align="center" rowspan="1"> <img src="http://i.sozaijiten.com/preview/990/99008047_PW.jpg"> </td>
-<td align="center"> <img src="https://cdn.discordapp.com/attachments/805434506411638826/923090565787181076/tex1_128x128_m_a9d1fbec12fc332c_14.png" width="512" height="512"> </td>
+<td align="center"> <img src="https://cdn.discordapp.com/attachments/805434506411638826/923090565787181076/tex1_128x128_m_a9d1fbec12fc332c_14.png" width="256" height="256"> </td>
 </tr>
 <tr>
 <td align="center"> </td>

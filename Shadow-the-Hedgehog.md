@@ -4,5 +4,5 @@ Shadow the Hedgehog is a 3D Platformer developed by Sega Studios USA (Fromerly S
 
 Company | Library | Abandonware?
 --- | --- | ---
-Datacraft | [[Sozaijiten Volume 5: Sky & Clouds]] | No
-Forrest Gump Texture Library | [[Texture library Stone]] | Yes
+Datacraft | [[Sozaijiten Volume 5: Sky & Clouds (STH)]] | No
+Forrest Gump Texture Library | [[Texture library Stone (STH)]] | Yes

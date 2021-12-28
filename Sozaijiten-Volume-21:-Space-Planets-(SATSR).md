@@ -5,3 +5,5 @@ Night Palace
 SV027
 ---
 ![](http://i.sozaijiten.com/preview/000/00007227_PW.jpg)
+
+* http://www.sozaijiten.com/cdrom/imagedetail.asp?pid=22&fid=00007227&i=26

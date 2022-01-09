@@ -118,6 +118,7 @@
 * [[Sonic Riders]]
 * [[Sonic The Hedgehog (2006)]]
 * [[Sonic and the Secret Rings]]
+* [[Sonic and the Black Knight]]
 * [[Sonic Unleashed]]
 * [[Sonic Colours]] 
 * [[Sonic Generations]]
@@ -198,7 +199,7 @@
 
 * [[Dragon Age Origins]]
 
-* [[Five Nights at Frieddy's 2]]
+* [[Five Nights at Freddy's 2]]
 
 * [[MiniCopter: Adventure Flight]]
 

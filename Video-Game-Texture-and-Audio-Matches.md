@@ -23,6 +23,7 @@
 ### Mario Series
 
 * [[Super Mario 64]]
+* [[Super Mario Sunshine]]
 * [[Super Mario Galaxy]]
 * [Super Mario Galaxy 2](https://github.com/Render96/Render96Wiki/wiki/Texture-Sources-for-Super-Mario-Galaxy-2)
 
@@ -34,6 +35,10 @@
 ### Mario Party Series
 
 * [[Mario Party 8]]
+
+### Luigi's Mansion Series
+
+* [[Luigi's Mansion]]
 
 ### Legend of Zelda Series
 

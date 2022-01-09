@@ -40,11 +40,23 @@
 
 * [[Luigi's Mansion]]
 
+### Wario Series
+
+* [[WarioWare, Inc.: Mega Microgames!]]
+* [[Warioware: Twisted]]
+* [[Warioware: Smooth Moves]]
+* [[Warioware: Get it Together!]]
+
 ### Legend of Zelda Series
 
 * [[The Legend of Zelda Ocarina of Time]]
+* [[The Legend of Zelda Majora's Mask]]
 
 ### Pokemon Series
+
+### Pikmin Series
+
+* [[Pikmin 2]]
 
 ### Super Smash Bros. Series
 
@@ -63,7 +75,13 @@
 
 ### Other Nintendo IP's
 
+* [[1-2 Switch]]
+
 * [[3D Challenge (Unreleased Tech Demo)]]
+
+* [[F-Zero GX]]
+
+* [[N64 Tech Demo (Unreleased Tech Demo)]]
 
 * [[Peach's Castle (Unreleased Tech Demo)]]
 
@@ -94,6 +112,7 @@
 * [Sonic Adventure](https://github.com/PrincessMtH/sonic-adventure-textures/wiki)  (*sonic-adventure-textures wiki by PrincessMtH*)
 * [[Sonic Adventure DX]]
 * [[Sonic Adventure 2]]
+* [[Sonic Heroes]]
 * [[Shadow the Hedgehog]]
 * [[Sonic Rush]]
 * [[Sonic Riders]]
@@ -102,6 +121,12 @@
 * [[Sonic Unleashed]]
 * [[Sonic Colours]] 
 * [[Sonic Generations]]
+
+### Super Monkey Ball
+
+* [[Super Monkey Ball]]
+* [[Super Monkey Ball 2]]
+
 ### Crazy Taxi Series
 
 
@@ -141,8 +166,11 @@
   <summary>Click to Hide!</summary>
 
 ### Banjo Kazooie Series
+* [[Banjo Kazooie]]
 
 ### Donkey Kong Series
+* [[Donkey Kong Country]]
+* [[Donkey Kong 64]]
 
 </details>
 
@@ -166,12 +194,22 @@
 <details open>
   <summary>Click to Hide!</summary>
 
+* [[Castlevania 64]]
+
 * [[Dragon Age Origins]]
+
+* [[Five Nights at Frieddy's 2]]
 
 * [[MiniCopter: Adventure Flight]]
 
 * [[Mischief Makers]]
 
+* [[Omori]]
+
+* [[Ratchet and Clank]]
+
 * [[San Francisco Rush 2049]]
+
+* [[Skullgirls]]
 
 </details>

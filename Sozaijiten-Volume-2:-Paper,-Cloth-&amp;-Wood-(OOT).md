@@ -13,17 +13,47 @@ Used for the hay
 
 <img src="https://i.imgur.com/rAA5Eva.jpg" width="600" height="600">
 
-# Material Dictionary Volume 8: Walls & Soils
+## SB192
 
-![](https://i.imgur.com/5qO1HIi.jpg)
+<img src="http://i.sozaijiten.com/preview/990/99002192_PW.jpg" width="400" height="300">
 
-* https://www.sozaijiten.com/cdrom/sozaijiten.asp?vol=8
-* https://www.sozaijiten.com/files/pdf/listpdf/sj8list.pdf
+<table class="source-tableeditor">
+<tbody>
+<tr>
+<th>Back of Deku Shield</th>
+</tr>
+<tr>
+<th> <img src="https://i.imgur.com/oy7rReT.gif" width="32" height="32"> </th>
+</tr>
+</tbody>
+</table>
 
-## SH038
+## SB195
 
-<img src="http://i.sozaijiten.com/preview/990/99008038_PW.jpg" width="400" height="300">
+<img src="http://i.sozaijiten.com/preview/990/99002195_PW.jpg" width="400" height="300">
 
-This is used in the Gerudo Training Grounds. (Also appears in [[Super Smash Bros. Melee]])
+<table class="source-tableeditor">
+<tbody>
+<tr>
+<th>Front of Deku Shield</th>
+</tr>
+<tr>
+<th> <img src="https://i.imgur.com/wuZ4idD.gif" width="64 height="45"> </th>
+</tr>
+</tbody>
+</table>
 
-![](https://i.imgur.com/EjcFc2h.png)
+## SB198
+
+<img src="http://i.sozaijiten.com/preview/990/99002198_PW.jpg" width="400" height="300">
+
+<table class="source-tableeditor">
+<tbody>
+<tr>
+<th>Used in various houses</th>
+</tr>
+<tr>
+<th> <img src="https://i.imgur.com/VJI44tw.png" width="32" height="16"> </th>
+</tr>
+</tbody>
+</table>

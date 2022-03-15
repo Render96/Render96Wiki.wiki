@@ -1,14 +1,22 @@
-# Material Dictionary Volume 8: Walls & Soils
 
-![](https://i.imgur.com/5qO1HIi.jpg)
+<img src="https://i.imgur.com/ZpMAVXi.jpg" height="384">
 
-* https://www.sozaijiten.com/cdrom/sozaijiten.asp?vol=8
-* https://www.sozaijiten.com/files/pdf/listpdf/sj8list.pdf
+* http://www.sozaijiten.com/cdrom/sozaijiten.asp?vol=5
+* https://www.sozaijiten.com/files/pdf/listpdf/sj5list.pdf
 
-## SH038
+---
 
-<img src="http://i.sozaijiten.com/preview/990/99008038_PW.jpg" width="400" height="300">
+## SE037
 
-This is used in the Gerudo Training Grounds. (Also appears in [[Super Smash Bros. Melee]])
+<img src="http://i.sozaijiten.com/preview/990/99005037_PW.jpg" height="300">
 
-![](https://i.imgur.com/EjcFc2h.png)
+<table class="source-tableeditor">
+<tbody>
+<tr>
+<th>(Rotated) Outside Ganon's Castle</th>
+</tr>
+<tr>
+<th> <img src="https://i.imgur.com/4nPWkMf.png" width="64" height="64"> </th>
+</tr>
+</tbody>
+</table>

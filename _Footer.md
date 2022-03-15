@@ -14,7 +14,7 @@
 
 <img src="https://pbs.twimg.com/profile_images/847737416366538752/wXDnyxcW_400x400.jpg" width="32" height="32">   [**@Fanamelt**](https://twitter.com/FanamelT) <img src="https://cdn.cms-twdigitalassets.com/content/dam/help-twitter/twitter-logo.png" width="16" height="16"> 
 
->* Found texture matches (SM64, Other Games)
+>* Found texture matches (SM64, OoT, other Games)
 >* Writes texture pages
 >* Created various site artwork
 
@@ -28,7 +28,7 @@
 
 <img src="https://pbs.twimg.com/profile_images/1282611425379319810/q4igKQ9x_400x400.jpg" width="32" height="32">   [**@Leonard85026417**](https://twitter.com/Leonard85026417) <img src="https://cdn.cms-twdigitalassets.com/content/dam/help-twitter/twitter-logo.png" width="16" height="16"> 
 
->* Found texture matches (SM64, other games)
+>* Found texture matches (SM64, OoT, other Games)
 >* Provided lots of useful research
 >* Bought, archived and scanned texture CD's
 

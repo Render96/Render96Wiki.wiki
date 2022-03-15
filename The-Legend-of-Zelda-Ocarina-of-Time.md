@@ -10,7 +10,6 @@ This game shares texture sources with Super Mario 64. Not much texture research 
 Company | Library | Abandonware?
 --- | --- | ---
 A&P CO-ORDINATOR | [[Bakku no Oni WABI (バックの鬼 侘) (OOT)]] | [Yes](https://archive.org/details/bakku-no-oni-wabi.-7z)
-A&P CO-ORDINATOR | [[Bakku no Oni SABI (バックの鬼寂) (OOT)]] | [Yes](https://archive.org/details/bakku-no-oni-sabi.-7z)
 A&P CO-ORDINATOR | [[Bakku no Oni SABI 2 (バックの鬼寂) (OOT)]] | [Yes](https://archive.org/details/bakku-no-oni-sabi-2)
 A&P CO-ORDINATOR | [[Bakku no Oni KOH (バックの鬼寂) (OOT)]] | [Yes](https://archive.org/details/bakku-no-oni-koh)
 Alias Research | [[Alias/3 (OOT)]] | Yes
@@ -22,8 +21,10 @@ Datacraft | [[Sozaijiten Volume 11: Fossils (OOT)]] | No
 Datacraft | [[Sozaijiten Volume 16: Barks & Annual rings (OOT)]] | No
 Dizain | [[VisualDisk N-2: Clouds (OOT)]] | Yes
 Dizain | [[VisualDisk M-4: Wood (OOT)]] | Yes
+Dizain | [[VisualDisk M-9: Tiles (OOT)]] | Yes
+Dizain | [[VisualDisk M-10: Leaves (OOT)]] | Yes
 Form and Function | [[Wraptures Two (OOT)]] | [Yes](https://archive.org/details/wraptures-two)
-UNKNOWN | [[UNKNOWN (OOT)]] | UNKNOWN
+UNKNOWN | [[HFS Photo Material: Stone 2 (OOT)]] | UNKNOWN
 
 ## Extra Content
 

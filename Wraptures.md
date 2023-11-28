@@ -12,9 +12,9 @@ There's a issue where images are missing the file type extension and appear as a
 
 Company | Library | Archived?
 --- | --- | ---
-Form and Function | [[Wraptures One]] | [[Not Found]]
+Form and Function | [Wraptures One](https://archive.org/details/wraptures-one-and-page-overtures-one) | Yes
 Form and Function | [Wraptures Two](https://archive.org/details/wraptures-two) | Yes
-Form and Function | [[Page Overtures One]] | [[Not Found]]
+Form and Function | [Page Overtures One](https://archive.org/details/wraptures-one-and-page-overtures-one) | Yes
 Form and Function | [[Page Overtures Two]] | [[Not Found]]
 Form and Function | [[WraptureReels Disc One]] | [[Not Found]]
 

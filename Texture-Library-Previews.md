@@ -1,6 +1,6 @@
 > **Disclaimer:** If you intend to use these images for commercial work please note they may still contain copyright to them. We only intend to preserve the images on archive.org that don't have a known official method of purchase so they don't become lost to time.
 -----
-* Stuff we Need to find!
+- Stuff we Need to find!
 * [VisualDisk M-9 - レンガ/タイル Tiles](https://web.archive.org/web/19970214003347/http://www.ieps.co.jp/ishii/v_disc_ap/vd_m09.html) (Has matches for Super Mario 64, Mario Kart 64, The Legend of Zelda:Ocarina of Time/ Majora's Mask)
 * [ImageCELs CD-ROM](https://web.archive.org/web/19980110084345/http://www.imagecels.com/im01000.html#top1) (Has matches for Super Mario 64, Crazy Taxi, GoldenEye 007, Daytona USA, Sega Rally Championship)
 * Diamar - Landscapes & Scenery Vol. 1

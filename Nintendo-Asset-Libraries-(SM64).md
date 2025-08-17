@@ -123,11 +123,11 @@ Super Mario 64 retools and reuses artwork from past games and media on several o
 </tr>
 <tr>
 <td align="center"> <img src="https://i.imgur.com/BbQVwyx.png" height="64" width="64"> </td>
-<td align="center"> <img src="https://raw.githubusercontent.com/pokeheadroom/RENDER96-HD-TEXTURE-PACK/master/gfx/levels/bbh/3.rgb16.png" width="200" height="200"> </td>
+<td align="center"> <img src="https://raw.githubusercontent.com/pokeheadroom/RENDER96-HD-TEXTURE-PACK/master/gfx/levels/bbh/3.rgba16.png" width="200" height="200"> </td>
 </tr>
 <tr>
 <td align="center"> </td>
-<td align="center" colspan="2">levels/bbh/3.rgb16</td>
+<td align="center" colspan="2">levels/bbh/3.rgba16</td>
 </tr>
 </tbody>
 </table>

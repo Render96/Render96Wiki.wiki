@@ -12,12 +12,6 @@
 
 # Wiki Contributors
 
-<img src="https://pbs.twimg.com/profile_images/847737416366538752/wXDnyxcW_400x400.jpg" width="32" height="32">   [**@Fanamelt**](https://twitter.com/FanamelT) <img src="https://cdn.cms-twdigitalassets.com/content/dam/help-twitter/twitter-logo.png" width="16" height="16"> 
-
->* Found texture matches (SM64, OoT, other games)
->* Writes texture pages
->* Created various site art
-
 <img src="https://pbs.twimg.com/profile_images/1368812085895921664/pota-k2I_400x400.jpg" width="32" height="32">   [**@DorfDork**](https://twitter.com/DorfDork) <img src="https://cdn.cms-twdigitalassets.com/content/dam/help-twitter/twitter-logo.png" width="16" height="16"> 
 
 >* Leads Render96 project
